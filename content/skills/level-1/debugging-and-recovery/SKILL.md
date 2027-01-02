@@ -7,7 +7,7 @@ description: >-
 
 # Debugging & Recovery
 
-Systematic defect investigation, deterministic reproduction, and surgical patch verification skill powering `/amora-fix` and incident recovery.
+Systematic defect investigation, deterministic reproduction, and surgical patch verification skill powering bug fixes in `/amora-work` and incident recovery.
 
 ## Prerequisites
 

@@ -15,7 +15,7 @@ await describe("update-check", async () => {
       const mockFetch: typeof fetch = async () => {
         fetchCalls += 1;
         await Promise.resolve();
-        return new Response(JSON.stringify({ version: "0.2.0" }), {
+        return new Response(JSON.stringify({ version: "1.1.0" }), {
           status: 200,
           headers: { "Content-Type": "application/json" },
         });
@@ -23,18 +23,18 @@ await describe("update-check", async () => {
 
       const day1 = new Date("2027-01-02T10:00:00Z");
       const first = await runDailyUpdateCheck(globalPaths, {
-        currentVersion: "0.1.0",
+        currentVersion: "1.0.0",
         now: day1,
         fetchImpl: mockFetch,
         env: {},
       });
       assert.equal(first.status, "update_available");
       assert.equal(first.from_cache, false);
-      assert.equal(first.latest_version, "0.2.0");
+      assert.equal(first.latest_version, "1.1.0");
       assert.equal(fetchCalls, 1);
 
       const sameDay = await runDailyUpdateCheck(globalPaths, {
-        currentVersion: "0.1.0",
+        currentVersion: "1.0.0",
         now: new Date("2027-01-02T22:30:00Z"),
         fetchImpl: mockFetch,
         env: {},
@@ -44,7 +44,7 @@ await describe("update-check", async () => {
       assert.equal(fetchCalls, 1);
 
       const nextDay = await runDailyUpdateCheck(globalPaths, {
-        currentVersion: "0.1.0",
+        currentVersion: "1.0.0",
         now: new Date("2027-01-03T01:00:00Z"),
         fetchImpl: mockFetch,
         env: {},
@@ -62,11 +62,11 @@ await describe("update-check", async () => {
       const globalPaths = getGlobalPaths(tmp);
       const preFetch: typeof fetch = async () => {
         await Promise.resolve();
-        return new Response(JSON.stringify({ version: "0.3.0-rc.1" }), { status: 200 });
+        return new Response(JSON.stringify({ version: "1.2.0-rc.1" }), { status: 200 });
       };
 
       const res = await runDailyUpdateCheck(globalPaths, {
-        currentVersion: "0.1.0",
+        currentVersion: "1.0.0",
         now: new Date("2027-01-02T10:00:00Z"),
         fetchImpl: preFetch,
         env: {},
@@ -79,7 +79,7 @@ await describe("update-check", async () => {
         throw new Error("network unreachable");
       };
       const offlineRes = await runDailyUpdateCheck(globalPaths, {
-        currentVersion: "0.1.0",
+        currentVersion: "1.0.0",
         now: new Date("2027-01-02T10:00:00Z"),
         force: true,
         fetchImpl: offlineFetch,
@@ -93,10 +93,10 @@ await describe("update-check", async () => {
       const onlineAgainFetch: typeof fetch = async () => {
         retryCalls += 1;
         await Promise.resolve();
-        return new Response(JSON.stringify({ version: "0.2.0" }), { status: 200 });
+        return new Response(JSON.stringify({ version: "1.1.0" }), { status: 200 });
       };
       const recovered = await runDailyUpdateCheck(globalPaths, {
-        currentVersion: "0.1.0",
+        currentVersion: "1.0.0",
         now: new Date("2027-01-02T10:05:00Z"),
         fetchImpl: onlineAgainFetch,
         env: {},

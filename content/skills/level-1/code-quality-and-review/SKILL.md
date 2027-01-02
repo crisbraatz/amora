@@ -7,7 +7,7 @@ description: >-
 
 # Code Quality & Review
 
-Adversarial diff verification and multi-axis quality auditing skill supporting independent verification, `/amora-project-audit`, and `/amora-project-task`. Amora's engine controls all approval gates and orchestration.
+Adversarial diff verification and multi-axis quality auditing skill supporting independent verification, `/amora-audit`, and `/amora-work`. Amora's engine controls all approval gates and orchestration.
 
 ## Prerequisites
 

@@ -7,7 +7,7 @@
  *   - `affected` : fast + smoke set + only areas / skills / OSes impacted by Git diff
  *                  (Linux-first by default; expands to macOS/Windows only on OS-sensitive changes;
  *                   expands fail-closed to `full` on shared/infra changes or unresolvable CI refs)
- *   - `full`     : 100% of unit, integration, E2E, all 20 skills verify:content, 39 Python tests,
+ *   - `full`     : 100% of unit, integration, E2E, all 22 skills verify:content, Python test suites,
  *                  ShellCheck, PS1 syntax, across all 3 OSes
  *
  * Usage:
