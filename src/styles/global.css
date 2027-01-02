@@ -1,0 +1,68 @@
+@import "tailwindcss";
+@import "./tokens.css";
+
+@custom-variant dark (&:where(.dark, .dark *, [data-theme="dark"], [data-theme="dark"] *));
+
+@font-face {
+  font-family: "Newsreader";
+  src: url("../assets/fonts/newsreader.woff2") format("woff2");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Manrope";
+  src: url("../assets/fonts/manrope.woff2") format("woff2");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("../assets/fonts/jetbrains-mono.woff2") format("woff2");
+  font-weight: 100 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-display: "Newsreader", Georgia, serif;
+  --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-amora-light-bg: var(--amora-light-background);
+  --color-amora-light-fg: var(--amora-light-foreground);
+  --color-amora-light-accent: var(--amora-light-accent);
+  --color-amora-dark-bg: var(--amora-dark-background);
+  --color-amora-dark-fg: var(--amora-dark-foreground);
+  --color-amora-dark-accent: var(--amora-dark-accent);
+}
+
+:root {
+  color-scheme: light dark;
+  --surface-bg: var(--amora-light-background);
+  --surface-fg: var(--amora-light-foreground);
+  --surface-accent: var(--amora-light-accent);
+  --surface-on-accent: var(--amora-light-on-accent);
+  --surface-border: var(--amora-light-border);
+}
+
+:root[data-theme="dark"],
+:root.dark {
+  --surface-bg: var(--amora-dark-background);
+  --surface-fg: var(--amora-dark-foreground);
+  --surface-accent: var(--amora-dark-accent);
+  --surface-on-accent: var(--amora-dark-on-accent);
+  --surface-border: var(--amora-dark-border);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--surface-bg);
+  color: var(--surface-fg);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}

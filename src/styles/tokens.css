@@ -1,0 +1,20 @@
+:root {
+  --amora-light-background: #FFF7ED;
+  --amora-light-foreground: #35142F;
+  --amora-light-accent: #AD1757;
+  --amora-light-surface: #FFF7ED;
+  --amora-light-wordmark: #35142F;
+  --amora-light-on-accent: #FFF7ED;
+  --amora-light-focus: #AD1757;
+  --amora-light-text-secondary: #35142F;
+  --amora-light-border: #35142F30;
+  --amora-dark-background: #35142F;
+  --amora-dark-foreground: #FFF7ED;
+  --amora-dark-accent: #FF89AF;
+  --amora-dark-surface: #35142F;
+  --amora-dark-wordmark: #FFF7ED;
+  --amora-dark-on-accent: #35142F;
+  --amora-dark-focus: #FF89AF;
+  --amora-dark-text-secondary: #FFF7ED;
+  --amora-dark-border: #FFF7ED42;
+}

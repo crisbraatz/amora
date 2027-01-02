@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0",
+  "generator": "skill-architect",
+  "skill_name": "astro",
+  "description": "Build static websites and multilingual documentation with Astro 7, Content Collections, i18n routing, and GitHub Pages deployment.",
+  "created_at": "2027-01-02T14:46:59Z",
+  "updated_at": "2027-01-02T14:47:06Z",
+  "coverage_areas": [
+    {
+      "id": "content-collections",
+      "title": "Astro Content Collections",
+      "status": "covered",
+      "source_ids": [
+        "astro-content-collections-docs"
+      ],
+      "active_modules": [
+        "references/content-collections.md"
+      ]
+    },
+    {
+      "id": "internationalization",
+      "title": "Astro Internationalization (i18n)",
+      "status": "covered",
+      "source_ids": [
+        "astro-i18n-docs"
+      ],
+      "active_modules": [
+        "references/internationalization.md"
+      ]
+    },
+    {
+      "id": "github-pages-deploy",
+      "title": "Astro GitHub Pages Deployment",
+      "status": "covered",
+      "source_ids": [
+        "astro-github-pages-docs"
+      ],
+      "active_modules": [
+        "references/github-pages-deploy.md"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "astro-content-collections-docs",
+      "kind": "official_documentation",
+      "title": "Astro Content Collections Official Guide",
+      "criterion": 4,
+      "authority": {
+        "organization": "Astro Technology Company",
+        "author": null,
+        "role": "Official Maintainer"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://docs.astro.build/en/guides/content-collections/",
+          "summary": "Official Astro documentation defining Content Collections loaders, Zod schemas, and type-safe content queries on docs.astro.build."
+        }
+      ],
+      "canonical_urls": [
+        "https://docs.astro.build/en/guides/content-collections/"
+      ],
+      "snapshot_path": "upstream/astro-content-collections-docs",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T14:47:03Z",
+      "covered_areas": [
+        "content-collections"
+      ],
+      "active_modules": [
+        "references/content-collections.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "107c479ad90a631340b19154eb5aad18095874c61d2d2a54e89392c75128a1a0",
+          "bytes": 45832
+        }
+      },
+      "source_ref": "\"18cff8fadf6fe3d20c11ad33437d4524\"",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "astro-github-pages-docs",
+      "kind": "official_documentation",
+      "title": "Astro Deploy to GitHub Pages Official Guide",
+      "criterion": 4,
+      "authority": {
+        "organization": "Astro Technology Company",
+        "author": null,
+        "role": "Official Maintainer"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://docs.astro.build/en/guides/deploy/github/",
+          "summary": "Official Astro deployment specification for GitHub Pages configuring site, base subpath, and the withastro/action GitHub Actions workflow."
+        }
+      ],
+      "canonical_urls": [
+        "https://docs.astro.build/en/guides/deploy/github/"
+      ],
+      "snapshot_path": "upstream/astro-github-pages-docs",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T14:47:06Z",
+      "covered_areas": [
+        "github-pages-deploy"
+      ],
+      "active_modules": [
+        "references/github-pages-deploy.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "b1c228b214051aa05ece0bd9ff0e4d50cae8e74b5a3d2ec44f14e86b69dbb0f1",
+          "bytes": 6296
+        }
+      },
+      "source_ref": "\"5fa943a361c81178d4cc2604368c4e19\"",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "astro-i18n-docs",
+      "kind": "official_documentation",
+      "title": "Astro Internationalization (i18n) Official Guide",
+      "criterion": 4,
+      "authority": {
+        "organization": "Astro Technology Company",
+        "author": null,
+        "role": "Official Maintainer"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://docs.astro.build/en/guides/internationalization/",
+          "summary": "Official Astro documentation specifying built-in i18n locale routing, prefixDefaultLocale, and astro:i18n helper APIs."
+        }
+      ],
+      "canonical_urls": [
+        "https://docs.astro.build/en/guides/internationalization/"
+      ],
+      "snapshot_path": "upstream/astro-i18n-docs",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T14:47:05Z",
+      "covered_areas": [
+        "internationalization"
+      ],
+      "active_modules": [
+        "references/internationalization.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "b6483416834b8c73fd649d7e54a7690b7304e76b6fb671d41a3ef8708e03f9e6",
+          "bytes": 15735
+        }
+      },
+      "source_ref": "\"8f9a28908678a1739c1f861c7129d1f8\"",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    }
+  ]
+}

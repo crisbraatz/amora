@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0",
+  "generator": "skill-architect",
+  "skill_name": "tailwindcss",
+  "description": "Style Astro applications using Tailwind CSS v4 Vite integration, CSS @theme design tokens, and class/attribute dark mode.",
+  "created_at": "2027-01-02T14:47:06Z",
+  "updated_at": "2027-01-02T14:47:13Z",
+  "coverage_areas": [
+    {
+      "id": "astro-vite-setup",
+      "title": "Tailwind CSS v4 Astro & Vite Setup",
+      "status": "covered",
+      "source_ids": [
+        "tailwindcss-astro-setup-docs"
+      ],
+      "active_modules": [
+        "references/astro-vite-setup.md"
+      ]
+    },
+    {
+      "id": "theme-tokens",
+      "title": "Tailwind CSS v4 Theme Variables",
+      "status": "covered",
+      "source_ids": [
+        "tailwindcss-theme-docs"
+      ],
+      "active_modules": [
+        "references/theme-tokens.md"
+      ]
+    },
+    {
+      "id": "dark-mode",
+      "title": "Tailwind CSS v4 Dark Mode Variants",
+      "status": "covered",
+      "source_ids": [
+        "tailwindcss-dark-mode-docs"
+      ],
+      "active_modules": [
+        "references/dark-mode.md"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "tailwindcss-astro-setup-docs",
+      "kind": "official_documentation",
+      "title": "Tailwind CSS v4 Astro Framework Guide",
+      "criterion": 4,
+      "authority": {
+        "organization": "Tailwind Labs",
+        "author": null,
+        "role": "Official Maintainer"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://tailwindcss.com/docs/installation/framework-guides/astro",
+          "summary": "Official Tailwind Labs installation guide for integrating @tailwindcss/vite with Astro projects."
+        }
+      ],
+      "canonical_urls": [
+        "https://tailwindcss.com/docs/installation/framework-guides/astro"
+      ],
+      "snapshot_path": "upstream/tailwindcss-astro-setup-docs",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T14:47:08Z",
+      "covered_areas": [
+        "astro-vite-setup"
+      ],
+      "active_modules": [
+        "references/astro-vite-setup.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "c9e7ab49f67745451d31335b0a0d01b54b3186883df76d93472e0e3bdcbd6318",
+          "bytes": 1512
+        }
+      },
+      "source_ref": "W/\"0de8652c95a818b265b61d56d27a6f94\"",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "tailwindcss-dark-mode-docs",
+      "kind": "official_documentation",
+      "title": "Tailwind CSS v4 Dark Mode Reference",
+      "criterion": 4,
+      "authority": {
+        "organization": "Tailwind Labs",
+        "author": null,
+        "role": "Official Maintainer"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://tailwindcss.com/docs/dark-mode",
+          "summary": "Official Tailwind CSS v4 documentation specifying @custom-variant dark selectors for class and data-theme toggling."
+        }
+      ],
+      "canonical_urls": [
+        "https://tailwindcss.com/docs/dark-mode"
+      ],
+      "snapshot_path": "upstream/tailwindcss-dark-mode-docs",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T14:47:13Z",
+      "covered_areas": [
+        "dark-mode"
+      ],
+      "active_modules": [
+        "references/dark-mode.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "8844e1fc5c4b769c736aec4d845f49308f38f4499c6640ab5312cd98332ed41c",
+          "bytes": 4246
+        }
+      },
+      "source_ref": "W/\"e6051e58c316a2de5fe6591e9f218bf5\"",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "tailwindcss-theme-docs",
+      "kind": "official_documentation",
+      "title": "Tailwind CSS v4 Theme Variables Reference",
+      "criterion": 4,
+      "authority": {
+        "organization": "Tailwind Labs",
+        "author": null,
+        "role": "Official Maintainer"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://tailwindcss.com/docs/theme",
+          "summary": "Official Tailwind CSS v4 documentation defining @theme CSS-first design token namespaces and custom property integration."
+        }
+      ],
+      "canonical_urls": [
+        "https://tailwindcss.com/docs/theme"
+      ],
+      "snapshot_path": "upstream/tailwindcss-theme-docs",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T14:47:11Z",
+      "covered_areas": [
+        "theme-tokens"
+      ],
+      "active_modules": [
+        "references/theme-tokens.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "d50aaeb922f66c59e2d73c33c36ecf35ab5e2c08a0d87ad7b79208010e8e823e",
+          "bytes": 33769
+        }
+      },
+      "source_ref": "W/\"443f8fa18d952a2035702e5ec4c00145\"",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    }
+  ]
+}

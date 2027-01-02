@@ -1,0 +1,122 @@
+{
+  "schema_version": "1.0",
+  "generator": "skill-architect",
+  "skill_name": "vitest",
+  "description": "Configure and write fast unit tests with Vitest 5 in Vite and Astro TypeScript repositories.",
+  "created_at": "2027-01-02T14:47:37Z",
+  "updated_at": "2027-01-02T14:47:40Z",
+  "coverage_areas": [
+    {
+      "id": "vitest-guide",
+      "title": "Vitest Getting Started & Writing Tests",
+      "status": "covered",
+      "source_ids": [
+        "vitest-official-guide"
+      ],
+      "active_modules": [
+        "references/vitest-guide.md"
+      ]
+    },
+    {
+      "id": "vitest-config",
+      "title": "Vitest Configuration Reference",
+      "status": "covered",
+      "source_ids": [
+        "vitest-official-config"
+      ],
+      "active_modules": [
+        "references/vitest-config.md"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "vitest-official-config",
+      "kind": "official_documentation",
+      "title": "Vitest Official Configuration Reference",
+      "criterion": 4,
+      "authority": {
+        "organization": "Vitest (VoidZero)",
+        "author": null,
+        "role": "Official Maintainer"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://vitest.dev/config/",
+          "summary": "Official Vitest configuration specification documenting vitest.config.ts options including include, environment, and reporters."
+        }
+      ],
+      "canonical_urls": [
+        "https://vitest.dev/config/"
+      ],
+      "snapshot_path": "upstream/vitest-official-config",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T14:47:40Z",
+      "covered_areas": [
+        "vitest-config"
+      ],
+      "active_modules": [
+        "references/vitest-config.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "2462bab8513ea381919acb0695b08cb37d5e86a96a437ed12a5b9239f0f0df86",
+          "bytes": 3483
+        }
+      },
+      "source_ref": "\"5bf6a7ffc1694baaf8bebe52d9280743-ssl\"",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "vitest-official-guide",
+      "kind": "official_documentation",
+      "title": "Vitest Official Guide",
+      "criterion": 4,
+      "authority": {
+        "organization": "Vitest (VoidZero)",
+        "author": null,
+        "role": "Official Maintainer"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://vitest.dev/guide/",
+          "summary": "Official Vitest getting-started documentation specifying CLI usage, test authoring, and Vite integration on vitest.dev."
+        }
+      ],
+      "canonical_urls": [
+        "https://vitest.dev/guide/"
+      ],
+      "snapshot_path": "upstream/vitest-official-guide",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T14:47:38Z",
+      "covered_areas": [
+        "vitest-guide"
+      ],
+      "active_modules": [
+        "references/vitest-guide.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "66454b43ca7f2db9b6942ce240651fe973fe434972126cfed3aa035111298526",
+          "bytes": 3844
+        }
+      },
+      "source_ref": "\"831d5f066d92d2b4bd88bcb2b180ff21-ssl\"",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0",
+  "generator": "skill-architect",
+  "skill_name": "eslint-astro-typescript",
+  "description": "Configure ESLint 10 flat config with typescript-eslint and eslint-plugin-astro enforcing zero warnings.",
+  "created_at": "2027-01-02T14:47:13Z",
+  "updated_at": "2027-01-02T14:47:18Z",
+  "coverage_areas": [
+    {
+      "id": "eslint-flat-config",
+      "title": "ESLint 10 Flat Configuration",
+      "status": "covered",
+      "source_ids": [
+        "eslint-flat-config-docs"
+      ],
+      "active_modules": [
+        "references/eslint-flat-config.md"
+      ]
+    },
+    {
+      "id": "eslint-astro",
+      "title": "ESLint Plugin Astro",
+      "status": "covered",
+      "source_ids": [
+        "eslint-plugin-astro-docs"
+      ],
+      "active_modules": [
+        "references/eslint-astro.md"
+      ]
+    },
+    {
+      "id": "typescript-eslint",
+      "title": "TypeScript ESLint Strict Linting",
+      "status": "covered",
+      "source_ids": [
+        "typescript-eslint-docs"
+      ],
+      "active_modules": [
+        "references/typescript-eslint.md"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "eslint-flat-config-docs",
+      "kind": "official_documentation",
+      "title": "ESLint Official Flat Configuration Guide",
+      "criterion": 4,
+      "authority": {
+        "organization": "OpenJS Foundation (ESLint)",
+        "author": null,
+        "role": "Official Maintainer"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://eslint.org/docs/latest/use/configure/configuration-files",
+          "summary": "Official ESLint documentation specifying eslint.config.mjs flat configuration objects, ignores, and language options."
+        }
+      ],
+      "canonical_urls": [
+        "https://eslint.org/docs/latest/use/configure/configuration-files"
+      ],
+      "snapshot_path": "upstream/eslint-flat-config-docs",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T14:47:15Z",
+      "covered_areas": [
+        "eslint-flat-config"
+      ],
+      "active_modules": [
+        "references/eslint-flat-config.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "11c7e09e2f02a9fcd7aaa5c3fc74db5294792a38d39d3c5776ffb38adf3d1a78",
+          "bytes": 31161
+        }
+      },
+      "source_ref": "\"b69f223162a4b3f3e9b935a1316fcfc3-ssl\"",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "eslint-plugin-astro-docs",
+      "kind": "official_documentation",
+      "title": "eslint-plugin-astro Official User Guide",
+      "criterion": 4,
+      "authority": {
+        "organization": "ota-meshi (eslint-plugin-astro)",
+        "author": null,
+        "role": "Official Maintainer"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://ota-meshi.github.io/eslint-plugin-astro/user-guide/",
+          "summary": "Official user guide for eslint-plugin-astro specifying flat config setup and Astro component linting rules."
+        }
+      ],
+      "canonical_urls": [
+        "https://ota-meshi.github.io/eslint-plugin-astro/user-guide/"
+      ],
+      "snapshot_path": "upstream/eslint-plugin-astro-docs",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T14:47:17Z",
+      "covered_areas": [
+        "eslint-astro"
+      ],
+      "active_modules": [
+        "references/eslint-astro.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "9218f8b1afe9d979e9b0c0e8049d88c2b63be2bba0e4a08f86b8bb81f7455a3a",
+          "bytes": 5402
+        }
+      },
+      "source_ref": "\"6b2afccb-e257\"",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "typescript-eslint-docs",
+      "kind": "official_documentation",
+      "title": "typescript-eslint Official Getting Started Guide",
+      "criterion": 4,
+      "authority": {
+        "organization": "typescript-eslint",
+        "author": null,
+        "role": "Official Maintainer"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://typescript-eslint.io/getting-started/",
+          "summary": "Official typescript-eslint documentation detailing flat config integration and recommended TypeScript lint rules."
+        }
+      ],
+      "canonical_urls": [
+        "https://typescript-eslint.io/getting-started/"
+      ],
+      "snapshot_path": "upstream/typescript-eslint-docs",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T14:47:18Z",
+      "covered_areas": [
+        "typescript-eslint"
+      ],
+      "active_modules": [
+        "references/typescript-eslint.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "868ad0816aff9b418bcc86398092286749f20964c19b2caa955f8281b61ec7fd",
+          "bytes": 4246
+        }
+      },
+      "source_ref": "\"9bdfa7fcd1f53fc7b92e20bd4990185a-ssl\"",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    }
+  ]
+}

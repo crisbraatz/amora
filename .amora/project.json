@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "project_id": "proj-ef1a00d636e6",
+  "name": "amora-site",
+  "summary": "Official multilingual landing page and documentation website for Amora (PT-BR, EN-US, ES) hosted on GitHub Pages.",
+  "surfaces": [
+    "web"
+  ],
+  "stack": {
+    "runtime": "Node.js 26.15.1",
+    "framework": "Astro 7.5.8",
+    "styling": "Tailwind CSS 4.3.5 + Amora Blackberry tokens",
+    "language": "TypeScript 6.0.3",
+    "lint": "ESLint 10.17.0 + eslint-plugin-astro 3.2.3 + typescript-eslint 8.79.0",
+    "test": "Vitest 5.1.2",
+    "deploy": "GitHub Pages (GitHub Actions)"
+  },
+  "warnings_as_errors": true,
+  "warning_policy": "strict_zero",
+  "lts_sts_only": true,
+  "legacy_versions": false,
+  "git_remote_provider": "github",
+  "last_dependency_update_at": "2027-01-02T14:49:15.427Z",
+  "level2_skills": [
+    "astro",
+    "tailwindcss",
+    "vitest",
+    "eslint-astro-typescript"
+  ],
+  "created_at": "2027-01-02T14:49:15.427Z",
+  "updated_at": "2027-01-02T14:49:15.427Z"
+}

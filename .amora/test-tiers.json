@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "timeouts": {
+    "safety_multiplier": 3,
+    "minimum_run_minutes": 2,
+    "ci_overhead_minutes": 2
+  },
+  "docs_only_patterns": [
+    "README.md",
+    "CHANGELOG.md",
+    "docs/**",
+    ".amora/skills/level-3/**"
+  ],
+  "shared_triggers": [
+    "package.json",
+    "package-lock.json",
+    "astro.config.mjs",
+    "tsconfig.json",
+    "eslint.config.mjs",
+    "vitest.config.ts",
+    ".github/workflows/**",
+    "src/styles/**",
+    "src/layouts/**"
+  ],
+  "tiers": {
+    "fast": {
+      "commands": [
+        "npm run typecheck",
+        "npm run lint",
+        "npm run test:unit"
+      ],
+      "measured_minutes": 1
+    },
+    "smoke": {
+      "commands": [
+        "npm run build"
+      ],
+      "measured_minutes": 1
+    },
+    "full": {
+      "commands": [
+        "npm run verify"
+      ],
+      "measured_minutes": 2
+    }
+  },
+  "areas": {
+    "site-lib": {
+      "patterns": [
+        "src/lib/**",
+        "tests/unit/**"
+      ],
+      "commands": [
+        "npm run test:unit"
+      ],
+      "measured_minutes": 1
+    },
+    "pages-and-content": {
+      "patterns": [
+        "src/pages/**",
+        "src/content/**",
+        "src/content.config.ts",
+        "public/**"
+      ],
+      "commands": [
+        "npm run typecheck",
+        "npm run build"
+      ],
+      "measured_minutes": 1
+    }
+  }
+}
