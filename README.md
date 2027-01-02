@@ -86,10 +86,10 @@ Open a new terminal and run **`amora`** (no flags to remember) to launch the int
 ```
 
 1. **Align briefly** — Answer concise questions tailored to your profile (`grouped` or `one_by_one`), skipping everything already clear from your prompt or existing codebase.
-2. **Approve one clear visual plan** — Review scope, architecture rationale, `Given / When / Then` acceptance criteria, and (for UI work) pick `none`, `snapshots`, or `live_preview`. Zero project files are modified before approval.
+2. **Approve one clear visual plan** — Review scope, architecture rationale, `Given / When / Then` acceptance criteria, and (for UI work) confirm via a single unified menu recommending `live_preview` or `snapshots` before committing (or opt out with `none`). Zero project files are modified before approval.
 3. **Execute autonomously in isolation** — Amora works wave by wave inside an isolated Git worktree, running `fast` static and unit gates after each wave and writing secret-sanitized checkpoints so you can pause or switch AIs anytime.
-4. **Verify independently** — A clean-context verifier audits the full diff, runs selective `affected`/`full` tests and diff-scoped security scanners, checks repository purity, and pauses at `UI_REVIEW` if requested.
-5. **Deliver spotless results** — Updates living domain docs and ADRs, finishes Git per your policy, deletes the temporary session and worktree immediately, and presents a crisp summary.
+4. **Verify independently & review visually** — A clean-context verifier audits the full diff, runs selective `affected`/`full` tests and diff-scoped security scanners, checks repository purity, and pauses at `UI_REVIEW` (keeping changes uncommitted across any adjustment rounds until you approve).
+5. **Deliver spotless results** — Updates living domain docs and ADRs, creates one clean commit after approval, finishes Git per your policy, deletes the temporary session and worktree immediately, and presents a crisp summary.
 
 ---
 

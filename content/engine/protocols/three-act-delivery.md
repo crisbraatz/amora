@@ -24,12 +24,13 @@ Use this protocol for every code-changing delivery (`/amora-project` `new`, `/am
    - Decompose work proportionally to complexity: concise plan for small focused fixes; ordered **waves** of small, independently verifiable tasks with disjoint `scope_files` within each wave, `depends_on` (strictly referencing earlier waves), `verification_command`, and testable **`Given / When / Then`** acceptance criteria.
    - Persist the validated plan via `amora-core session plan --project-id <project-id> --session-id <session-id> --file <tmp-plan.json>` using the strict JSON schema `{ "summary": "...", "tasks": [{ "id", "title", "wave", "scope_files", "skills_needed", "depends_on", "acceptance_criteria": [{ "id", "given", "when", "then", "verdict" }], "verification_command", "status" }] }`.
    - Present the visual plan brief formatted for `settings.profile.persona` (`non_developer` vs `developer`) and `settings.profile.explanation_style`, with zero internal engine terms.
-5. **One-Time Graphical UI Review Choice**:
-   - When `has_graphical_ui` is `true` (`web`, `mobile-native`, `desktop`) AND the delivery creates, changes, removes, or fixes user-visible screens/components (`/amora-work` or `/amora-backlog` `Execute` — NOT empty greenfield scaffolds in `/amora-project`), ask the user **once** during planning whether they want to inspect the visual result before finalizing:
-     - `none` — run straight to final delivery without pausing.
-     - `snapshots` — pause with captured screenshots for approval.
-     - `live_preview` — pause with a running local preview and navigation links.
-   - Record their choice on the session (`--ui-review <none|snapshots|live_preview>`).
+5. **One-Time Proactive Graphical UI Review Choice**:
+   - When `has_graphical_ui` is `true` (`web`, `mobile-native`, `desktop`) AND the delivery creates, changes, removes, or fixes user-visible screens/components (`/amora-work` or `/amora-backlog` `Execute` — NOT empty greenfield scaffolds in `/amora-project`), present a **single unified approval menu** that proactively recommends visual review before committing:
+     - `live_preview` *(recommended default)* — pause with a running local preview and navigation links before committing.
+     - `snapshots` — pause with captured screenshots for approval before committing.
+     - `none` — run straight to final commit and delivery without pausing.
+   - If the user replies with a plain approval without explicitly opting out (`none`), default to `live_preview` (or `snapshots` if a local preview is not applicable) — NEVER silently default to `none` on user-visible UI changes.
+   - Record the resolved choice on the session (`--ui-review <none|snapshots|live_preview>`).
 6. **Approval Gate**:
    - Do not modify product code until the user approves the plan (`PLAN_APPROVED`). After approval, run with maximum autonomy until `UI_REVIEW` (if chosen) or final delivery (pausing ONLY if mid-execution discovery requires approving a new Level 2 reference per `l2-curation.md`).
 
@@ -60,8 +61,9 @@ Use this protocol for every code-changing delivery (`/amora-project` `new`, `/am
 ## Act 2 — Optional Visual Review (`UI_REVIEW`)
 
 - Enter ONLY when `ui_review_mode` is `snapshots` or `live_preview`.
+- **NEVER run `git commit` before the user approves**: keep all changes uncommitted in the worktree throughout `EXECUTING`, `VERIFYING`, `UI_REVIEW`, and any adjustment loop.
 - Present the visual snapshots or start the local preview cleanly with concise navigation instructions and invite user feedback.
-- If changes are requested, loop back to `EXECUTING` -> `VERIFYING` -> `UI_REVIEW` until approved.
+- If changes are requested, loop back to `EXECUTING` -> `VERIFYING` -> `UI_REVIEW` (still without committing!) until the user explicitly approves.
 
 ## Domain Sync, Backlog Cleanup, Git Finalization & Session Cleanup (`L3_SYNC` -> `COMPLETED`)
 
@@ -71,7 +73,7 @@ Use this protocol for every code-changing delivery (`/amora-project` `new`, `/am
    - Add or update modular files using short non-sequential IDs: `references/features/<id>-<slug>.md` and `references/decisions/<id>-<slug>.md`.
    - Rebuild the local disposable index (`amora-core l3-index rebuild --project-id <id> --repo <worktree>`).
 3. If this delivery originated from or completed a linked item in `.amora/backlog/{features,tasks,fixes}/`, delete it cleanly via `amora-core backlog delete --repo <worktree> --kind <feature|task|fix> --id <id>`.
-4. Commit concrete final changes in the worktree (Conventional Commits, `en-US`), then sync/rebase and finalize per `settings.workflow.git_finish_policy` via `amora-core worktree finish --repo <repo> --worktree <worktree> --feature-branch <branch> --base-branch <base>` (re-running verification first if `amora-core worktree sync` rebased onto newer base commits).
+4. Create **one single clean commit** of the approved final changes in the worktree (Conventional Commits, `en-US`) ONLY after the user's explicit approval (never split intermediate adjustment tweaks into separate commits prior to approval), then sync/rebase and finalize per `settings.workflow.git_finish_policy` via `amora-core worktree finish --repo <repo> --worktree <worktree> --feature-branch <branch> --base-branch <base>` (re-running verification first if `amora-core worktree sync` rebased onto newer base commits).
    - If `push_needs_remote_setup` is `true`, offer the guided **GitHub** or **GitLab** remote setup fallback (storing `git_remote_provider` per project in `project.json`) or keep the commit local.
 5. **Immediately destroy** the ephemeral session and worktree via `amora-core session destroy --project-id <project-id> --session-id <session-id> --remove-worktree` so zero session debris remains on disk.
 

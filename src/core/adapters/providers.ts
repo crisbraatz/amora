@@ -37,9 +37,9 @@ export const ADAPTER_PROVIDERS: readonly AdapterProviderSpec[] = [
   {
     id: "codex",
     displayName: "OpenAI Codex",
-    format: "command_md",
+    format: "skill_entrypoint_md",
     resolveConfigRoot: (home) => path.join(home, ".codex"),
-    resolveTargetDir: (home) => path.join(home, ".codex", "prompts"),
+    resolveTargetDir: (home) => path.join(home, ".codex", "skills"),
     binaryNames: ["codex"],
   },
   {

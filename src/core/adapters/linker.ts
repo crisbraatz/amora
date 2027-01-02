@@ -272,18 +272,25 @@ export async function reconcileAdapters(
 
       // Remove any obsolete Amora-managed files from previous versions no longer in CANONICAL_COMMANDS
       if (prev) {
+        const cleanedDirs = new Set<string>();
         for (const oldFile of prev.files) {
           const oldNorm = platform === "win32" ? oldFile.path.toLowerCase() : oldFile.path;
           if (!desiredPathSet.has(oldNorm)) {
             await fs.rm(oldFile.path, { force: true }).catch(() => undefined);
-            if (prev.format === "skill_entrypoint_md") {
-              const oldDir = path.dirname(oldFile.path);
-              const remaining = await fs.readdir(oldDir).catch(() => ["keep"]);
-              if (remaining.length === 0) {
-                await fs.rmdir(oldDir).catch(() => undefined);
-              }
-            }
+            cleanedDirs.add(path.dirname(oldFile.path));
             needsWrite = true;
+          }
+        }
+        // Clean up empty obsolete directories left behind by skill folders or target_dir migrations (e.g. ~/.codex/prompts -> ~/.codex/skills)
+        const targetNorm = platform === "win32" ? path.resolve(det.targetDir).toLowerCase() : path.resolve(det.targetDir);
+        for (const oldDir of cleanedDirs) {
+          const oldDirNorm = platform === "win32" ? path.resolve(oldDir).toLowerCase() : path.resolve(oldDir);
+          if (oldDirNorm === targetNorm) {
+            continue;
+          }
+          const remaining = await fs.readdir(oldDir).catch(() => ["keep"]);
+          if (remaining.length === 0) {
+            await fs.rmdir(oldDir).catch(() => undefined);
           }
         }
       }
