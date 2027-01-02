@@ -51,7 +51,7 @@ If the provided path is not initialized, tell the user cleanly and suggest `/amo
 > 2. **Task** — execute a technical improvement, refactoring, architecture work, or maintenance.
 > 3. **Fix** — diagnose and resolve a bug, regression, or failure.
 >
-> 💡 **Recommendation:** `<if fixes_high > 0: "There are <fixes_high> critical (high) fix(es) in the backlog — choose Fix (3) or launch them directly from /amora-backlog." | else if any backlog items exist: "Choose 1, 2, or 3 to start something new now, or use /amora-backlog to pick an already planned item." | else: "Choose Feature (1) to build a new capability.">`
+> 💡 **Recommendation:** `<if fixes_high > 0: "There are <fixes_high> critical (high) fix(es) in the backlog — choose Fix (3) or launch them directly from /amora-backlog." | else if any backlog items exist: "There are <total_backlog> planned item(s) waiting in the backlog — run /amora-backlog to execute one of them, or choose 1, 2, or 3 to start something new now." | else: "Choose Feature (1) to build a new capability.">`
 
 #### Feature Sub-Menu *(only when user picked `1. Feature` without specifying create, change, or remove)*
 
@@ -61,7 +61,7 @@ If the provided path is not initialized, tell the user cleanly and suggest `/amo
 > 2. **Change** — evolve or modify an existing capability.
 > 3. **Remove** — retire an existing capability, cleanly removing code, screens, routes, tests, and docs.
 >
-> 💡 **Recommendation:** `<if 0 documented features: "Create (1) — no features are documented in this project yet." | else: "Choose 1 to build new, 2 to modify, or 3 to remove an existing capability.">`
+> 💡 **Recommendation:** `<if backlog_counts.features > 0 and 0 documented features: "There are <backlog_counts.features> planned feature(s) waiting in the backlog — run /amora-backlog to execute one of them, or choose Create (1) to start a different brand-new capability." | else if backlog_counts.features > 0: "There are <backlog_counts.features> planned feature(s) waiting in /amora-backlog — or choose 1 to build something new, 2 to change, or 3 to remove an existing capability." | else if 0 documented features: "Create (1) — no features are documented in this project yet." | else: "Choose 1 to build new, 2 to modify, or 3 to remove an existing capability.">`
 
 When **`2. Change`** or **`3. Remove`** is chosen without naming a feature, list up to the **5 most recent documented features** from the project's domain docs plus an option to type another feature name.
 
@@ -122,12 +122,14 @@ If `settings.profile.persona === "non_developer"`:
 > **How we'll make sure everything stays solid:**
 > `<1–2 lines explaining automated tests and checks so existing behavior stays intact.>`
 >
-> *(Conditional — ONLY if graphical UI is created, changed, or removed:)*
-> **Would you like to review how it looks visually before I finish?**
-> 1. **No need** — verify everything automatically and wrap up.
-> 2. **Yes, show screenshots** — show me screen captures before finishing.
-> 3. **Yes, run it locally** — start it on my computer so I can click through and approve.
+> *(When any `feature` [create/change/remove], `task`, or `fix` creates, changes, removes, or fixes user-visible graphical UI — unified approval + visual review menu:)*
+> **Ready to begin?**
+> 1. **Approve and run locally for visual review before finishing** *(Recommended)*
+> 2. **Approve and show screenshots before finishing**
+> 3. **Approve and finish automatically without pausing**
+> 4. **Adjust something in the plan first**
 >
+> *(When no graphical UI changes:)*
 > **Ready to begin?**
 > 1. **Approve and start**
 > 2. **Adjust something in the plan**
@@ -145,12 +147,19 @@ If `settings.profile.persona === "developer"`:
 > | **Planned verification** | `<new tests + selective test tier (fast → affected/full)>` |
 > | **Risks / notes** | `<edge cases, migrations, or "low risk">` |
 >
-> *(Conditional — ONLY if graphical UI is created, changed, or removed:)*
-> **Visual review before finishing:** `1. None` · `2. Snapshots` · `3. Local preview`
+> *(When any `feature` [create/change/remove], `task`, or `fix` creates, changes, removes, or fixes user-visible graphical UI — unified approval + proactive visual review menu:)*
+> **Confirm & visual review:**
+> 1. **Approve and pause with local preview before committing** *(Recommended for UI changes)*
+> 2. **Approve and pause with snapshots before committing**
+> 3. **Approve and finish directly** *(skip visual review pause)*
+> 4. **Adjust plan first**
 >
+> *(When no graphical UI changes:)*
 > **Confirm?**
 > 1. **Approve and start execution**
 > 2. **Adjust plan first**
+
+- **Safe UI-review default**: When any `feature`, `task`, or `fix` creates, changes, removes, or fixes user-visible graphical UI and the user replies with a plain approval (e.g., *"Approved"* / *"Go ahead"*) without explicitly choosing option `3` (skip visual review), default to `live_preview` (or `snapshots` if a local server/preview is not applicable) — NEVER silently skip visual review.
 
 ---
 
@@ -164,15 +173,17 @@ Execute per `three-act-delivery.md`:
 
 ---
 
-### Stage 4 — Optional Visual Review *(only when Snapshots or Local preview was chosen in Stage 2)*
+### Stage 4 — Optional Visual Review *(only when Snapshots or Local preview was chosen/defaulted in Stage 2)*
+
+- **NEVER commit before user approval**: Keep all changes uncommitted while presenting the visual review and while applying any user-requested adjustments (`UI_REVIEW -> EXECUTING -> VERIFYING -> UI_REVIEW`). Create the single final commit ONLY after the user chooses **`1. Approve and finish delivery`**.
 
 > 👀 **Visual review — `<title>`**
 > `<If Snapshots: display screen captures of the main views/states.>`
 > `<If Local preview: "Local preview is running at <URL> — check these flows:" + 2–4 concise items.>`
 >
 > **How does it look?**
-> 1. **Approve and finish delivery**
-> 2. **Request adjustments** *(describe what to tweak)*
+> 1. **Approve and finish delivery** *(saves one clean commit)*
+> 2. **Request adjustments** *(describe what to tweak — nothing is committed until you approve)*
 
 ---
 

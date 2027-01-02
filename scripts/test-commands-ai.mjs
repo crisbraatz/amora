@@ -283,7 +283,7 @@ async function copyDirRewritingAmoraHome(srcDir, dstDir, amoraHome) {
 
 async function stageSandboxAmoraHome(tmpRoot) {
   const pkg = JSON.parse(await fs.readFile(path.join(REPO_ROOT, "package.json"), "utf8"));
-  const version = String(pkg.version ?? "0.1.5");
+  const version = String(pkg.version ?? "1.0.0");
   const amoraHome = path.join(tmpRoot, "amora-home");
   await fs.mkdir(path.join(amoraHome, "bin"), { recursive: true });
   await fs.mkdir(path.join(amoraHome, "runtime", "dist"), { recursive: true });

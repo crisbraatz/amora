@@ -383,7 +383,7 @@ async function main() {
     allErrors.push(...res.errors);
   }
 
-  // 3. Validate canonical commands directory (exact 13-command parity + invariants)
+  // 3. Validate canonical commands directory (exact 8-command parity + invariants)
   if (shouldRun("commands")) {
     if (!fs.existsSync(COMMANDS_DIR)) {
       allErrors.push("Missing content/commands/ directory.");

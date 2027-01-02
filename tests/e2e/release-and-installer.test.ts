@@ -221,12 +221,15 @@ await describe("E2E release packaging and real POSIX installer", async () => {
 
       // Verify all 8 commands were linked into Claude, Codex, and Antigravity (0 internal skills exposed)
       const claudeCmds = (await fs.readdir(path.join(fakeHome, ".claude", "commands"))).sort();
-      const codexCmds = (await fs.readdir(path.join(fakeHome, ".codex", "prompts"))).sort();
+      const codexSkills = (await fs.readdir(path.join(fakeHome, ".codex", "skills"))).sort();
       const agySkills = (await fs.readdir(path.join(fakeHome, ".gemini", "config", "skills"))).sort();
       assert.equal(claudeCmds.length, 8);
       assert.equal(claudeCmds.length, CANONICAL_COMMANDS.length);
-      assert.equal(codexCmds.length, CANONICAL_COMMANDS.length);
+      assert.equal(codexSkills.length, CANONICAL_COMMANDS.length);
       assert.equal(agySkills.length, CANONICAL_COMMANDS.length);
+      assert.ok(!codexSkills.includes("skill-architect"));
+      assert.ok(!codexSkills.includes("brand-identity"));
+      assert.ok(!codexSkills.includes("security-engineering"));
       assert.ok(!agySkills.includes("skill-architect"));
       assert.ok(!agySkills.includes("brand-identity"));
       assert.ok(!agySkills.includes("security-engineering"));

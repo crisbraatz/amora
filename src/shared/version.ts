@@ -23,6 +23,6 @@ export function getAmoraVersion(): string {
       // Try next candidate
     }
   }
-  cachedVersion = "0.1.0";
+  cachedVersion = "1.0.0";
   return cachedVersion;
 }

@@ -209,7 +209,7 @@ await describe("flagless public TUI entrypoint (amora) and underlying doctor/upd
             JSON.stringify({
               version: "1.1.0",
               artifacts: {
-                posix: { url: "https://example.test/amora-0.4.0.tar.gz", sha256: validArchiveSha },
+                posix: { url: "https://example.test/amora-v1.1.0-posix.tar.gz", sha256: validArchiveSha },
               },
             }),
             { status: 200, headers: { "Content-Type": "application/json" } },

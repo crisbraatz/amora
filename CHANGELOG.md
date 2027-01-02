@@ -6,6 +6,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [1.0.1] - 2027-01-02
+
+### Fixed
+
+- **OpenAI Codex canonical skill discovery (`~/.codex/skills/<cmd>/SKILL.md`)**: Switched the `codex` adapter from deprecated `~/.codex/prompts/<cmd>.md` (removed in Codex CLI `>= 0.117.0`) to `skill_entrypoint_md` under `~/.codex/skills/<cmd>/SKILL.md` so all 8 canonical `/amora*` commands appear natively in Codex (`$` / `/skills`). Reconciling an existing `1.0.0` installation automatically migrates the 8 entrypoints and cleans up legacy Amora files (and empty `prompts/`) without touching user-owned files.
+- **Backlog-aware Feature Sub-Menu in `/amora-work`**: Updated Stage 0B and the Feature Sub-Menu recommendations so projects with planned backlog features direct users to `/amora-backlog` instead of recommending `Create (1)` solely because zero features are documented yet.
+- **Proactive UI Review & Zero Premature Commits (`amora-work` & `three-act-delivery.md`)**: Replaced the competing numbered lists in Stage 2 with a single unified approval + visual review menu recommending local preview/snapshots for graphical UI changes, prevented silent fallback to `none` on plain approvals, and enforced zero `git commit` calls until the user explicitly approves the visual review and any adjustment rounds.
+
 ## [1.0.0] - 2027-01-02
 
 ### Added

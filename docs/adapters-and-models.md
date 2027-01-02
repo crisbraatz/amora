@@ -11,7 +11,7 @@ Amora registers **exclusively** the **8 canonical `/amora*` command entrypoints*
 | Adapter ID | AI Assistant | Entrypoint Format | Global Target Path |
 | :--- | :--- | :--- | :--- |
 | `claude` | **Claude Code** | `command_md` | `~/.claude/commands/<cmd>.md` |
-| `codex` | **OpenAI Codex** | `command_md` | `~/.codex/prompts/<cmd>.md` |
+| `codex` | **OpenAI Codex** | `skill_entrypoint_md` | `~/.codex/skills/<cmd>/SKILL.md` |
 | `antigravity` | **Google Antigravity** | `skill_entrypoint_md` | `~/.gemini/config/skills/<cmd>/SKILL.md` |
 | `cursor` | **Cursor** | `command_md` | `~/.cursor/commands/<cmd>.md` |
 | `windsurf` | **Windsurf** | `command_md` | `~/.codeium/windsurf/global_workflows/<cmd>.md` |
@@ -20,7 +20,7 @@ Amora registers **exclusively** the **8 canonical `/amora*` command entrypoints*
 | `roo` | **Roo Code** | `command_md` | `~/.roo/commands/<cmd>.md` |
 | `cline` | **Cline** | `command_md` | `~/.cline/workflows/<cmd>.md` |
 
-- Assistants without a dedicated slash-commands directory (`antigravity`, `copilot`) receive valid YAML frontmatter (`name` + concise jargon-free `description`) strictly for the 8 `/amora*` command entrypoints — **never** for Level 1, Level 2, Level 3, `brand-identity`, or `skill-architect`.
+- Assistants using the Agent Skills entrypoint format (`codex`, `antigravity`, `copilot`) receive valid YAML frontmatter (`name` + concise jargon-free `description`) strictly for the 8 `/amora*` command entrypoints — **never** for Level 1, Level 2, Level 3, `brand-identity`, or `skill-architect`.
 
 ---
 

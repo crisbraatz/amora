@@ -20,23 +20,6 @@ await describe("canonical 8 /amora* commands and internal protocols", async () =
     const expected = CANONICAL_COMMANDS.map((c) => `${c.id}.md`).sort();
     assert.deepEqual(files, expected);
 
-    // Ensure every legacy command file was completely deleted
-    for (const legacy of [
-      "amora-project-new.md",
-      "amora-project-onboard.md",
-      "amora-project-audit.md",
-      "amora-project-task.md",
-      "amora-project-update-skills.md",
-      "amora-feature-add.md",
-      "amora-feature-change.md",
-      "amora-feature-remove.md",
-      "amora-fix.md",
-      "amora-session-resume.md",
-      "amora-session-cancel.md",
-    ]) {
-      assert.equal(files.includes(legacy), false, `Obsolete command file still exists: ${legacy}`);
-    }
-
     for (const file of files) {
       const content = await fs.readFile(path.join(COMMANDS_DIR, file), "utf8");
       assert.ok(content.includes("amora-core preflight"), `${file} missing preflight`);
@@ -133,6 +116,9 @@ await describe("canonical 8 /amora* commands and internal protocols", async () =
     assert.ok(workMd.includes("NEVER performs general dependency bumps"));
     assert.ok(workMd.includes("project remove-l2"));
     assert.ok(workMd.includes("5 most recent documented features"));
+    assert.ok(workMd.includes("backlog_counts.features > 0"));
+    assert.ok(workMd.includes("Safe UI-review default"));
+    assert.ok(workMd.includes("NEVER commit before user approval"));
 
     const sessionMd = await fs.readFile(path.join(COMMANDS_DIR, "amora-session.md"), "utf8");
     assert.ok(sessionMd.includes("NEVER display raw session IDs"));
@@ -154,5 +140,7 @@ await describe("canonical 8 /amora* commands and internal protocols", async () =
     const threeActMd = await fs.readFile(path.join(PROTOCOLS_DIR, "three-act-delivery.md"), "utf8");
     assert.ok(threeActMd.includes("amora-core security ensure"));
     assert.ok(threeActMd.includes("amora-core security run"));
+    assert.ok(threeActMd.includes("NEVER silently default to `none`"));
+    assert.ok(threeActMd.includes("NEVER run `git commit` before the user approves"));
   });
 });

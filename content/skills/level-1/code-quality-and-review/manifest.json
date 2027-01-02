@@ -168,7 +168,7 @@
   ],
   "security_baseline": {
     "path": "security-baseline.json",
-    "sha256": "f6c81ad03d13afcb0783c730facc684716b65b06cf80b14b2d84c4a7a249f591",
+    "sha256": "c396eb52f0ead69f1349867fb0ea9e40b1c6a8592276c656be44f7961003ca70",
     "approved_by": "user",
     "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'code-quality-and-review'."
   }

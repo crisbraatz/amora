@@ -27,7 +27,7 @@ Amora uses three deterministic test tiers (`fast`, `affected`, `full`) controlle
 npm ci
 npm run test:fast       # Typecheck, ESLint (--max-warnings=0), build, pure unit tests (~10s)
 npm run test:affected   # Fast + smoke set + only impacted areas/skills from Git diff (Linux-first on CI)
-npm run test:full       # 100% unit, integration, E2E, all 20 skills verify:content, 39 Python tests
+npm run test:full       # 100% unit, integration, E2E, all 22 skills verify:content, Python test suites
 npm run test:plan       # Preview the deterministic plan JSON for the current diff
 ```
 
@@ -36,7 +36,7 @@ npm run test:plan       # Preview the deterministic plan JSON for the current di
 
 ### Multi-Provider AI Command Behavior Tests (Optional Local Suite)
 
-To test all 13 `/amora*` commands end-to-end against realistic non-committed sandbox projects (using an isolated temporary `AMORA_HOME` that never touches `~/.amora/`), run:
+To test all 8 `/amora*` commands end-to-end against realistic non-committed sandbox projects (using an isolated temporary `AMORA_HOME` that never touches `~/.amora/`), run:
 
 ```bash
 npm run test:commands:ai
@@ -55,7 +55,7 @@ Amora **never publishes pre-release builds to end users**. To prevent broken fin
 
 1. **Pull Requests**: Contributors record user-facing changes under `## [Unreleased]` in `CHANGELOG.md`.
 2. **Release Preparation**: Maintainers bump `package.json` to stable `X.Y.Z`, move `[Unreleased]` entries to `## [X.Y.Z] - YYYY-MM-DD` in `CHANGELOG.md`, and merge to `main`.
-3. **Internal RC Validation Tag**: Maintainers push an internal release-candidate tag `vX.Y.Z-rc.N` (e.g., `v0.1.0-rc.1`).
+3. **Internal RC Validation Tag**: Maintainers push an internal release-candidate tag `vX.Y.Z-rc.N` (e.g., `v1.0.0-rc.1`).
    - RC tags **never** create a GitHub Release and remain permanently rejected by `install.sh`, `install.ps1`, and `amora --update`.
    - The release workflow validates `package.json`, `CHANGELOG.md`, and runs the full multi-OS verification matrix (`ubuntu-latest`, `macos-latest`, `windows-latest`), installer lints, E2E tests, and `verify:content`.
 4. **Automatic Final Promotion**: Only when 100% of RC checks succeed does the workflow automatically create and push the immutable stable tag `vX.Y.Z` on the exact verified commit and atomically publish the GitHub Release (draft -> `Latest`).

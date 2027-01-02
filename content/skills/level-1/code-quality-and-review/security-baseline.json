@@ -4,7 +4,7 @@
   "rules": [],
   "fingerprints": [
     {
-      "hash": "sha256:65471ad632644f3130e4a473bf216e41034f7672846f4757ff4a42a1245af87f",
+      "hash": "sha256:3338d276dd9b1d73f29a749b1cc6af7caf71d3f7e699d5ac5a581e6ecff05f67",
       "rule_id": "LP3",
       "file": "SKILL.md",
       "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'code-quality-and-review'."
@@ -82,7 +82,7 @@
       "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'code-quality-and-review'."
     },
     {
-      "hash": "sha256:689109030cd3a4d1639345e73c9188e0c71b4d696a0255df7e66e725cd658bab",
+      "hash": "sha256:41541ef3e6c3d9fc247b5442d8122359a6ab733931a51d5be54ffa67c446f49e",
       "rule_id": "AE1",
       "file": "SKILL.md",
       "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'code-quality-and-review'."

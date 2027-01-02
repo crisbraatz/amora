@@ -23,10 +23,11 @@ Single Plan Approval           Independent Verifier             live_preview)   
 2. **Selective Context Resolution**: `amora-core context resolve` loads ONLY the Level 1 disciplines matching the project's active surface(s), the project's curated Level 2 guides, and relevant Level 3 business domain documents via local SQLite3 FTS5 search — keeping the AI's context window clean and focused.
 3. **Proportional Wave Plan**: Amora drafts a plan proportional to the task (concise for a focused fix; wave-ordered task DAG for larger features) with explicit `scope_files`, cross-wave `depends_on`, `verification_command`, and testable **`Given / When / Then`** acceptance criteria persisted via `amora-core session plan`.
 4. **Profile-Adapted Visual Planning Brief**: Presents the plan in chat using the user's preferred language and profile (`non_developer` or `developer`), focused strictly on the user's product with zero leaked internal engine jargon.
-5. **One-Time Visual Review Choice (Graphical Surfaces Only)**: For `web`, `mobile-native`, or `desktop` deliveries that create, alter, remove, or fix visible UI (`/amora-work` or `/amora-backlog` `Execute` — omitted on empty greenfield scaffolds), Amora asks once during planning how you want to inspect visual output:
-   - `none` — run straight through verification to delivery
-   - `snapshots` — pause at `UI_REVIEW` with captured visual snapshots/screenshots
-   - `live_preview` — pause at `UI_REVIEW` with a running local preview and exact navigation instructions
+5. **One-Time Proactive Visual Review Choice (Graphical Surfaces Only)**: For `web`, `mobile-native`, or `desktop` deliveries that create, alter, remove, or fix visible UI (`/amora-work` or `/amora-backlog` `Execute` — omitted on empty greenfield scaffolds), Amora presents a single unified approval menu that proactively recommends inspecting the UI before committing:
+   - `live_preview` *(recommended default)* — pause at `UI_REVIEW` with a running local preview and exact navigation instructions before committing
+   - `snapshots` — pause at `UI_REVIEW` with captured visual snapshots/screenshots before committing
+   - `none` — opt out of visual review and run straight through verification to commit and delivery
+   - If you reply with a plain approval without explicitly opting out (`none`), Amora defaults safely to `live_preview` (or `snapshots`) instead of silently skipping `UI_REVIEW`.
 6. **Hard Approval Gate**: Zero project files are modified until you explicitly approve the plan (`PLAN_APPROVED`).
 
 ### Execute Small (Isolated Autonomous Waves)
@@ -48,13 +49,13 @@ Before touching `UI_REVIEW` or delivery, a clean-context **Independent Verifier*
 
 ### Act 2 — Optional UI Review (`UI_REVIEW`)
 
-Entered **only** when `ui_review_mode` is `snapshots` or `live_preview`. Any requested visual or behavioral tweak loops cleanly through `UI_REVIEW -> EXECUTING -> VERIFYING -> UI_REVIEW` until you approve.
+Entered **only** when `ui_review_mode` is `snapshots` or `live_preview`. All changes remain **uncommitted** inside the isolated worktree throughout `UI_REVIEW` and any requested visual or behavioral tweak loop (`UI_REVIEW -> EXECUTING -> VERIFYING -> UI_REVIEW`) — Amora creates a single clean commit only after you explicitly approve the final result.
 
 ### Level 3 Sync, Conflict-Safe Rebase & Immediate Cleanup (`L3_SYNC -> COMPLETED`)
 
 1. Updates living Markdown documentation under `<repo>/.amora/skills/level-3/business-domain/` (`SKILL.md`, `references/features/<id>-<slug>.md`, `references/decisions/<id>-<slug>.md`) and rebuilds the disposable local FTS5 index.
 2. Deletes the corresponding backlog file under `.amora/backlog/{features,tasks,fixes}/` if the delivery completed a tracked backlog item.
-3. Rebases cleanly onto the base branch via `amora-core worktree sync` (aborting cleanly with an exact conflict list if conflicts exist), re-verifies, and finishes according to `git_finish_policy` (`feature_branch` or `merge_to_base` × `push_on_finish` true/false, offering guided GitHub/GitLab setup if pushing fails).
+3. Creates **one single clean Conventional Commit** (`en-US`) of the approved changes, rebases cleanly onto the base branch via `amora-core worktree sync` (aborting cleanly with an exact conflict list if conflicts exist), re-verifies, and finishes according to `git_finish_policy` (`feature_branch` or `merge_to_base` × `push_on_finish` true/false, offering guided GitHub/GitLab setup if pushing fails).
 4. **Immediate Ephemeral Cleanup**: Deletes the session directory (`~/.amora/sessions/<project-id>/<session-id>/`) and Git worktree (`~/.amora/worktrees/<project-id>/<session-id>/`) immediately upon completion — zero session debris left globally or inside your repository.
 
 ### Act 3 — Visual Delivery Brief
