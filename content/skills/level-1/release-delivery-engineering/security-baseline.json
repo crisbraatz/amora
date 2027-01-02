@@ -1,0 +1,91 @@
+{
+  "version": 2,
+  "scanner_version": "2.14.0",
+  "rules": [],
+  "fingerprints": [
+    {
+      "hash": "sha256:8b80b31bbce6174d1c8842c05d112ad781b197c40873d5b8cfb0d8480ed85735",
+      "rule_id": "AE4",
+      "file": "upstream/semver-spec/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled shipping-and-launch technical prose."
+    },
+    {
+      "hash": "sha256:076d3a713e8e30cc1347548284cb4bcee9dde61916486eb724c48169570bb353",
+      "rule_id": "LP3",
+      "file": "SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled shipping-and-launch technical prose."
+    },
+    {
+      "hash": "sha256:bf042536f0badacd5113d9379ecd5fb779b2f329a6a2e192add54dbd6ac7b37e",
+      "rule_id": "RP1",
+      "file": "references/bundled/addy-shipping-launch/references/shared/performance-checklist.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled shipping-and-launch technical prose."
+    },
+    {
+      "hash": "sha256:f8e039b47e7346b8d75e376fc9464494b640edb045e67c8f2437322508147488",
+      "rule_id": "RP1",
+      "file": "references/bundled/addy-shipping-launch/references/shared/performance-checklist.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled shipping-and-launch technical prose."
+    },
+    {
+      "hash": "sha256:f21aa33717a602b04fadfc59a45d99da04cbeac5137cfbad5a33eefdd2312f1c",
+      "rule_id": "RP1",
+      "file": "references/bundled/addy-shipping-launch/references/shared/performance-checklist.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled shipping-and-launch technical prose."
+    },
+    {
+      "hash": "sha256:6366069913c25d7a730d4e94b1a6aabe72984722824b25452b773462ae4be977",
+      "rule_id": "RP1",
+      "file": "references/bundled/addy-shipping-launch/references/shared/performance-checklist.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled shipping-and-launch technical prose."
+    },
+    {
+      "hash": "sha256:94b21e8778cab52fc9da9e92fee3930200edad613764f251c9dab4691e746a5b",
+      "rule_id": "RP1",
+      "file": "upstream/addy-shipping-launch/references/shared/performance-checklist.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled shipping-and-launch technical prose."
+    },
+    {
+      "hash": "sha256:337805468bdbef0dc231190f087e05e0d9581dfeb11af1ebfd1d7f0f457b9c1a",
+      "rule_id": "RP1",
+      "file": "upstream/addy-shipping-launch/references/shared/performance-checklist.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled shipping-and-launch technical prose."
+    },
+    {
+      "hash": "sha256:dff6bfd4eaaf014ff39abc3c5104862968c5d763d1fac98ca5a2c98954fc8a16",
+      "rule_id": "RP1",
+      "file": "upstream/addy-shipping-launch/references/shared/performance-checklist.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled shipping-and-launch technical prose."
+    },
+    {
+      "hash": "sha256:c0da1a02450cf4212340f399eb1a9711a6eddff054df7af8ffc5ae92791d0bef",
+      "rule_id": "RP1",
+      "file": "upstream/addy-shipping-launch/references/shared/performance-checklist.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled shipping-and-launch technical prose."
+    },
+    {
+      "hash": "sha256:6fadbbd7a74771c07afff6b345ab419ed8e68a622d11e98ec094e68aff0b7be4",
+      "rule_id": "AR2",
+      "file": "references/bundled/addy-shipping-launch/GUIDE.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled shipping-and-launch technical prose."
+    },
+    {
+      "hash": "sha256:b11ee22cd7c075b721d5a750cbffa3224377e695c504a734841cf83a79bfd2b1",
+      "rule_id": "AR2",
+      "file": "upstream/addy-shipping-launch/SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled shipping-and-launch technical prose."
+    },
+    {
+      "hash": "sha256:e20b589b9a1c214b773f2fcaeb64097df3da6b7e4f8cd91cf00d07693c11e4ca",
+      "rule_id": "EA4",
+      "file": "references/bundled/addy-shipping-launch/references/shared/performance-checklist.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled shipping-and-launch technical prose."
+    },
+    {
+      "hash": "sha256:bb1e3325c0f628df7fc44053b6a5562fa04077c45cbc249a37205d734f0d5a0a",
+      "rule_id": "EA4",
+      "file": "upstream/addy-shipping-launch/references/shared/performance-checklist.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled shipping-and-launch technical prose."
+    }
+  ]
+}

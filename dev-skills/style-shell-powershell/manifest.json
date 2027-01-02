@@ -1,0 +1,252 @@
+{
+  "schema_version": "1.0",
+  "generator": "skill-architect",
+  "skill_name": "style-shell-powershell",
+  "description": "Enforces safe, portable, readable POSIX sh and PowerShell 5.1+/7+ installer scripting with ShellCheck and PSScriptAnalyzer static quality standards.",
+  "created_at": "2027-01-02T18:56:53Z",
+  "updated_at": "2027-01-02T18:57:19Z",
+  "coverage_areas": [
+    {
+      "id": "posix-sh-portability",
+      "title": "POSIX sh Portability",
+      "status": "covered",
+      "source_ids": [
+        "posix-shell-command-spec"
+      ],
+      "active_modules": [
+        "references/posix-sh-portability.md"
+      ]
+    },
+    {
+      "id": "shell-readability-and-safety",
+      "title": "Shell Readability and Defensive Safety",
+      "status": "covered",
+      "source_ids": [
+        "google-shell-style-guide"
+      ],
+      "active_modules": [
+        "references/shell-readability-and-safety.md"
+      ]
+    },
+    {
+      "id": "powershell-safety-and-idioms",
+      "title": "PowerShell Safety and Idioms",
+      "status": "covered",
+      "source_ids": [
+        "ms-powershell-dev-guidelines"
+      ],
+      "active_modules": [
+        "references/powershell-safety-and-idioms.md"
+      ]
+    },
+    {
+      "id": "powershell-static-analysis",
+      "title": "PowerShell Static Analysis (PSScriptAnalyzer)",
+      "status": "covered",
+      "source_ids": [
+        "ms-psscriptanalyzer-rules"
+      ],
+      "active_modules": [
+        "references/powershell-static-analysis.md"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "google-shell-style-guide",
+      "kind": "official_documentation",
+      "title": "Google Shell Style Guide",
+      "criterion": 2,
+      "authority": {
+        "organization": "Google",
+        "author": null,
+        "role": "Reference Engineering Organization"
+      },
+      "proof": [
+        {
+          "type": "reference_company_evidence",
+          "url": "https://github.com/google/styleguide",
+          "summary": "Industry-reference multi-language engineering style guide repository maintained by Google for production shell readability and defensive patterns."
+        }
+      ],
+      "canonical_urls": [
+        "https://google.github.io/styleguide/shellguide.html"
+      ],
+      "snapshot_path": "upstream/google-shell-style-guide",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T18:57:17Z",
+      "covered_areas": [
+        "shell-readability-and-safety"
+      ],
+      "active_modules": [
+        "references/shell-readability-and-safety.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "d3fe3d2b9eb819c629e5c76295cfc40650f813242072c29972622bdc0f32f0fe",
+          "bytes": 34821
+        }
+      },
+      "source_ref": "\"6b2330dc-17a5c\"",
+      "license": "CC-BY-3.0",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [
+          "sh",
+          "shellcheck"
+        ],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "ms-powershell-dev-guidelines",
+      "kind": "official_documentation",
+      "title": "Microsoft PowerShell Strongly Encouraged Development Guidelines",
+      "criterion": 4,
+      "authority": {
+        "organization": "Microsoft",
+        "author": null,
+        "role": "Official PowerShell Maintainer"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://learn.microsoft.com/en-us/powershell/scripting/developer/cmdlet/strongly-encouraged-development-guidelines",
+          "summary": "Official Microsoft Learn reference for PowerShell parameter design, error handling, and script safety."
+        }
+      ],
+      "canonical_urls": [
+        "https://learn.microsoft.com/en-us/powershell/scripting/developer/cmdlet/strongly-encouraged-development-guidelines"
+      ],
+      "snapshot_path": "upstream/ms-powershell-dev-guidelines",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T18:57:18Z",
+      "covered_areas": [
+        "powershell-safety-and-idioms"
+      ],
+      "active_modules": [
+        "references/powershell-safety-and-idioms.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "78df2768f2df5c5eab88ae2a19744e8361f0aef760a423008b68c3b3441fb600",
+          "bytes": 20899
+        }
+      },
+      "source_ref": "\"wmIjAxHrzWeFxwxNDsqggDUnQBI=\"",
+      "license": "CC-BY-4.0",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [
+          "pwsh"
+        ],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "ms-psscriptanalyzer-rules",
+      "kind": "official_documentation",
+      "title": "Microsoft PSScriptAnalyzer Rules Reference",
+      "criterion": 4,
+      "authority": {
+        "organization": "Microsoft",
+        "author": null,
+        "role": "Official PowerShell Maintainer"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://learn.microsoft.com/en-us/powershell/utility-modules/psscriptanalyzer/rules/readme",
+          "summary": "Official Microsoft Learn catalog of PSScriptAnalyzer static analysis rules for PowerShell 5.1 and 7+ scripts."
+        }
+      ],
+      "canonical_urls": [
+        "https://learn.microsoft.com/en-us/powershell/utility-modules/psscriptanalyzer/rules/readme"
+      ],
+      "snapshot_path": "upstream/ms-psscriptanalyzer-rules",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T18:57:19Z",
+      "covered_areas": [
+        "powershell-static-analysis"
+      ],
+      "active_modules": [
+        "references/powershell-static-analysis.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "795176d21b811850fc726e4789742adcfa0eb2a731fc3da4adf6b0042aa81a6e",
+          "bytes": 5430
+        }
+      },
+      "source_ref": "\"kq+OBww4pHadL92xbK7JV3geqDs=\"",
+      "license": "CC-BY-4.0",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [
+          "pwsh"
+        ],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "posix-shell-command-spec",
+      "kind": "official_documentation",
+      "title": "POSIX.1-2024 Shell Command Language Specification",
+      "criterion": 4,
+      "authority": {
+        "organization": "The Open Group / IEEE",
+        "author": null,
+        "role": "Standards Body"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/V3_chap02.html",
+          "summary": "Normative IEEE Std 1003.1 (POSIX.1-2024) specification defining portable shell quoting, parameter expansion, and exit status."
+        }
+      ],
+      "canonical_urls": [
+        "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/V3_chap02.html"
+      ],
+      "snapshot_path": "upstream/posix-shell-command-spec",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T18:57:14Z",
+      "covered_areas": [
+        "posix-sh-portability"
+      ],
+      "active_modules": [
+        "references/posix-sh-portability.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "6fd49d79965b7904846d143b818e4744ef1eda0966bad0bd91aa65772c817711",
+          "bytes": 234180
+        }
+      },
+      "source_ref": "sha256:6fd49d79965b7904",
+      "license": "Standard Reference",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [
+          "sh",
+          "shellcheck"
+        ],
+        "packages": []
+      },
+      "account_requirements": []
+    }
+  ],
+  "security_baseline": {
+    "path": "security-baseline.json",
+    "sha256": "132381585a9e0a3329b8c2e6be261c4dfd3b1f6d71e4cd7bbc5c4a7d6dcb2697",
+    "approved_by": "user",
+    "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream Google Shell Style Guide defensive rm examples."
+  }
+}

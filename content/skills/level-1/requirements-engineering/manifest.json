@@ -1,0 +1,272 @@
+{
+  "schema_version": "1.0",
+  "generator": "skill-architect",
+  "skill_name": "requirements-engineering",
+  "description": "Guides product discovery, spec-first engineering, unambiguous RFC 2119 requirements, and testable Given/When/Then acceptance criteria across all software types.",
+  "created_at": "2027-01-02T19:57:44Z",
+  "updated_at": "2027-01-02T19:57:52Z",
+  "coverage_areas": [
+    {
+      "id": "spec-first-engineering",
+      "title": "Spec-First Engineering",
+      "status": "covered",
+      "source_ids": [
+        "addy-spec-driven"
+      ],
+      "active_modules": [
+        "references/bundled/addy-spec-driven/GUIDE.md"
+      ]
+    },
+    {
+      "id": "product-discovery-frameworks",
+      "title": "Product Discovery Frameworks",
+      "status": "covered",
+      "source_ids": [
+        "addy-idea-refine-knowledge"
+      ],
+      "active_modules": [
+        "references/bundled/addy-idea-refine-knowledge/examples.md",
+        "references/bundled/addy-idea-refine-knowledge/frameworks.md",
+        "references/bundled/addy-idea-refine-knowledge/refinement-criteria.md"
+      ]
+    },
+    {
+      "id": "unambiguous-requirements",
+      "title": "Unambiguous Requirements Specification",
+      "status": "covered",
+      "source_ids": [
+        "rfc-2119-requirements"
+      ],
+      "active_modules": [
+        "references/unambiguous-requirements.md"
+      ]
+    },
+    {
+      "id": "given-when-then-acceptance",
+      "title": "Given/When/Then Acceptance Criteria",
+      "status": "covered",
+      "source_ids": [
+        "cucumber-gherkin-ref"
+      ],
+      "active_modules": [
+        "references/given-when-then-acceptance.md"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "addy-idea-refine-knowledge",
+      "kind": "skill",
+      "title": "Idea Refinement Frameworks",
+      "criterion": 3,
+      "authority": {
+        "organization": "Anthropic (formerly Google Chrome Engineering)",
+        "author": "Addy Osmani",
+        "role": "Distinguished Engineering Leader & Author"
+      },
+      "proof": [
+        {
+          "type": "affiliation",
+          "url": "https://addyosmani.com/about/",
+          "summary": "Official biography confirming Addy Osmani's engineering leadership at Google Chrome and Anthropic relevant to product idea refinement and scoping criteria."
+        },
+        {
+          "type": "distinction",
+          "url": "https://github.com/addyosmani",
+          "summary": "Published author and creator of widely adopted open-source engineering standards and agent skills covering product idea refinement and scoping criteria."
+        }
+      ],
+      "canonical_urls": [
+        "https://github.com/addyosmani/agent-skills/tree/main/skills/idea-refine"
+      ],
+      "snapshot_path": "upstream/addy-idea-refine-knowledge",
+      "snapshot_format": "verbatim_tree",
+      "retrieved_at": "2027-01-02T19:57:49Z",
+      "covered_areas": [
+        "product-discovery-frameworks"
+      ],
+      "active_modules": [
+        "references/bundled/addy-idea-refine-knowledge/examples.md",
+        "references/bundled/addy-idea-refine-knowledge/frameworks.md",
+        "references/bundled/addy-idea-refine-knowledge/refinement-criteria.md"
+      ],
+      "files": {
+        "SKILL.md": {
+          "sha256": "c226c1cd369bef2671073f5fd1f4108731691f725ef28f8c8c01d247c214d0c3",
+          "bytes": 9404
+        },
+        "examples.md": {
+          "sha256": "563204bfbf2f80a444151695205af4cb759e722b3d1e5460e08f278a69c89ba1",
+          "bytes": 20284
+        },
+        "frameworks.md": {
+          "sha256": "161ebc18fdf2d996bc62a87a2d747cf1bf53548354f8925de25c732c27f00309",
+          "bytes": 5404
+        },
+        "refinement-criteria.md": {
+          "sha256": "1ca2973a4d01b5cb37ab7ddb2eff77fa4e792634a33d0ce44961c068fc88d51a",
+          "bytes": 5738
+        },
+        "scripts/idea-refine.sh": {
+          "sha256": "f02a52408a4218047c032d221483abfbb48d11f090bb4915965c7419bf2e0e47",
+          "bytes": 342
+        }
+      },
+      "source_ref": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "license": "MIT",
+      "usage_mode": "partial_as_is",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "addy-spec-driven",
+      "kind": "skill",
+      "title": "Spec-Driven Development",
+      "criterion": 3,
+      "authority": {
+        "organization": "Anthropic (formerly Google Chrome Engineering)",
+        "author": "Addy Osmani",
+        "role": "Distinguished Engineering Leader & Author"
+      },
+      "proof": [
+        {
+          "type": "affiliation",
+          "url": "https://addyosmani.com/about/",
+          "summary": "Official biography confirming Addy Osmani's engineering leadership at Google Chrome and Anthropic relevant to specification-first software development."
+        },
+        {
+          "type": "distinction",
+          "url": "https://github.com/addyosmani",
+          "summary": "Published author and creator of widely adopted open-source engineering standards and agent skills covering specification-first software development."
+        }
+      ],
+      "canonical_urls": [
+        "https://github.com/addyosmani/agent-skills/tree/main/skills/spec-driven-development"
+      ],
+      "snapshot_path": "upstream/addy-spec-driven",
+      "snapshot_format": "verbatim_tree",
+      "retrieved_at": "2027-01-02T19:57:46Z",
+      "covered_areas": [
+        "spec-first-engineering"
+      ],
+      "active_modules": [
+        "references/bundled/addy-spec-driven/GUIDE.md"
+      ],
+      "files": {
+        "SKILL.md": {
+          "sha256": "fe96f4a4bfe091f82572e8d89c218e02497a6cc0768aa2c1c178206e842ef054",
+          "bytes": 17104
+        }
+      },
+      "source_ref": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "license": "MIT",
+      "usage_mode": "full_as_is",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "cucumber-gherkin-ref",
+      "kind": "official_documentation",
+      "title": "Official Gherkin Reference",
+      "criterion": 4,
+      "authority": {
+        "organization": "Cucumber / SmartBear",
+        "author": null,
+        "role": "Official Gherkin Maintainer"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://cucumber.io/docs/gherkin/reference/",
+          "summary": "Official Cucumber specification defining testable Given/When/Then behavioral acceptance syntax."
+        }
+      ],
+      "canonical_urls": [
+        "https://cucumber.io/docs/gherkin/reference/"
+      ],
+      "snapshot_path": "upstream/cucumber-gherkin-ref",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T19:57:52Z",
+      "covered_areas": [
+        "given-when-then-acceptance"
+      ],
+      "active_modules": [
+        "references/given-when-then-acceptance.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "d41164348196b153f9fc5f255a9800705fd88c20152593899cfd5f33cd5f4232",
+          "bytes": 18366
+        }
+      },
+      "source_ref": "sha256:d41164348196b153",
+      "license": "MIT",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "rfc-2119-requirements",
+      "kind": "official_documentation",
+      "title": "RFC 2119 Requirement Levels",
+      "criterion": 4,
+      "authority": {
+        "organization": "IETF",
+        "author": "Scott Bradner",
+        "role": "Standards Body"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://www.rfc-editor.org/rfc/rfc2119.html",
+          "summary": "IETF normative BCP 14 standard defining MUST, SHOULD, and MAY requirement keywords."
+        }
+      ],
+      "canonical_urls": [
+        "https://www.rfc-editor.org/rfc/rfc2119.html"
+      ],
+      "snapshot_path": "upstream/rfc-2119-requirements",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T19:57:50Z",
+      "covered_areas": [
+        "unambiguous-requirements"
+      ],
+      "active_modules": [
+        "references/unambiguous-requirements.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "c7db148fd51852d35e7dadbd388dd01a320fb2b305e72e77df3bccec3d5142ca",
+          "bytes": 4122
+        }
+      },
+      "source_ref": "W/\"d1a79d127d4de326222901948d3fdad7\"",
+      "license": "IETF Trust",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    }
+  ],
+  "security_baseline": {
+    "path": "security-baseline.json",
+    "sha256": "46d686c509d4b4fbf7bab7d2e9d0c8f71223a9865fcaa452ad1de88b26558caf",
+    "approved_by": "user",
+    "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'requirements-engineering'."
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "version": 2,
+  "scanner_version": "2.14.0",
+  "rules": [],
+  "fingerprints": [
+    {
+      "hash": "sha256:db7742dd8d4d9dc609d503cae1b62c75545cbda95452b25fbe2d82ff6e77d0c3",
+      "rule_id": "LP3",
+      "file": "SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'requirements-engineering'."
+    },
+    {
+      "hash": "sha256:9408244dcb6beb7167a3d286e3cd647ae2e9071afbc928c6879212327fb35954",
+      "rule_id": "AS3",
+      "file": "references/bundled/addy-spec-driven/GUIDE.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'requirements-engineering'."
+    },
+    {
+      "hash": "sha256:ff136b535a84247f85301037c0c3a565ab56f778fd4daf938b816687f4bf44f7",
+      "rule_id": "AS3",
+      "file": "references/bundled/addy-spec-driven/GUIDE.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'requirements-engineering'."
+    },
+    {
+      "hash": "sha256:23350f9445c4f00773f3162ce8c9d0235ec07d1e06e1ae41f1dac00b6a58009d",
+      "rule_id": "AS3",
+      "file": "references/bundled/addy-spec-driven/GUIDE.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'requirements-engineering'."
+    },
+    {
+      "hash": "sha256:ff0274bfc976f63006f1cac95abba4651dbfbf94fa6adecd2187414640d416bf",
+      "rule_id": "AS3",
+      "file": "upstream/addy-spec-driven/SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'requirements-engineering'."
+    },
+    {
+      "hash": "sha256:ec2a01872b9d6952a5923c034ef3f3e92bd65bf1d40b4a1d1a601bf08b03636a",
+      "rule_id": "AS3",
+      "file": "upstream/addy-spec-driven/SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'requirements-engineering'."
+    },
+    {
+      "hash": "sha256:68b338451b7a8c49359f460f159a57f9ef82380563db7b7d250f20a12dabf5ad",
+      "rule_id": "AS3",
+      "file": "upstream/addy-spec-driven/SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'requirements-engineering'."
+    },
+    {
+      "hash": "sha256:1a9f329be0b77324e520ec9d8cbd516724b12e6bb3ced4c1606dc8972f23d34a",
+      "rule_id": "EA2",
+      "file": "references/bundled/addy-spec-driven/GUIDE.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'requirements-engineering'."
+    },
+    {
+      "hash": "sha256:62349c09e9a91798ebd47f9723590d181ef8cad37f87d016aa0277500b6bc86d",
+      "rule_id": "EA2",
+      "file": "upstream/addy-spec-driven/SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'requirements-engineering'."
+    },
+    {
+      "hash": "sha256:48babb1787bfe754fc9618984175fc14d7b7d5845d10b87201c152c40401173b",
+      "rule_id": "YR4",
+      "file": "upstream/cucumber-gherkin-ref/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'requirements-engineering'."
+    }
+  ]
+}

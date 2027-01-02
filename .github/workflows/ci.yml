@@ -1,0 +1,367 @@
+name: CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+  workflow_dispatch:
+    inputs:
+      tier:
+        description: "Test tier to execute"
+        required: false
+        default: "full"
+        type: choice
+        options: ["auto", "affected", "full"]
+
+permissions:
+  contents: read
+
+jobs:
+  plan:
+    name: Plan Test Tiers
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      tier: ${{ steps.plan.outputs.tier }}
+      is_docs_only: ${{ steps.plan.outputs.is_docs_only }}
+      cross_os_triggered: ${{ steps.plan.outputs.cross_os_triggered }}
+      run_ubuntu: ${{ steps.plan.outputs.run_ubuntu }}
+      run_macos: ${{ steps.plan.outputs.run_macos }}
+      run_windows: ${{ steps.plan.outputs.run_windows }}
+      integration_tests: ${{ steps.plan.outputs.integration_tests }}
+      verify_content_mode: ${{ steps.plan.outputs.verify_content_mode }}
+      verify_content_only: ${{ steps.plan.outputs.verify_content_only }}
+      run_python_sa: ${{ steps.plan.outputs.run_python_sa }}
+      run_e2e: ${{ steps.plan.outputs.run_e2e }}
+      run_shellcheck: ${{ steps.plan.outputs.run_shellcheck }}
+      run_ps1: ${{ steps.plan.outputs.run_ps1 }}
+      ci_timeout_minutes: ${{ steps.plan.outputs.ci_timeout_minutes }}
+    steps:
+      - name: Checkout repository (with history for Git diff)
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Setup Node.js Active LTS
+        uses: actions/setup-node@v7
+        with:
+          node-version: "26"
+          cache: "npm"
+
+      - name: Install dev dependencies
+        run: npm ci
+
+      - name: Self-test selective test tier planner
+        run: npm run build && node --test dist/tests/unit/test-tiers.test.js
+
+      - name: Compute selective test plan
+        id: plan
+        env:
+          TIER: ${{ github.event.inputs.tier || 'auto' }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          node scripts/test-tiers.mjs plan --tier "$TIER" --github-output "$GITHUB_OUTPUT"
+
+  security:
+    name: Security (Gitleaks · OSV-Scanner · Opengrep · Zizmor)
+    needs: [plan]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js Active LTS
+        uses: actions/setup-node@v7
+        with:
+          node-version: "26"
+          cache: "npm"
+
+      - name: Build amora-core
+        run: npm ci && npm run build
+
+      - name: Provision security scanners on demand into ~/.amora/tools
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          node dist/src/core/index.js security ensure --repo . --scanners gitleaks,osv-scanner,opengrep,zizmor
+          echo "$HOME/.amora/tools" >> "$GITHUB_PATH"
+
+      - name: Run Gitleaks (secrets)
+        shell: bash
+        run: gitleaks dir --no-banner --redact .
+
+      - name: Run OSV-Scanner (dependency CVEs)
+        shell: bash
+        run: osv-scanner scan source .
+
+      - name: Run Opengrep (TypeScript SAST)
+        shell: bash
+        run: opengrep scan --config p/typescript --error src
+
+      - name: Run Zizmor (CI workflow security)
+        shell: bash
+        run: zizmor --offline --min-severity medium .github/workflows
+
+  verify-ubuntu:
+    name: Verify (ubuntu-latest)
+    needs: [plan]
+    runs-on: ubuntu-latest
+    timeout-minutes: ${{ fromJson(needs.plan.outputs.ci_timeout_minutes) }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js Active LTS
+        uses: actions/setup-node@v7
+        with:
+          node-version: "26"
+          cache: "npm"
+
+      - name: Setup Python (latest stable)
+        if: needs.plan.outputs.is_docs_only != 'true'
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.15"
+
+      - name: Setup uv (latest stable)
+        if: needs.plan.outputs.is_docs_only != 'true'
+        uses: astral-sh/setup-uv@v10.4.2
+        with:
+          enable-cache: false
+
+      - name: Install pinned NVIDIA SkillSpector
+        if: needs.plan.outputs.is_docs_only != 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          uv tool install --force --python 3.13 "skillspector==2.14.0"
+          UV_BIN_DIR="$(uv tool dir --bin)"
+          echo "$UV_BIN_DIR" >> "$GITHUB_PATH"
+          export PATH="$UV_BIN_DIR:$PATH"
+          skillspector --version
+
+      - name: Install dev dependencies
+        run: npm ci
+
+      - name: Fast tier (typecheck, lint --max-warnings=0, build, unit tests)
+        run: npm run test:fast
+
+      - name: Selected integration tests
+        if: needs.plan.outputs.integration_tests != ''
+        env:
+          INTEGRATION_TESTS: ${{ needs.plan.outputs.integration_tests }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          # shellcheck disable=SC2086
+          node --test $INTEGRATION_TESTS
+
+      - name: Python skill-architect unittest suite
+        if: needs.plan.outputs.run_python_sa == 'true'
+        shell: bash
+        run: PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s content/engine/skill-architect/tests -v
+
+      - name: Lint POSIX installer (ShellCheck)
+        if: needs.plan.outputs.run_shellcheck == 'true'
+        shell: bash
+        run: shellcheck -s sh installers/install.sh
+
+      - name: Validate PowerShell installer syntax
+        if: needs.plan.outputs.run_ps1 == 'true'
+        shell: pwsh
+        run: |
+          $tokens = $null
+          $errs = $null
+          [System.Management.Automation.Language.Parser]::ParseFile("installers/install.ps1", [ref]$tokens, [ref]$errs) | Out-Null
+          if ($errs.Count -gt 0) {
+            $errs | ForEach-Object { Write-Error $_.Message }
+            exit 1
+          }
+
+      - name: Build release archives and run POSIX E2E
+        if: needs.plan.outputs.run_e2e == 'true'
+        run: npm run build:release && npm run test:e2e
+
+      - name: Verify embedded skills, commands, protocols, and engine (full)
+        if: needs.plan.outputs.verify_content_mode == 'all'
+        run: npm run verify:content
+
+      - name: Verify affected embedded content (selective)
+        if: needs.plan.outputs.verify_content_mode == 'only' && needs.plan.outputs.verify_content_only != ''
+        env:
+          VERIFY_CONTENT_ONLY: ${{ needs.plan.outputs.verify_content_only }}
+        shell: bash
+        run: node scripts/verify-content.mjs --only "$VERIFY_CONTENT_ONLY"
+
+  verify-macos:
+    name: Verify (macos-latest)
+    needs: [plan]
+    if: needs.plan.outputs.run_macos == 'true'
+    runs-on: macos-latest
+    timeout-minutes: ${{ fromJson(needs.plan.outputs.ci_timeout_minutes) }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js Active LTS
+        uses: actions/setup-node@v7
+        with:
+          node-version: "26"
+          cache: "npm"
+
+      - name: Setup Python (latest stable)
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.15"
+
+      - name: Setup uv (latest stable)
+        uses: astral-sh/setup-uv@v10.4.2
+        with:
+          enable-cache: false
+
+      - name: Install pinned NVIDIA SkillSpector
+        shell: bash
+        run: |
+          set -euo pipefail
+          uv tool install --force --python 3.13 "skillspector==2.14.0"
+          UV_BIN_DIR="$(uv tool dir --bin)"
+          echo "$UV_BIN_DIR" >> "$GITHUB_PATH"
+          export PATH="$UV_BIN_DIR:$PATH"
+          skillspector --version
+
+      - name: Install dev dependencies
+        run: npm ci
+
+      - name: Fast tier (typecheck, lint --max-warnings=0, build, unit tests)
+        run: npm run test:fast
+
+      - name: Selected integration tests
+        if: needs.plan.outputs.integration_tests != ''
+        env:
+          INTEGRATION_TESTS: ${{ needs.plan.outputs.integration_tests }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          # shellcheck disable=SC2086
+          node --test $INTEGRATION_TESTS
+
+      - name: Build release archives and run POSIX E2E
+        if: needs.plan.outputs.run_e2e == 'true'
+        run: npm run build:release && npm run test:e2e
+
+  verify-windows:
+    name: Verify (windows-latest)
+    needs: [plan]
+    if: needs.plan.outputs.run_windows == 'true'
+    runs-on: windows-latest
+    timeout-minutes: ${{ fromJson(needs.plan.outputs.ci_timeout_minutes) }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js Active LTS
+        uses: actions/setup-node@v7
+        with:
+          node-version: "26"
+          cache: "npm"
+
+      - name: Setup Python (latest stable)
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.15"
+
+      - name: Setup uv (latest stable)
+        uses: astral-sh/setup-uv@v10.4.2
+        with:
+          enable-cache: false
+
+      - name: Install pinned NVIDIA SkillSpector
+        shell: bash
+        run: |
+          set -euo pipefail
+          uv tool install --force --python 3.13 "skillspector==2.14.0"
+          UV_BIN_DIR="$(uv tool dir --bin)"
+          echo "$UV_BIN_DIR" >> "$GITHUB_PATH"
+          UV_BIN_POSIX="$(cygpath -u "$UV_BIN_DIR")"
+          export PATH="$UV_BIN_POSIX:$PATH"
+          skillspector --version
+
+      - name: Install dev dependencies
+        run: npm ci
+
+      - name: Fast tier (typecheck, lint --max-warnings=0, build, unit tests)
+        run: npm run test:fast
+
+      - name: Selected integration tests
+        if: needs.plan.outputs.integration_tests != ''
+        env:
+          INTEGRATION_TESTS: ${{ needs.plan.outputs.integration_tests }}
+        shell: pwsh
+        run: |
+          $tests = $env:INTEGRATION_TESTS.Split(' ', [System.StringSplitOptions]::RemoveEmptyEntries)
+          & node --test @tests
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
+      - name: Validate PowerShell installer syntax
+        if: needs.plan.outputs.run_ps1 == 'true'
+        shell: pwsh
+        run: |
+          $tokens = $null
+          $errs = $null
+          [System.Management.Automation.Language.Parser]::ParseFile("installers/install.ps1", [ref]$tokens, [ref]$errs) | Out-Null
+          if ($errs.Count -gt 0) {
+            $errs | ForEach-Object { Write-Error $_.Message }
+            exit 1
+          }
+
+      - name: Build release archives
+        if: needs.plan.outputs.run_e2e == 'true'
+        run: npm run build:release
+
+  ci-gate:
+    name: CI Gate
+    if: always()
+    needs: [plan, security, verify-ubuntu, verify-macos, verify-windows]
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Require all planned OS checks to succeed
+        env:
+          PLAN_RESULT: ${{ needs.plan.result }}
+          SECURITY_RESULT: ${{ needs.security.result }}
+          UBUNTU_RESULT: ${{ needs.verify-ubuntu.result }}
+          MACOS_RESULT: ${{ needs.verify-macos.result }}
+          WINDOWS_RESULT: ${{ needs.verify-windows.result }}
+          RUN_MACOS: ${{ needs.plan.outputs.run_macos }}
+          RUN_WINDOWS: ${{ needs.plan.outputs.run_windows }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$PLAN_RESULT" = "success"
+          test "$SECURITY_RESULT" = "success"
+          test "$UBUNTU_RESULT" = "success"
+          if [ "$RUN_MACOS" = "true" ]; then
+            test "$MACOS_RESULT" = "success"
+          else
+            test "$MACOS_RESULT" = "skipped"
+          fi
+          if [ "$RUN_WINDOWS" = "true" ]; then
+            test "$WINDOWS_RESULT" = "success"
+          else
+            test "$WINDOWS_RESULT" = "skipped"
+          fi
+          echo "All planned checks passed cleanly."

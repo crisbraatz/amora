@@ -1,0 +1,195 @@
+{
+  "schema_version": "1.0",
+  "generator": "skill-architect",
+  "skill_name": "observability-reliability",
+  "description": "Enforces vendor-agnostic observability with structured logs, metrics, traces, Golden Signals monitoring, and graceful reliability diagnostics.",
+  "created_at": "2027-01-02T20:02:37Z",
+  "updated_at": "2027-01-02T20:02:43Z",
+  "coverage_areas": [
+    {
+      "id": "instrumentation-and-checklists",
+      "title": "Observability Instrumentation Checklists",
+      "status": "covered",
+      "source_ids": [
+        "addy-observability"
+      ],
+      "active_modules": [
+        "references/bundled/addy-observability/GUIDE.md"
+      ]
+    },
+    {
+      "id": "structured-telemetry-signals",
+      "title": "Structured Telemetry Signals (OpenTelemetry)",
+      "status": "covered",
+      "source_ids": [
+        "otel-signals"
+      ],
+      "active_modules": [
+        "references/structured-telemetry-signals.md"
+      ]
+    },
+    {
+      "id": "reliability-and-diagnostics",
+      "title": "Monitoring and Reliability Diagnostics",
+      "status": "covered",
+      "source_ids": [
+        "google-sre-monitoring"
+      ],
+      "active_modules": [
+        "references/reliability-and-diagnostics.md"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "addy-observability",
+      "kind": "skill",
+      "title": "Observability and Instrumentation",
+      "criterion": 3,
+      "authority": {
+        "organization": "Anthropic (formerly Google Chrome Engineering)",
+        "author": "Addy Osmani",
+        "role": "Distinguished Engineering Leader & Author"
+      },
+      "proof": [
+        {
+          "type": "affiliation",
+          "url": "https://addyosmani.com/about/",
+          "summary": "Official biography confirming Addy Osmani's engineering leadership at Google Chrome and Anthropic relevant to structured instrumentation and production observability checklists."
+        },
+        {
+          "type": "distinction",
+          "url": "https://github.com/addyosmani",
+          "summary": "Published author and creator of widely adopted open-source engineering standards and agent skills covering structured instrumentation and production observability checklists."
+        }
+      ],
+      "canonical_urls": [
+        "https://github.com/addyosmani/agent-skills/tree/main/skills/observability-and-instrumentation"
+      ],
+      "snapshot_path": "upstream/addy-observability",
+      "snapshot_format": "verbatim_tree",
+      "retrieved_at": "2027-01-02T20:02:39Z",
+      "covered_areas": [
+        "instrumentation-and-checklists"
+      ],
+      "active_modules": [
+        "references/bundled/addy-observability/GUIDE.md"
+      ],
+      "files": {
+        "SKILL.md": {
+          "sha256": "34a1c3889dfd2558692fcbf1ada020e71f41116722e30c1a7dbeb6268953d4cc",
+          "bytes": 13949
+        },
+        "references/shared/observability-checklist.md": {
+          "sha256": "25fcd0e854596a5ab6f11b002050d245bf78f5ae0fcbd1df699b89451ae0e1e8",
+          "bytes": 5129
+        }
+      },
+      "source_ref": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "license": "MIT",
+      "usage_mode": "full_as_is",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "google-sre-monitoring",
+      "kind": "official_documentation",
+      "title": "Google SRE: Monitoring Distributed Systems",
+      "criterion": 2,
+      "authority": {
+        "organization": "Google SRE",
+        "author": null,
+        "role": "Reference Reliability Engineering Organization"
+      },
+      "proof": [
+        {
+          "type": "reference_company_evidence",
+          "url": "https://cloud.google.com/sre",
+          "summary": "Google SRE canonical handbook defining the four Golden Signals and actionable alerting hygiene."
+        }
+      ],
+      "canonical_urls": [
+        "https://sre.google/sre-book/monitoring-distributed-systems/"
+      ],
+      "snapshot_path": "upstream/google-sre-monitoring",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T20:02:43Z",
+      "covered_areas": [
+        "reliability-and-diagnostics"
+      ],
+      "active_modules": [
+        "references/reliability-and-diagnostics.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "e8f382e6c03a9b598138e82c4aca3e2c8e31d37236365c55c107b088a35271c3",
+          "bytes": 30858
+        }
+      },
+      "source_ref": "Thu, 08 Oct 2026 04:48:00 GMT",
+      "license": "CC-BY-NC-ND-4.0",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "otel-signals",
+      "kind": "official_documentation",
+      "title": "OpenTelemetry Signals Concepts",
+      "criterion": 4,
+      "authority": {
+        "organization": "CNCF / OpenTelemetry",
+        "author": null,
+        "role": "Open Standards Maintainer"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://opentelemetry.io/docs/concepts/signals/",
+          "summary": "Official CNCF OpenTelemetry specification defining vendor-neutral logs, metrics, and distributed traces."
+        }
+      ],
+      "canonical_urls": [
+        "https://opentelemetry.io/docs/concepts/signals/"
+      ],
+      "snapshot_path": "upstream/otel-signals",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T20:02:40Z",
+      "covered_areas": [
+        "structured-telemetry-signals"
+      ],
+      "active_modules": [
+        "references/structured-telemetry-signals.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "58a2e6d6dfa87aaca992ab2502c606526fc8d095f248b43347953928402850ff",
+          "bytes": 1320
+        }
+      },
+      "source_ref": "\"e4e113e2f59a8c37f1a7312a2769a4c8-ssl\"",
+      "license": "Apache-2.0",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    }
+  ],
+  "security_baseline": {
+    "path": "security-baseline.json",
+    "sha256": "ff4fd3bc35d804e7199286730d4a301bab9beb30542dee5a7d868c1914ec5a80",
+    "approved_by": "user",
+    "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'observability-reliability'."
+  }
+}

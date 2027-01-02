@@ -1,0 +1,375 @@
+{
+  "schema_version": "1.0",
+  "generator": "skill-architect",
+  "skill_name": "style-typescript",
+  "description": "Enforces strict TypeScript typing, readability, idiomatic generics, and zero-warning ESLint flat configuration with typescript-eslint typed linting rules.",
+  "created_at": "2027-01-02T18:56:37Z",
+  "updated_at": "2027-01-02T18:56:53Z",
+  "coverage_areas": [
+    {
+      "id": "strict-type-safety",
+      "title": "TypeScript Strict Type Safety",
+      "status": "covered",
+      "source_ids": [
+        "ms-typescript-strict"
+      ],
+      "active_modules": [
+        "references/bundled/ms-typescript-strict/GUIDE.md"
+      ]
+    },
+    {
+      "id": "idiomatic-types-and-generics",
+      "title": "Idiomatic Types and Generics",
+      "status": "covered",
+      "source_ids": [
+        "mcollina-typescript-magician"
+      ],
+      "active_modules": [
+        "references/bundled/mcollina-typescript-magician/GUIDE.md"
+      ]
+    },
+    {
+      "id": "compiler-strict-options",
+      "title": "Strict Compiler Options",
+      "status": "covered",
+      "source_ids": [
+        "ts-tsconfig-reference"
+      ],
+      "active_modules": [
+        "references/compiler-strict-options.md"
+      ]
+    },
+    {
+      "id": "typed-linting-rules",
+      "title": "Typed Linting Rules",
+      "status": "covered",
+      "source_ids": [
+        "typescript-eslint-typed-linting"
+      ],
+      "active_modules": [
+        "references/typed-linting-rules.md"
+      ]
+    },
+    {
+      "id": "flat-config-and-warnings-policy",
+      "title": "ESLint Flat Config and Zero Warnings Policy",
+      "status": "covered",
+      "source_ids": [
+        "eslint-flat-config-docs"
+      ],
+      "active_modules": [
+        "references/flat-config-and-warnings-policy.md"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "eslint-flat-config-docs",
+      "kind": "official_documentation",
+      "title": "ESLint Flat Configuration Files Documentation",
+      "criterion": 4,
+      "authority": {
+        "organization": "OpenJS Foundation / ESLint",
+        "author": null,
+        "role": "Official Maintainer"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://eslint.org/docs/latest/use/configure/configuration-files",
+          "summary": "Official ESLint documentation specifying modern flat config files and strict warning-as-error enforcement."
+        }
+      ],
+      "canonical_urls": [
+        "https://eslint.org/docs/latest/use/configure/configuration-files"
+      ],
+      "snapshot_path": "upstream/eslint-flat-config-docs",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T18:56:53Z",
+      "covered_areas": [
+        "flat-config-and-warnings-policy"
+      ],
+      "active_modules": [
+        "references/flat-config-and-warnings-policy.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "11c7e09e2f02a9fcd7aaa5c3fc74db5294792a38d39d3c5776ffb38adf3d1a78",
+          "bytes": 31161
+        }
+      },
+      "source_ref": "\"ef952092555839dd56dc13d57c6509ab-ssl\"",
+      "license": "MIT",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [
+          "node"
+        ],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "mcollina-typescript-magician",
+      "kind": "skill",
+      "title": "TypeScript Magician",
+      "criterion": 3,
+      "authority": {
+        "organization": "OpenJS Foundation / Node.js",
+        "author": "Matteo Collina",
+        "role": "Node.js Technical Steering Committee Member"
+      },
+      "proof": [
+        {
+          "type": "affiliation",
+          "url": "https://github.com/nodejs/node/blob/main/README.md",
+          "summary": "Verified Node.js Technical Steering Committee member listed in the official nodejs/node repository README."
+        },
+        {
+          "type": "distinction",
+          "url": "https://github.com/mcollina",
+          "summary": "Recognized Node.js core maintainer and creator of widely adopted TypeScript/Node.js libraries and engineering skills."
+        }
+      ],
+      "canonical_urls": [
+        "https://github.com/mcollina/skills/tree/main/skills/typescript-magician"
+      ],
+      "snapshot_path": "upstream/mcollina-typescript-magician",
+      "snapshot_format": "verbatim_tree",
+      "retrieved_at": "2027-01-02T18:56:42Z",
+      "covered_areas": [
+        "idiomatic-types-and-generics"
+      ],
+      "active_modules": [
+        "references/bundled/mcollina-typescript-magician/GUIDE.md"
+      ],
+      "files": {
+        "SKILL.md": {
+          "sha256": "5ae7057a8f87f66f9524ed352321b2d27e3f46df9fadbfb4287c236b5109d9a9",
+          "bytes": 4516
+        },
+        "rules/array-index-access.md": {
+          "sha256": "acb7f7e0963079f35d91f0dcc9a6a52b3ce545b6775258b68667bf1f4ab3948e",
+          "bytes": 4923
+        },
+        "rules/as-const-typeof.md": {
+          "sha256": "0201d0fb9cf037e8485ee1f5c65899ade08ad8e5ed2fafa0e965eb6bb33cbf33",
+          "bytes": 4742
+        },
+        "rules/builder-pattern.md": {
+          "sha256": "b668ac959359e31c9468108afcfc6c27c0b1629b67c5b1f92c886ae6d4ffc7c5",
+          "bytes": 8179
+        },
+        "rules/conditional-types.md": {
+          "sha256": "7d235e288d3c8086d0528e744243b667bca00316deddfc5cf734ae13f618b91d",
+          "bytes": 7033
+        },
+        "rules/deep-inference.md": {
+          "sha256": "7eaecbc34e8cacc9e891ec47312cde53cae3cef8de6b16985cfd75e954a5c401",
+          "bytes": 6903
+        },
+        "rules/error-diagnosis.md": {
+          "sha256": "82aa384781e93681b7b7c2b57845e962cd5c98529d78bf591a4139427b5bf00c",
+          "bytes": 7912
+        },
+        "rules/function-overloads.md": {
+          "sha256": "191524bbc9adf8bea9301ba119d0aa17fd5ec0fa147812082c65933f55c3fcbd",
+          "bytes": 7588
+        },
+        "rules/generics-basics.md": {
+          "sha256": "4348366f6fd6597a812658e30a598c774f7b52390dce55301582c86a1fe75b6d",
+          "bytes": 7076
+        },
+        "rules/infer-keyword.md": {
+          "sha256": "d65b19b058ce6915cb35cf9a65c9c035f7d337189fa3e37f22da82b2bb8e724c",
+          "bytes": 7321
+        },
+        "rules/mapped-types.md": {
+          "sha256": "816716560b2b2d5fe9fa45fe39d85ede4c11e3d8876fdab80d1dd9af5b4ee75d",
+          "bytes": 7504
+        },
+        "rules/opaque-types.md": {
+          "sha256": "4b923f166bf4fc68b169ec5a08679f2b9fe229e506d80c1472178a69b5b4bd09",
+          "bytes": 7114
+        },
+        "rules/template-literal-types.md": {
+          "sha256": "e876d1935654599e4526661cb97767d584a9156c7d36537df3607204b3c9cef9",
+          "bytes": 7499
+        },
+        "rules/type-narrowing.md": {
+          "sha256": "e33de9000604f05cf69e9224f40b93ffb9c78f543d906d05362deb324f41b7d9",
+          "bytes": 8675
+        },
+        "rules/utility-types.md": {
+          "sha256": "07af1d7f23ef9b04e284e4d134af85c38066e8100c07cc181775ecd2d583047a",
+          "bytes": 6625
+        },
+        "tile.json": {
+          "sha256": "9cb229a59a990ec2802d577a83785837dd71aa5e5aa0a29025f207b5f0025b45",
+          "bytes": 651
+        }
+      },
+      "source_ref": "80b0da77af6efaed18e8741d9905cac5b95ead08",
+      "license": "MIT",
+      "usage_mode": "full_as_is",
+      "runtime_requirements": {
+        "runtimes": [
+          "node"
+        ],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "ms-typescript-strict",
+      "kind": "skill",
+      "title": "TypeScript Strict Mode",
+      "criterion": 1,
+      "authority": {
+        "organization": "Microsoft",
+        "author": null,
+        "role": "Official TypeScript Maintainer"
+      },
+      "proof": [
+        {
+          "type": "official_maintainer",
+          "url": "https://github.com/microsoft/typescript-skills/tree/main/plugins/typescript/skills/typescript-strict",
+          "summary": "Published directly in Microsoft typescript-skills for enabling strict type checking without weakening diagnostics."
+        }
+      ],
+      "canonical_urls": [
+        "https://github.com/microsoft/typescript-skills/tree/main/plugins/typescript/skills/typescript-strict"
+      ],
+      "snapshot_path": "upstream/ms-typescript-strict",
+      "snapshot_format": "verbatim_tree",
+      "retrieved_at": "2027-01-02T18:56:38Z",
+      "covered_areas": [
+        "strict-type-safety"
+      ],
+      "active_modules": [
+        "references/bundled/ms-typescript-strict/GUIDE.md"
+      ],
+      "files": {
+        "SKILL.md": {
+          "sha256": "d26a36ccf9213a0cd38b156566343085f36f48002f5dc7c1d8352f89c2ccfa37",
+          "bytes": 8960
+        }
+      },
+      "source_ref": "35428d815ecb88e60da545d15167c03a9a84d2fd",
+      "license": "MIT",
+      "usage_mode": "full_as_is",
+      "runtime_requirements": {
+        "runtimes": [
+          "node"
+        ],
+        "system_clis": [
+          "npm"
+        ],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "ts-tsconfig-reference",
+      "kind": "official_documentation",
+      "title": "TypeScript TSConfig Reference",
+      "criterion": 4,
+      "authority": {
+        "organization": "Microsoft / TypeScript",
+        "author": null,
+        "role": "Official Maintainer"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://www.typescriptlang.org/tsconfig/",
+          "summary": "Official TypeScript compiler reference specifying strictness flags such as noUncheckedIndexedAccess and exactOptionalPropertyTypes."
+        }
+      ],
+      "canonical_urls": [
+        "https://www.typescriptlang.org/tsconfig/"
+      ],
+      "snapshot_path": "upstream/ts-tsconfig-reference",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T18:56:49Z",
+      "covered_areas": [
+        "compiler-strict-options"
+      ],
+      "active_modules": [
+        "references/compiler-strict-options.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "9b68154a298433dfb32c86bb74cb87f03d468caafaca6a96ec8ea1f5d427da9a",
+          "bytes": 132999
+        }
+      },
+      "source_ref": "\"6b3255b0-c4bdc\"",
+      "license": "Apache-2.0",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [
+          "node"
+        ],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "typescript-eslint-typed-linting",
+      "kind": "official_documentation",
+      "title": "typescript-eslint Typed Linting Guide",
+      "criterion": 4,
+      "authority": {
+        "organization": "typescript-eslint",
+        "author": null,
+        "role": "Official Maintainer"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://typescript-eslint.io/getting-started/typed-linting/",
+          "summary": "Official typescript-eslint documentation defining type-checked linting presets and projectService configuration."
+        }
+      ],
+      "canonical_urls": [
+        "https://typescript-eslint.io/getting-started/typed-linting/"
+      ],
+      "snapshot_path": "upstream/typescript-eslint-typed-linting",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T18:56:51Z",
+      "covered_areas": [
+        "typed-linting-rules"
+      ],
+      "active_modules": [
+        "references/typed-linting-rules.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "e95e865a45cdab5850b478f529a985544beffacf39c314bb37598e4094ad80a8",
+          "bytes": 6013
+        }
+      },
+      "source_ref": "\"5f018e64a5202ddd6a7d28c8f8844ffb-ssl\"",
+      "license": "MIT",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [
+          "node"
+        ],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    }
+  ],
+  "security_baseline": {
+    "path": "security-baseline.json",
+    "sha256": "d54f8c5a464be6c38a41a0d4807d6d69a8243725d5e6319b481289d222dcbe0b",
+    "approved_by": "user",
+    "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream/bundled official TypeScript (Microsoft) and Node.js TSC technical prose."
+  }
+}

@@ -1,0 +1,216 @@
+name: Release (RC Validation -> Automatic Stable Promotion)
+
+on:
+  push:
+    tags:
+      - "v*.*.*-rc.*"
+
+permissions:
+  contents: read
+
+jobs:
+  validate-rc:
+    name: Validate RC Metadata
+    runs-on: ubuntu-latest
+    outputs:
+      stable_version: ${{ steps.meta.outputs.stable_version }}
+      stable_tag: ${{ steps.meta.outputs.stable_tag }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Setup Node.js Active LTS
+        uses: actions/setup-node@v7
+        with:
+          node-version: "26"
+          package-manager-cache: false
+
+      - name: Validate RC tag format, package.json, CHANGELOG.md, and immutability
+        id: meta
+        shell: bash
+        run: |
+          set -euo pipefail
+          RC_TAG="${GITHUB_REF_NAME}"
+          if ! echo "$RC_TAG" | grep -Eq '^v(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)-rc\.[1-9][0-9]*$'; then
+            echo "ERROR: Tag '$RC_TAG' must match vX.Y.Z-rc.N (e.g., v1.0.0-rc.1)." >&2
+            exit 1
+          fi
+
+          # Enforce that RC tags are ONLY ever created from commits on origin/main
+          git fetch origin main --depth=0 2>/dev/null || git fetch origin main
+          if ! git merge-base --is-ancestor HEAD origin/main; then
+            echo "ERROR: RC tag '$RC_TAG' must point to a commit on 'origin/main'. Tagging feature branches is forbidden." >&2
+            exit 1
+          fi
+
+          STABLE_TAG="${RC_TAG%%-rc.*}"
+          STABLE_VERSION="${STABLE_TAG#v}"
+
+          if git ls-remote --exit-code --tags origin "refs/tags/${STABLE_TAG}" >/dev/null 2>&1; then
+            echo "ERROR: Final stable tag '${STABLE_TAG}' already exists. Published tags are immutable; bump to the next patch version." >&2
+            exit 1
+          fi
+
+          PKG_VERSION="$(node -e 'const fs=require("node:fs"); console.log(JSON.parse(fs.readFileSync("package.json","utf8")).version);')"
+          if [ "$PKG_VERSION" != "$STABLE_VERSION" ]; then
+            echo "ERROR: package.json version (${PKG_VERSION}) does not match RC base version (${STABLE_VERSION})." >&2
+            exit 1
+          fi
+
+          if ! grep -Fq "## [${STABLE_VERSION}]" CHANGELOG.md; then
+            echo "ERROR: CHANGELOG.md is missing heading '## [${STABLE_VERSION}]'." >&2
+            exit 1
+          fi
+
+          echo "stable_version=${STABLE_VERSION}" >> "$GITHUB_OUTPUT"
+          echo "stable_tag=${STABLE_TAG}" >> "$GITHUB_OUTPUT"
+
+  verify:
+    name: Verify RC (${{ matrix.os }})
+    needs: [validate-rc]
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js Active LTS
+        uses: actions/setup-node@v7
+        with:
+          node-version: "26"
+          package-manager-cache: false
+
+      - name: Setup Python (latest stable)
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.15"
+
+      - name: Setup uv (latest stable)
+        uses: astral-sh/setup-uv@v10.4.2
+        with:
+          enable-cache: false
+
+      - name: Install pinned NVIDIA SkillSpector
+        shell: bash
+        run: |
+          set -euo pipefail
+          uv tool install --force --python 3.13 "skillspector==2.14.0"
+          UV_BIN_DIR="$(uv tool dir --bin)"
+          echo "$UV_BIN_DIR" >> "$GITHUB_PATH"
+          case "$(uname -s)" in
+            MINGW*|MSYS*|CYGWIN*) UV_BIN_POSIX="$(cygpath -u "$UV_BIN_DIR")" ;;
+            *) UV_BIN_POSIX="$UV_BIN_DIR" ;;
+          esac
+          export PATH="$UV_BIN_POSIX:$PATH"
+          skillspector --version
+
+      - name: Install dev dependencies
+        run: npm ci
+
+      - name: Typecheck, lint (--max-warnings=0), build, and unit/integration tests
+        run: npm run verify
+
+      - name: Lint POSIX installer (ShellCheck)
+        if: runner.os == 'Linux'
+        shell: bash
+        run: shellcheck -s sh installers/install.sh
+
+      - name: Validate PowerShell installer syntax
+        if: runner.os != 'macOS'
+        shell: pwsh
+        run: |
+          $tokens = $null
+          $errs = $null
+          [System.Management.Automation.Language.Parser]::ParseFile("installers/install.ps1", [ref]$tokens, [ref]$errs) | Out-Null
+          if ($errs.Count -gt 0) {
+            $errs | ForEach-Object { Write-Error $_.Message }
+            exit 1
+          }
+
+      - name: Build deterministic release archives
+        run: npm run build:release
+
+      - name: Run E2E release and installer verification (POSIX)
+        if: runner.os != 'Windows'
+        run: npm run test:e2e
+
+      - name: Verify embedded skills, commands, protocols, and engine (Ubuntu)
+        if: runner.os == 'Linux'
+        run: npm run verify:content
+
+  promote-release:
+    name: Promote Verified RC to Stable GitHub Release
+    needs: [validate-rc, verify]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      id-token: write
+      attestations: write
+    steps:
+      - name: Checkout verified commit
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js Active LTS
+        uses: actions/setup-node@v7
+        with:
+          node-version: "26"
+          package-manager-cache: false
+
+      - name: Setup Python (latest stable)
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.15"
+
+      - name: Build final stable release artifacts
+        run: |
+          npm ci
+          npm run build:release
+
+      - name: Attest build provenance for release archives
+        uses: actions/attest-build-provenance@v4
+        with:
+          subject-path: |
+            release-artifacts/amora-${{ needs.validate-rc.outputs.stable_tag }}-posix.tar.gz
+            release-artifacts/amora-${{ needs.validate-rc.outputs.stable_tag }}-windows.zip
+
+      - name: Create and push immutable final tag
+        env:
+          STABLE_TAG: ${{ needs.validate-rc.outputs.stable_tag }}
+          RC_TAG: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          if git ls-remote --exit-code --tags origin "refs/tags/${STABLE_TAG}" >/dev/null 2>&1; then
+            echo "ERROR: Final stable tag '${STABLE_TAG}' already exists." >&2
+            exit 1
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git tag -a "${STABLE_TAG}" "${GITHUB_SHA}" -m "Release ${STABLE_TAG} (promoted from verified ${RC_TAG})"
+          git push origin "refs/tags/${STABLE_TAG}"
+
+      - name: Publish atomic GitHub Release (draft -> latest)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          STABLE_TAG: ${{ needs.validate-rc.outputs.stable_tag }}
+        run: |
+          set -euo pipefail
+          gh release create "${STABLE_TAG}" \
+            "release-artifacts/amora-${STABLE_TAG}-posix.tar.gz" \
+            "release-artifacts/amora-${STABLE_TAG}-windows.zip" \
+            "release-artifacts/checksums.sha256" \
+            "release-artifacts/release-manifest.json" \
+            --title "Amora ${STABLE_TAG}" \
+            --draft \
+            --generate-notes
+
+          gh release edit "${STABLE_TAG}" --draft=false --latest

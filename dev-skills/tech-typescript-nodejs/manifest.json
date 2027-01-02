@@ -1,0 +1,399 @@
+{
+  "schema_version": "1.0",
+  "generator": "skill-architect",
+  "skill_name": "tech-typescript-nodejs",
+  "description": "Guides TypeScript and Node.js Active LTS development for Amora, covering project setup, native ESM modules, node:test testing, safe child_process execution, error handling, and modern Node.js runtime patterns.",
+  "created_at": "2027-01-02T18:56:07Z",
+  "updated_at": "2027-01-02T18:56:37Z",
+  "coverage_areas": [
+    {
+      "id": "project-setup",
+      "title": "TypeScript Project Setup",
+      "status": "covered",
+      "source_ids": [
+        "ms-typescript-project-setup"
+      ],
+      "active_modules": [
+        "references/bundled/ms-typescript-project-setup/GUIDE.md"
+      ]
+    },
+    {
+      "id": "runtime-patterns",
+      "title": "Modern Node.js Runtime Patterns",
+      "status": "covered",
+      "source_ids": [
+        "mcollina-node"
+      ],
+      "active_modules": [
+        "references/bundled/mcollina-node/GUIDE.md"
+      ]
+    },
+    {
+      "id": "type-stripping-and-errors",
+      "title": "Type Stripping and Error Handling",
+      "status": "covered",
+      "source_ids": [
+        "mcollina-node"
+      ],
+      "active_modules": [
+        "references/bundled/mcollina-node/GUIDE.md"
+      ]
+    },
+    {
+      "id": "esm-modules",
+      "title": "Native ECMAScript Modules",
+      "status": "covered",
+      "source_ids": [
+        "nodejs-esm-docs"
+      ],
+      "active_modules": [
+        "references/esm-modules.md"
+      ]
+    },
+    {
+      "id": "native-testing",
+      "title": "Node.js Native Test Runner",
+      "status": "covered",
+      "source_ids": [
+        "nodejs-test-docs"
+      ],
+      "active_modules": [
+        "references/native-testing.md"
+      ]
+    },
+    {
+      "id": "safe-process-execution",
+      "title": "Safe Child Process Execution",
+      "status": "covered",
+      "source_ids": [
+        "nodejs-child-process-docs"
+      ],
+      "active_modules": [
+        "references/safe-process-execution.md"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "mcollina-node",
+      "kind": "skill",
+      "title": "Modern Node.js Development",
+      "criterion": 3,
+      "authority": {
+        "organization": "OpenJS Foundation / Node.js",
+        "author": "Matteo Collina",
+        "role": "Node.js Technical Steering Committee Member"
+      },
+      "proof": [
+        {
+          "type": "affiliation",
+          "url": "https://github.com/nodejs/node/blob/main/README.md",
+          "summary": "Listed in the official Node.js repository README as a Technical Steering Committee core maintainer (mcollina)."
+        },
+        {
+          "type": "distinction",
+          "url": "https://github.com/mcollina",
+          "summary": "Long-standing Node.js TSC member, Fastify co-creator, and author of the official mcollina/skills Node.js engineering collection."
+        }
+      ],
+      "canonical_urls": [
+        "https://github.com/mcollina/skills/tree/main/skills/node"
+      ],
+      "snapshot_path": "upstream/mcollina-node",
+      "snapshot_format": "verbatim_tree",
+      "retrieved_at": "2027-01-02T18:56:10Z",
+      "covered_areas": [
+        "runtime-patterns",
+        "type-stripping-and-errors"
+      ],
+      "active_modules": [
+        "references/bundled/mcollina-node/GUIDE.md"
+      ],
+      "files": {
+        "SKILL.md": {
+          "sha256": "fa2888f4a2200985df1802469a2eea8652510276c188fa31878047bf9c63957e",
+          "bytes": 6403
+        },
+        "rules/assets/graceful-server.test.ts": {
+          "sha256": "6f8b00df094c50a735f5ce8fbe8d95660e5be35c5ddc8517daaebe7f930a13bd",
+          "bytes": 2657
+        },
+        "rules/assets/graceful-server.ts": {
+          "sha256": "1a5777071880d1e500d7b632a6725dd3486fb2da41610ba4e6317035d4b8b0a8",
+          "bytes": 2209
+        },
+        "rules/async-patterns.md": {
+          "sha256": "2d7090311433b905e307f8ebee30e09a9d7a7472503f076950d8bc1cde28236e",
+          "bytes": 3125
+        },
+        "rules/caching.md": {
+          "sha256": "2de838d89c88c76066c6fab8402c6c76237f39dfd0450db6366d24cd3104050f",
+          "bytes": 4900
+        },
+        "rules/environment.md": {
+          "sha256": "93e19f5b6364abf7658283fac93fa60c0f7837964cb91095e671acef55315051",
+          "bytes": 6153
+        },
+        "rules/error-handling.md": {
+          "sha256": "11a3509b3d4c0603a7432cf2005946d6c61f952b8c6ef7c6d5c22e93a4c4586c",
+          "bytes": 3916
+        },
+        "rules/flaky-tests.md": {
+          "sha256": "6474eedd22c5861cfeaf985f3de56dbbc4d8d7dc9f37584a420b0446c213e970",
+          "bytes": 10610
+        },
+        "rules/graceful-shutdown.md": {
+          "sha256": "1ae1ea0673e1a5591160afaec72e47dc5f234b0c1e4c566ee1541079fb364296",
+          "bytes": 4760
+        },
+        "rules/logging.md": {
+          "sha256": "3ccf1285a5d6e1dbf6d9cf782ec4983b62bd2b378adbfb34407bb72831f89765",
+          "bytes": 4549
+        },
+        "rules/modules.md": {
+          "sha256": "ce217cd4db681d8be3272b297e22ff6e3f50f735948b690248f6dd14aa2354ef",
+          "bytes": 2091
+        },
+        "rules/node-modules-exploration.md": {
+          "sha256": "986a7d00b080ec993aa24c9555e520a6e10263ddc303f95126a54a33aa64e4a2",
+          "bytes": 3681
+        },
+        "rules/performance.md": {
+          "sha256": "363b29d7042ad7bb8df54053d35336bf1748c7adab4d9f7a034a98ffed5af939",
+          "bytes": 2877
+        },
+        "rules/profiling.md": {
+          "sha256": "d062f646b93dddaf4404003ce21177c9de4feae5f95e333f82d24536c223fc62",
+          "bytes": 3952
+        },
+        "rules/streams.md": {
+          "sha256": "8ac9e6692519db72f762d826934ddce36d718fc9479d032d9d5e6797774b67d5",
+          "bytes": 5225
+        },
+        "rules/stuck-processes-and-tests.md": {
+          "sha256": "822a38daf7ab9558bd7683c334e986a28056000bf161d5e4ac17d9174d598f38",
+          "bytes": 3991
+        },
+        "rules/testing.md": {
+          "sha256": "208e888301a9117847eea1a1fbf32e52c1f556b2fcfa36ce3a0c78aab765b019",
+          "bytes": 4473
+        },
+        "rules/typescript.md": {
+          "sha256": "4d31f5ee7c13ee4641c5dc588840a3ecf859c7fa77b82f35f913344aca08e4e1",
+          "bytes": 5637
+        },
+        "tile.json": {
+          "sha256": "981428fab6a3f266fad731808de019bfb09626faf21b70c21d273fb2db3178a6",
+          "bytes": 1017
+        }
+      },
+      "source_ref": "80b0da77af6efaed18e8741d9905cac5b95ead08",
+      "license": "MIT",
+      "usage_mode": "full_as_is",
+      "runtime_requirements": {
+        "runtimes": [
+          "node"
+        ],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "ms-typescript-project-setup",
+      "kind": "skill",
+      "title": "TypeScript Project Setup",
+      "criterion": 1,
+      "authority": {
+        "organization": "Microsoft",
+        "author": null,
+        "role": "Official TypeScript Maintainer"
+      },
+      "proof": [
+        {
+          "type": "official_maintainer",
+          "url": "https://github.com/microsoft/typescript-skills/tree/main/plugins/typescript/skills/typescript-project-setup",
+          "summary": "Published directly in the official Microsoft typescript-skills repository maintained by the TypeScript team."
+        }
+      ],
+      "canonical_urls": [
+        "https://github.com/microsoft/typescript-skills/tree/main/plugins/typescript/skills/typescript-project-setup"
+      ],
+      "snapshot_path": "upstream/ms-typescript-project-setup",
+      "snapshot_format": "verbatim_tree",
+      "retrieved_at": "2027-01-02T18:56:07Z",
+      "covered_areas": [
+        "project-setup"
+      ],
+      "active_modules": [
+        "references/bundled/ms-typescript-project-setup/GUIDE.md"
+      ],
+      "files": {
+        "SKILL.md": {
+          "sha256": "ec8688c04362cda822b9d88900e7a58cc9b39f1ea67bea6a16c365fce7baea9b",
+          "bytes": 1264
+        }
+      },
+      "source_ref": "35428d815ecb88e60da545d15167c03a9a84d2fd",
+      "license": "MIT",
+      "usage_mode": "full_as_is",
+      "runtime_requirements": {
+        "runtimes": [
+          "node"
+        ],
+        "system_clis": [
+          "npm"
+        ],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "nodejs-child-process-docs",
+      "kind": "official_documentation",
+      "title": "Node.js Child Process Documentation",
+      "criterion": 4,
+      "authority": {
+        "organization": "OpenJS Foundation / Node.js",
+        "author": null,
+        "role": "Official Maintainer"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://nodejs.org/api/child_process.html",
+          "summary": "Normative Node.js API specification for safe subprocess spawning with execFile and spawn without shell interpolation."
+        }
+      ],
+      "canonical_urls": [
+        "https://nodejs.org/api/child_process.html"
+      ],
+      "snapshot_path": "upstream/nodejs-child-process-docs",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T18:56:37Z",
+      "covered_areas": [
+        "safe-process-execution"
+      ],
+      "active_modules": [
+        "references/safe-process-execution.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "863896701c781e6f46135db728ac0c0b41cd08652354aaede95379b0f2349f65",
+          "bytes": 81150
+        }
+      },
+      "source_ref": "\"e9d5aa344fe83125931b2cbca542952f\"",
+      "license": "MIT",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [
+          "node"
+        ],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "nodejs-esm-docs",
+      "kind": "official_documentation",
+      "title": "Node.js ECMAScript Modules Documentation",
+      "criterion": 4,
+      "authority": {
+        "organization": "OpenJS Foundation / Node.js",
+        "author": null,
+        "role": "Official Maintainer"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://nodejs.org/api/esm.html",
+          "summary": "Normative Node.js API specification for native ECMAScript Modules resolution, package exports, and interoperability."
+        }
+      ],
+      "canonical_urls": [
+        "https://nodejs.org/api/esm.html"
+      ],
+      "snapshot_path": "upstream/nodejs-esm-docs",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T18:56:14Z",
+      "covered_areas": [
+        "esm-modules"
+      ],
+      "active_modules": [
+        "references/esm-modules.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "71fed99acd63d1390b0d1b20f788b7278d105f2685ac25ff3c2f527ca0c875ec",
+          "bytes": 41387
+        }
+      },
+      "source_ref": "\"bf3ed363dc242a89e36d58f23c38881f\"",
+      "license": "MIT",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [
+          "node"
+        ],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "nodejs-test-docs",
+      "kind": "official_documentation",
+      "title": "Node.js Native Test Runner Documentation",
+      "criterion": 4,
+      "authority": {
+        "organization": "OpenJS Foundation / Node.js",
+        "author": null,
+        "role": "Official Maintainer"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://nodejs.org/api/test.html",
+          "summary": "Normative Node.js API specification for the built-in node:test runner, subtests, fixtures, mocking, and coverage."
+        }
+      ],
+      "canonical_urls": [
+        "https://nodejs.org/api/test.html"
+      ],
+      "snapshot_path": "upstream/nodejs-test-docs",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T18:56:29Z",
+      "covered_areas": [
+        "native-testing"
+      ],
+      "active_modules": [
+        "references/native-testing.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "7dbe6ddf7d36a026fcde7f0d95397e8394bb572b945cfa29ada578fb315489bb",
+          "bytes": 165093
+        }
+      },
+      "source_ref": "\"ec05352b406394f1c0c4dc8916f20bce\"",
+      "license": "MIT",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [
+          "node"
+        ],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    }
+  ],
+  "security_baseline": {
+    "path": "security-baseline.json",
+    "sha256": "a8e51344989fb53c77f871b7d1cd7e7039998f7ec4199b9ed5d9f5ed998d8ad9",
+    "approved_by": "user",
+    "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream/bundled official TypeScript (Microsoft) and Node.js (OpenJS/TSC) technical prose."
+  }
+}

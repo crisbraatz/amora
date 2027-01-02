@@ -1,0 +1,221 @@
+{
+  "schema_version": "1.0",
+  "generator": "skill-architect",
+  "skill_name": "software-testing",
+  "description": "Guides test-driven development, property-based invariant testing, and a proportional deterministic testing pyramid across all software types.",
+  "created_at": "2027-01-02T20:02:20Z",
+  "updated_at": "2027-01-01T20:58:04Z",
+  "coverage_areas": [
+    {
+      "id": "test-driven-development",
+      "title": "Test-Driven Development",
+      "status": "covered",
+      "source_ids": [
+        "addy-tdd"
+      ],
+      "active_modules": [
+        "references/bundled/addy-tdd/GUIDE.md"
+      ]
+    },
+    {
+      "id": "invariant-and-property-testing",
+      "title": "Property-Based and Invariant Testing",
+      "status": "covered",
+      "source_ids": [
+        "tob-property-based-testing"
+      ],
+      "active_modules": [
+        "references/bundled/tob-property-based-testing/GUIDE.md"
+      ]
+    },
+    {
+      "id": "proportional-testing-pyramid",
+      "title": "Proportional Deterministic Testing Pyramid",
+      "status": "covered",
+      "source_ids": [
+        "fowler-test-pyramid"
+      ],
+      "active_modules": [
+        "references/proportional-testing-pyramid.md"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "addy-tdd",
+      "kind": "skill",
+      "title": "Test-Driven Development",
+      "criterion": 3,
+      "authority": {
+        "organization": "Anthropic (formerly Google Chrome Engineering)",
+        "author": "Addy Osmani",
+        "role": "Distinguished Engineering Leader & Author"
+      },
+      "proof": [
+        {
+          "type": "affiliation",
+          "url": "https://addyosmani.com/about/",
+          "summary": "Official biography confirming Addy Osmani's engineering leadership at Google Chrome and Anthropic relevant to red-green-refactor test-driven development discipline."
+        },
+        {
+          "type": "distinction",
+          "url": "https://github.com/addyosmani",
+          "summary": "Published author and creator of widely adopted open-source engineering standards and agent skills covering red-green-refactor test-driven development discipline."
+        }
+      ],
+      "canonical_urls": [
+        "https://github.com/addyosmani/agent-skills/tree/main/skills/test-driven-development"
+      ],
+      "snapshot_path": "upstream/addy-tdd",
+      "snapshot_format": "verbatim_tree",
+      "retrieved_at": "2027-01-02T20:02:22Z",
+      "covered_areas": [
+        "test-driven-development"
+      ],
+      "active_modules": [
+        "references/bundled/addy-tdd/GUIDE.md"
+      ],
+      "files": {
+        "SKILL.md": {
+          "sha256": "ea8255e92ef5c1afc69abdd769cfb394a909360ddac1c11fd8197a1f8c8ec84c",
+          "bytes": 17467
+        },
+        "references/shared/testing-patterns.md": {
+          "sha256": "8607fda9150f639eae3097d322399e08c5978cce56fe3a3c6291553cb89edf88",
+          "bytes": 7543
+        }
+      },
+      "source_ref": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "license": "MIT",
+      "usage_mode": "full_as_is",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "fowler-test-pyramid",
+      "kind": "official_documentation",
+      "title": "The Practical Test Pyramid",
+      "criterion": 4,
+      "authority": {
+        "organization": "Martin Fowler / Ham Vocke",
+        "author": "Ham Vocke",
+        "role": "Primary Methodology Reference"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://martinfowler.com/articles/practical-test-pyramid.html",
+          "summary": "Canonical reference defining unit, integration, contract, and E2E test boundaries without brittle overlap."
+        }
+      ],
+      "canonical_urls": [
+        "https://martinfowler.com/articles/practical-test-pyramid.html"
+      ],
+      "snapshot_path": "upstream/fowler-test-pyramid",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T20:02:29Z",
+      "covered_areas": [
+        "proportional-testing-pyramid"
+      ],
+      "active_modules": [
+        "references/proportional-testing-pyramid.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "45749f1f86c8d38f6211981b1361684d5c1e73c27fdf46c265e3a29213d90e35",
+          "bytes": 76701
+        }
+      },
+      "source_ref": "\"1be2c-6632593826500\"",
+      "license": "Reference",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "tob-property-based-testing",
+      "kind": "skill",
+      "title": "Trail of Bits Property-Based Testing",
+      "criterion": 2,
+      "authority": {
+        "organization": "Trail of Bits",
+        "author": null,
+        "role": "Reference Security & Assurance Firm"
+      },
+      "proof": [
+        {
+          "type": "reference_company_evidence",
+          "url": "https://www.trailofbits.com/about/",
+          "summary": "Trail of Bits is an industry-recognized security research and assurance firm publishing open engineering methodology for property-based testing of parsers, serializers, and algebraic invariants."
+        }
+      ],
+      "canonical_urls": [
+        "https://github.com/trailofbits/skills/tree/main/plugins/property-based-testing/skills/property-based-testing"
+      ],
+      "snapshot_path": "upstream/tob-property-based-testing",
+      "snapshot_format": "verbatim_tree",
+      "retrieved_at": "2027-01-02T20:02:25Z",
+      "covered_areas": [
+        "invariant-and-property-testing"
+      ],
+      "active_modules": [
+        "references/bundled/tob-property-based-testing/GUIDE.md"
+      ],
+      "files": {
+        "README.md": {
+          "sha256": "ffbe30eec09cc64fb1eae836b07ca1d82939bda3f1e6f0dceadcdd78793a3112",
+          "bytes": 15332
+        },
+        "SKILL.md": {
+          "sha256": "9448cacb65c6237a7c22dc59602667177ecae405524079ae9ff92240590b995a",
+          "bytes": 4306
+        },
+        "agents/openai.yaml": {
+          "sha256": "51d635deefa254d8cdf6dc56450851b6ec9545cd37f88a4eb4035cf3f2262fff",
+          "bytes": 254
+        },
+        "assets/trail-of-bits-mark.svg": {
+          "sha256": "4bf74c789b38dcf6ad762c136b6832363d27ae19fbaa9a18ec18d66ecce6ca05",
+          "bytes": 3084
+        },
+        "references/generating.md": {
+          "sha256": "c0e72dfc89babe3c32de718b81b94044362c85e776d7475e950dfeaab78bb58e",
+          "bytes": 2634
+        },
+        "references/interpreting-failures.md": {
+          "sha256": "dbae7db8773712ba03268a3d56ea5aa6720af0650a5189580bfd88aa2edc3f9a",
+          "bytes": 3426
+        },
+        "references/libraries.md": {
+          "sha256": "f7218acf8e668130ef3048983472579d04e12030c5401926f666363e5f69c686",
+          "bytes": 2952
+        },
+        "references/refactoring.md": {
+          "sha256": "6eb5c206f575704791f089608bb06e41d6eed91b9d3c7fb27912f969aed07a18",
+          "bytes": 4854
+        },
+        "references/reviewing.md": {
+          "sha256": "110b08118a1e7b1a2566def6e9d2a0bf43fc2deefce857d2ce3b4382b07bc774",
+          "bytes": 2859
+        }
+      },
+      "source_ref": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+      "license": "CC-BY-SA-4.0",
+      "usage_mode": "full_as_is",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    }
+  ]
+}

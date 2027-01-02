@@ -1,0 +1,241 @@
+{
+  "schema_version": "1.0",
+  "generator": "skill-architect",
+  "skill_name": "technical-documentation",
+  "description": "Guides living documentation, Diataxis information architecture, open-source vs. private READMEs, Keep a Changelog, ADRs, and RFC 9116 security disclosure.",
+  "created_at": "2027-01-02T20:03:34Z",
+  "updated_at": "2027-01-02T20:03:41Z",
+  "coverage_areas": [
+    {
+      "id": "living-docs-and-adrs",
+      "title": "Living Documentation and ADRs",
+      "status": "covered",
+      "source_ids": [
+        "addy-docs-adrs"
+      ],
+      "active_modules": [
+        "references/bundled/addy-docs-adrs/GUIDE.md"
+      ]
+    },
+    {
+      "id": "documentation-architecture",
+      "title": "Diataxis Documentation Architecture and READMEs",
+      "status": "covered",
+      "source_ids": [
+        "diataxis-framework"
+      ],
+      "active_modules": [
+        "references/documentation-architecture.md"
+      ]
+    },
+    {
+      "id": "changelog-discipline",
+      "title": "Keep a Changelog Discipline",
+      "status": "covered",
+      "source_ids": [
+        "keep-a-changelog-spec"
+      ],
+      "active_modules": [
+        "references/changelog-discipline.md"
+      ]
+    },
+    {
+      "id": "security-and-repo-docs",
+      "title": "Security Disclosure and Repository Governance Docs",
+      "status": "covered",
+      "source_ids": [
+        "rfc-9116-security-txt"
+      ],
+      "active_modules": [
+        "references/security-and-repo-docs.md"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "addy-docs-adrs",
+      "kind": "skill",
+      "title": "Documentation and ADRs",
+      "criterion": 3,
+      "authority": {
+        "organization": "Anthropic (formerly Google Chrome Engineering)",
+        "author": "Addy Osmani",
+        "role": "Distinguished Engineering Leader & Author"
+      },
+      "proof": [
+        {
+          "type": "affiliation",
+          "url": "https://addyosmani.com/about/",
+          "summary": "Official biography confirming Addy Osmani's engineering leadership at Google Chrome and Anthropic relevant to maintainable technical documentation and architectural decision records."
+        },
+        {
+          "type": "distinction",
+          "url": "https://github.com/addyosmani",
+          "summary": "Published author and creator of widely adopted open-source engineering standards and agent skills covering maintainable technical documentation and architectural decision records."
+        }
+      ],
+      "canonical_urls": [
+        "https://github.com/addyosmani/agent-skills/tree/main/skills/documentation-and-adrs"
+      ],
+      "snapshot_path": "upstream/addy-docs-adrs",
+      "snapshot_format": "verbatim_tree",
+      "retrieved_at": "2027-01-02T20:03:36Z",
+      "covered_areas": [
+        "living-docs-and-adrs"
+      ],
+      "active_modules": [
+        "references/bundled/addy-docs-adrs/GUIDE.md"
+      ],
+      "files": {
+        "SKILL.md": {
+          "sha256": "e346deb22a9aa12f1983663a8c36b463f6a3ab4281d9005f3a03f86b99e5cad9",
+          "bytes": 13675
+        }
+      },
+      "source_ref": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "license": "MIT",
+      "usage_mode": "full_as_is",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "diataxis-framework",
+      "kind": "official_documentation",
+      "title": "Diataxis Documentation Framework",
+      "criterion": 4,
+      "authority": {
+        "organization": "Diataxis",
+        "author": "Daniele Procida",
+        "role": "Framework Creator"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://diataxis.fr/",
+          "summary": "Primary specification defining the four documentation quadrants (tutorials, how-to, reference, explanation)."
+        }
+      ],
+      "canonical_urls": [
+        "https://diataxis.fr/"
+      ],
+      "snapshot_path": "upstream/diataxis-framework",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T20:03:37Z",
+      "covered_areas": [
+        "documentation-architecture"
+      ],
+      "active_modules": [
+        "references/documentation-architecture.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "23c617b4d109d1329607db4a4d6214cf212a07191f3e89e5a6e9f55628418b23",
+          "bytes": 2857
+        }
+      },
+      "source_ref": "W/\"77c8185ce412f4fb636bb64d2a16b7e7\"",
+      "license": "CC-BY-SA-4.0",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "keep-a-changelog-spec",
+      "kind": "official_documentation",
+      "title": "Keep a Changelog 1.1.0 Specification",
+      "criterion": 4,
+      "authority": {
+        "organization": "Keep a Changelog",
+        "author": "Olivier Lacan",
+        "role": "Specification Creator"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://keepachangelog.com/en/1.1.0/",
+          "summary": "Official specification for human-readable CHANGELOG.md structure and release grouping."
+        }
+      ],
+      "canonical_urls": [
+        "https://keepachangelog.com/en/1.1.0/"
+      ],
+      "snapshot_path": "upstream/keep-a-changelog-spec",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T20:03:39Z",
+      "covered_areas": [
+        "changelog-discipline"
+      ],
+      "active_modules": [
+        "references/changelog-discipline.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "a615437797d68c3d8d802c1d631da1cf814e477d5e4ee5d4cf3ae53ad55949e1",
+          "bytes": 15474
+        }
+      },
+      "source_ref": "\"6a51ac1e-66e5\"",
+      "license": "MIT",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "rfc-9116-security-txt",
+      "kind": "official_documentation",
+      "title": "RFC 9116 Security Vulnerability Disclosure",
+      "criterion": 4,
+      "authority": {
+        "organization": "IETF",
+        "author": null,
+        "role": "Standards Body"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://www.rfc-editor.org/rfc/rfc9116.html",
+          "summary": "IETF RFC 9116 standard defining clear vulnerability disclosure metadata and security policy practices."
+        }
+      ],
+      "canonical_urls": [
+        "https://www.rfc-editor.org/rfc/rfc9116.html"
+      ],
+      "snapshot_path": "upstream/rfc-9116-security-txt",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T20:03:41Z",
+      "covered_areas": [
+        "security-and-repo-docs"
+      ],
+      "active_modules": [
+        "references/security-and-repo-docs.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "88e817f2134a1f817bd46fba6e53b552de900156b2684760ecb0aeb67710fe76",
+          "bytes": 39397
+        }
+      },
+      "source_ref": "W/\"14124653b727beb602988c7fc9329f80\"",
+      "license": "IETF Trust",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    }
+  ]
+}

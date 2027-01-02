@@ -1,0 +1,9 @@
+SLSA is a specification for describing and incrementally improving supply chain
+security, established by industry consensus. It is organized into a series of
+levels that describe increasing security guarantees.
+
+This is version 1.0 of the SLSA specification, which defines the SLSA
+levels and recommended attestation formats, including provenance.
+
+‹ Current activities
+What's new in v1.0 ›

@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0",
+  "generator": "skill-architect",
+  "skill_name": "code-quality-and-review",
+  "description": "Powers independent diff verification, adversarial change auditing, and multi-axis quality/security/performance review checklists.",
+  "created_at": "2027-01-02T20:02:29Z",
+  "updated_at": "2027-01-02T20:02:35Z",
+  "coverage_areas": [
+    {
+      "id": "adversarial-diff-review",
+      "title": "Adversarial Differential Code Review",
+      "status": "covered",
+      "source_ids": [
+        "tob-differential-review"
+      ],
+      "active_modules": [
+        "references/bundled/tob-differential-review/GUIDE.md"
+      ]
+    },
+    {
+      "id": "multi-axis-review-checklists",
+      "title": "Multi-Axis Quality, Security, and Performance Checklists",
+      "status": "covered",
+      "source_ids": [
+        "addy-review-checklists"
+      ],
+      "active_modules": [
+        "references/bundled/addy-review-checklists/references/shared/agent-first-clis.md",
+        "references/bundled/addy-review-checklists/references/shared/performance-checklist.md",
+        "references/bundled/addy-review-checklists/references/shared/security-checklist.md"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "addy-review-checklists",
+      "kind": "skill",
+      "title": "Multi-Axis Code Review Checklists",
+      "criterion": 3,
+      "authority": {
+        "organization": "Anthropic (formerly Google Chrome Engineering)",
+        "author": "Addy Osmani",
+        "role": "Distinguished Engineering Leader & Author"
+      },
+      "proof": [
+        {
+          "type": "affiliation",
+          "url": "https://addyosmani.com/about/",
+          "summary": "Official biography confirming Addy Osmani's engineering leadership at Google Chrome and Anthropic relevant to multi-axis code quality, security, and performance checklists."
+        },
+        {
+          "type": "distinction",
+          "url": "https://github.com/addyosmani",
+          "summary": "Published author and creator of widely adopted open-source engineering standards and agent skills covering multi-axis code quality, security, and performance checklists."
+        }
+      ],
+      "canonical_urls": [
+        "https://github.com/addyosmani/agent-skills/tree/main/skills/code-review-and-quality"
+      ],
+      "snapshot_path": "upstream/addy-review-checklists",
+      "snapshot_format": "verbatim_tree",
+      "retrieved_at": "2027-01-02T20:02:34Z",
+      "covered_areas": [
+        "multi-axis-review-checklists"
+      ],
+      "active_modules": [
+        "references/bundled/addy-review-checklists/references/shared/agent-first-clis.md",
+        "references/bundled/addy-review-checklists/references/shared/performance-checklist.md",
+        "references/bundled/addy-review-checklists/references/shared/security-checklist.md"
+      ],
+      "files": {
+        "SKILL.md": {
+          "sha256": "56a436f56ccc9863081f57ea779f7a8c5b043eab13c3031240d23582d849313d",
+          "bytes": 21762
+        },
+        "references/shared/agent-first-clis.md": {
+          "sha256": "3ed1e7200a9abde33a251b9b3f3df5d0886145cf89858829c915f70c9203cb60",
+          "bytes": 4812
+        },
+        "references/shared/performance-checklist.md": {
+          "sha256": "ce946457d4a502846e781a2747cf6af50bcc79b1957a66dc024f50557e8982e1",
+          "bytes": 13292
+        },
+        "references/shared/security-checklist.md": {
+          "sha256": "f3b3c226fad0c11df5c2e4f658c045064954ced9b5dca460ea92a0c33babf8d0",
+          "bytes": 15224
+        }
+      },
+      "source_ref": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "license": "MIT",
+      "usage_mode": "partial_as_is",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "tob-differential-review",
+      "kind": "skill",
+      "title": "Trail of Bits Differential Review",
+      "criterion": 2,
+      "authority": {
+        "organization": "Trail of Bits",
+        "author": null,
+        "role": "Reference Security Audit Firm"
+      },
+      "proof": [
+        {
+          "type": "reference_company_evidence",
+          "url": "https://www.trailofbits.com/about/",
+          "summary": "Trail of Bits is an industry-recognized security research and assurance firm publishing open engineering methodology for adversarial differential review of git diffs and security regressions."
+        }
+      ],
+      "canonical_urls": [
+        "https://github.com/trailofbits/skills/tree/main/plugins/differential-review/skills/differential-review"
+      ],
+      "snapshot_path": "upstream/tob-differential-review",
+      "snapshot_format": "verbatim_tree",
+      "retrieved_at": "2027-01-02T20:02:31Z",
+      "covered_areas": [
+        "adversarial-diff-review"
+      ],
+      "active_modules": [
+        "references/bundled/tob-differential-review/GUIDE.md"
+      ],
+      "files": {
+        "SKILL.md": {
+          "sha256": "f9af6a8193fc1a9f8ca3c54bb8d19095a5f20c9472ca6d014488bbde50b67da0",
+          "bytes": 7439
+        },
+        "adversarial.md": {
+          "sha256": "3cb823f38c6e551cbcf5f72325d2bb219dacdad774072519c31d50d92db19800",
+          "bytes": 5062
+        },
+        "agents/openai.yaml": {
+          "sha256": "0279d56f88dc1a04d4b1941a25fa7672912a3ceb0557b13c38d069908b30ae61",
+          "bytes": 245
+        },
+        "assets/trail-of-bits-mark.svg": {
+          "sha256": "4bf74c789b38dcf6ad762c136b6832363d27ae19fbaa9a18ec18d66ecce6ca05",
+          "bytes": 3084
+        },
+        "methodology.md": {
+          "sha256": "16b335d24cf2145e3dc4a37f50056550d29db2efa20e6df78fec95ec1e6fb0b4",
+          "bytes": 6738
+        },
+        "patterns.md": {
+          "sha256": "52abb18abbc73502a3d3b2f36a7a035adc1db40fd812d1d5424cf065036a06e9",
+          "bytes": 6999
+        },
+        "reporting.md": {
+          "sha256": "0016876dc6f158e926448bff1b6f634796757c7afe09dff177cfe30250724fc4",
+          "bytes": 7006
+        }
+      },
+      "source_ref": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+      "license": "CC-BY-SA-4.0",
+      "usage_mode": "full_as_is",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    }
+  ],
+  "security_baseline": {
+    "path": "security-baseline.json",
+    "sha256": "f6c81ad03d13afcb0783c730facc684716b65b06cf80b14b2d84c4a7a249f591",
+    "approved_by": "user",
+    "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'code-quality-and-review'."
+  }
+}

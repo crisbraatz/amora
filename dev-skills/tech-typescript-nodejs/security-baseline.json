@@ -1,0 +1,247 @@
+{
+  "version": 2,
+  "scanner_version": "2.14.0",
+  "rules": [],
+  "fingerprints": [
+    {
+      "hash": "sha256:e41cae8f8acda04f9a82798efa06a6d8f4cbf92edbc82b3d36776a501a6bafa6",
+      "rule_id": "LP3",
+      "file": "SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream/bundled official TypeScript (Microsoft) and Node.js (OpenJS/TSC) technical prose."
+    },
+    {
+      "hash": "sha256:bb515758dc6d5446e1b4f88cebb9f05225e2336029c8a8848d54460084f99d99",
+      "rule_id": "RP1",
+      "file": "references/bundled/mcollina-node/rules/profiling.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream/bundled official TypeScript (Microsoft) and Node.js (OpenJS/TSC) technical prose."
+    },
+    {
+      "hash": "sha256:5d3ddb62f3c014d4caf9bc22b9752730e176f7120fdc8b01fe63cf9f3126bd4b",
+      "rule_id": "RP1",
+      "file": "references/bundled/mcollina-node/rules/profiling.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream/bundled official TypeScript (Microsoft) and Node.js (OpenJS/TSC) technical prose."
+    },
+    {
+      "hash": "sha256:a08e8752ef06a9cd7c803fd2b6933816b92b1971000126558f1e572773189cef",
+      "rule_id": "RP1",
+      "file": "references/bundled/mcollina-node/rules/profiling.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream/bundled official TypeScript (Microsoft) and Node.js (OpenJS/TSC) technical prose."
+    },
+    {
+      "hash": "sha256:bdce1031aae9d01b0ec1e2180ea8e3db18d3e82c6fc672f9a218f717d9c9790e",
+      "rule_id": "RP1",
+      "file": "references/bundled/mcollina-node/rules/profiling.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream/bundled official TypeScript (Microsoft) and Node.js (OpenJS/TSC) technical prose."
+    },
+    {
+      "hash": "sha256:4709ff16c39e0e0bcde9eb02c9c4444b3b6e73cd0e1e7b06922397fec0fd5ead",
+      "rule_id": "RP1",
+      "file": "references/bundled/mcollina-node/rules/profiling.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream/bundled official TypeScript (Microsoft) and Node.js (OpenJS/TSC) technical prose."
+    },
+    {
+      "hash": "sha256:79c0f16a4c675ea4595dd93b82f27a3a37cd73c666af7a3716f976e2c2c3566f",
+      "rule_id": "RP1",
+      "file": "references/bundled/ms-typescript-project-setup/GUIDE.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream/bundled official TypeScript (Microsoft) and Node.js (OpenJS/TSC) technical prose."
+    },
+    {
+      "hash": "sha256:60bc871ec71747ddc2d88fd9e2009c26d8905cd60f516f1a5526416099993fdb",
+      "rule_id": "RP1",
+      "file": "upstream/mcollina-node/rules/profiling.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream/bundled official TypeScript (Microsoft) and Node.js (OpenJS/TSC) technical prose."
+    },
+    {
+      "hash": "sha256:9110e19ec569424cefc3e900c26c5e9c4a12dfd92e94731603b5b953a775888b",
+      "rule_id": "RP1",
+      "file": "upstream/mcollina-node/rules/profiling.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream/bundled official TypeScript (Microsoft) and Node.js (OpenJS/TSC) technical prose."
+    },
+    {
+      "hash": "sha256:1a87836cf3c60ef730227a8c1c7d971617bcd52442fef4a2158f1f0986d8a5f6",
+      "rule_id": "RP1",
+      "file": "upstream/mcollina-node/rules/profiling.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream/bundled official TypeScript (Microsoft) and Node.js (OpenJS/TSC) technical prose."
+    },
+    {
+      "hash": "sha256:c99503bd5210422d0e511b2652e27f85f6bd03d0c91edbd8a1c83da1c121c155",
+      "rule_id": "RP1",
+      "file": "upstream/mcollina-node/rules/profiling.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream/bundled official TypeScript (Microsoft) and Node.js (OpenJS/TSC) technical prose."
+    },
+    {
+      "hash": "sha256:368dbe44eb34006839514c974a4c56b0e2810818241172dfc6c83f2858602da7",
+      "rule_id": "RP1",
+      "file": "upstream/mcollina-node/rules/profiling.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream/bundled official TypeScript (Microsoft) and Node.js (OpenJS/TSC) technical prose."
+    },
+    {
+      "hash": "sha256:d723f0c161352cd7d95b36e3b2a90a313b79f824a7a2cf9de3a99ecab06c71d5",
+      "rule_id": "RP1",
+      "file": "upstream/ms-typescript-project-setup/SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream/bundled official TypeScript (Microsoft) and Node.js (OpenJS/TSC) technical prose."
+    },
+    {
+      "hash": "sha256:b1518dd77636f2076f846d78139b27f2b8a9cabda3f576089838af4a7206011e",
+      "rule_id": "MP3",
+      "file": "references/bundled/mcollina-node/rules/flaky-tests.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream/bundled official TypeScript (Microsoft) and Node.js (OpenJS/TSC) technical prose."
+    },
+    {
+      "hash": "sha256:a3af6eb1b4eddefd5c18d23261e8bec5184e6b8647527769adadc6dae176a3cb",
+      "rule_id": "MP3",
+      "file": "upstream/mcollina-node/rules/flaky-tests.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream/bundled official TypeScript (Microsoft) and Node.js (OpenJS/TSC) technical prose."
+    },
+    {
+      "hash": "sha256:eff797cd9afd1292751f878ac562c203397870f4778b082d46cbd8fcf54998c3",
+      "rule_id": "PE3",
+      "file": "references/bundled/mcollina-node/rules/environment.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream/bundled official TypeScript (Microsoft) and Node.js (OpenJS/TSC) technical prose."
+    },
+    {
+      "hash": "sha256:72c40c91fa1cccd933e28db1358769f8734cddf302671084d73c59d6aae98adb",
+      "rule_id": "PE3",
+      "file": "references/bundled/mcollina-node/rules/environment.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream/bundled official TypeScript (Microsoft) and Node.js (OpenJS/TSC) technical prose."
+    },
+    {
+      "hash": "sha256:453d589356f600ae89614943c81ec3843450d365d4f088866aee1653f3c5eb5d",
+      "rule_id": "PE3",
+      "file": "references/bundled/mcollina-node/rules/environment.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream/bundled official TypeScript (Microsoft) and Node.js (OpenJS/TSC) technical prose."
+    },
+    {
+      "hash": "sha256:6705fc2b0e605839163b38f44d9e725cb9fa3882f95cde56f358c576137a1fec",
+      "rule_id": "PE3",
+      "file": "references/bundled/mcollina-node/rules/environment.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream/bundled official TypeScript (Microsoft) and Node.js (OpenJS/TSC) technical prose."
+    },
+    {
+      "hash": "sha256:b43686deb9b1adeb380fda4ebc34bd8c146c7ec4038db7b597f531f56388b433",
+      "rule_id": "PE3",
+      "file": "references/bundled/mcollina-node/rules/environment.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream/bundled official TypeScript (Microsoft) and Node.js (OpenJS/TSC) technical prose."
+    },
+    {
+      "hash": "sha256:5106e3a31c0a798cc85a792cd3fc13dacdd75e096ec8d2e02b6af3c124146987",
+      "rule_id": "PE3",
+      "file": "references/bundled/mcollina-node/rules/environment.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream/bundled official TypeScript (Microsoft) and Node.js (OpenJS/TSC) technical prose."
+    },
+    {
+      "hash": "sha256:612abca5823249ba1c4698a6e2b1d884bbffd2529fe79268e7c9042867107167",
+      "rule_id": "PE3",
+      "file": "references/bundled/mcollina-node/rules/environment.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream/bundled official TypeScript (Microsoft) and Node.js (OpenJS/TSC) technical prose."
+    },
+    {
+      "hash": "sha256:6fbe11853f5b83194f68c910bd45dc36a6c10e35d684e0637f8006707c6e829a",
+      "rule_id": "PE3",
+      "file": "references/bundled/mcollina-node/rules/environment.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream/bundled official TypeScript (Microsoft) and Node.js (OpenJS/TSC) technical prose."
+    },
+    {
+      "hash": "sha256:d54be7209ad4d32f4935100ac892dd0f366bdc86f3b3c50bebf55bda43545fc8",
+      "rule_id": "PE3",
+      "file": "references/bundled/mcollina-node/rules/environment.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream/bundled official TypeScript (Microsoft) and Node.js (OpenJS/TSC) technical prose."
+    },
+    {
+      "hash": "sha256:462ef192797c5a64d260378410deb509c19dd4c14bb9629eab63796419927b32",
+      "rule_id": "PE3",
+      "file": "upstream/mcollina-node/rules/environment.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream/bundled official TypeScript (Microsoft) and Node.js (OpenJS/TSC) technical prose."
+    },
+    {
+      "hash": "sha256:235b8a460274382d4f02ee896e11a94b98bc5971e5f3cbb214007832592265b9",
+      "rule_id": "PE3",
+      "file": "upstream/mcollina-node/rules/environment.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream/bundled official TypeScript (Microsoft) and Node.js (OpenJS/TSC) technical prose."
+    },
+    {
+      "hash": "sha256:4acd2a67f5827135e600453da58db4ba988d1bac120fc07be57382ce3721ffc7",
+      "rule_id": "PE3",
+      "file": "upstream/mcollina-node/rules/environment.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream/bundled official TypeScript (Microsoft) and Node.js (OpenJS/TSC) technical prose."
+    },
+    {
+      "hash": "sha256:61b2e3948766ca90c513a7f18be1b6dcb2a8a998619b32d6fbe4fb488a0d64f4",
+      "rule_id": "PE3",
+      "file": "upstream/mcollina-node/rules/environment.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream/bundled official TypeScript (Microsoft) and Node.js (OpenJS/TSC) technical prose."
+    },
+    {
+      "hash": "sha256:4e2f63e2d4fd87eafe31f113a12d5027201d79519932d982c2cd45b6f4d27b0f",
+      "rule_id": "PE3",
+      "file": "upstream/mcollina-node/rules/environment.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream/bundled official TypeScript (Microsoft) and Node.js (OpenJS/TSC) technical prose."
+    },
+    {
+      "hash": "sha256:86e89086538e1ce93ba6649437dee7a1959adc85a861dd73b359f186821fb6dc",
+      "rule_id": "PE3",
+      "file": "upstream/mcollina-node/rules/environment.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream/bundled official TypeScript (Microsoft) and Node.js (OpenJS/TSC) technical prose."
+    },
+    {
+      "hash": "sha256:6b5762de807e81513a781f12b9179fa563188704508107f8be69c2f30690ca1a",
+      "rule_id": "PE3",
+      "file": "upstream/mcollina-node/rules/environment.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream/bundled official TypeScript (Microsoft) and Node.js (OpenJS/TSC) technical prose."
+    },
+    {
+      "hash": "sha256:9cda2bcb745d4027ad9216455fb91fc05553796bb4a7237b471918e591954237",
+      "rule_id": "PE3",
+      "file": "upstream/mcollina-node/rules/environment.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream/bundled official TypeScript (Microsoft) and Node.js (OpenJS/TSC) technical prose."
+    },
+    {
+      "hash": "sha256:02c0aeeebcc919982a150456791ddb81315a22c0856fd3c6b1717b4a35424800",
+      "rule_id": "PE3",
+      "file": "upstream/mcollina-node/rules/environment.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream/bundled official TypeScript (Microsoft) and Node.js (OpenJS/TSC) technical prose."
+    },
+    {
+      "hash": "sha256:53676eb86b18157d5c7992598516dfe881ff8a65dca913936fea8427cf4fde93",
+      "rule_id": "P2",
+      "file": "references/bundled/ms-typescript-project-setup/GUIDE.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream/bundled official TypeScript (Microsoft) and Node.js (OpenJS/TSC) technical prose."
+    },
+    {
+      "hash": "sha256:708d905cdd7ba4ca20d70506a7c1aa6dc3ea72c6aeec7d8e7fae4d13e73782cd",
+      "rule_id": "P2",
+      "file": "references/bundled/ms-typescript-project-setup/GUIDE.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream/bundled official TypeScript (Microsoft) and Node.js (OpenJS/TSC) technical prose."
+    },
+    {
+      "hash": "sha256:ad24a4ca749d570428adaa8630992301117a9823402423f348bdb739e0d6c181",
+      "rule_id": "P2",
+      "file": "upstream/ms-typescript-project-setup/SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream/bundled official TypeScript (Microsoft) and Node.js (OpenJS/TSC) technical prose."
+    },
+    {
+      "hash": "sha256:25852253e954f5b963b0992c66ed47d9e4039c81a2d3b110b6f11c1e6d92bdaa",
+      "rule_id": "P2",
+      "file": "upstream/ms-typescript-project-setup/SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream/bundled official TypeScript (Microsoft) and Node.js (OpenJS/TSC) technical prose."
+    },
+    {
+      "hash": "sha256:14c457731685d897a3e38a245485a41bfd33cbfdf71b8303f0793fc7688bf281",
+      "rule_id": "P3",
+      "file": "upstream/nodejs-child-process-docs/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream/bundled official TypeScript (Microsoft) and Node.js (OpenJS/TSC) technical prose."
+    },
+    {
+      "hash": "sha256:b19a85452a5643aa2993aaeb836211d6354066b672970ed5bfb2b5dab0e1a9bc",
+      "rule_id": "YR4",
+      "file": "upstream/ms-typescript-project-setup/SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream/bundled official TypeScript (Microsoft) and Node.js (OpenJS/TSC) technical prose."
+    },
+    {
+      "hash": "sha256:5836adf90c917af939dd0d07ec39bdcd244304a0340b9a175b2cc5a50b44aa68",
+      "rule_id": "AE1",
+      "file": "SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream/bundled official TypeScript (Microsoft) and Node.js (OpenJS/TSC) technical prose."
+    }
+  ]
+}

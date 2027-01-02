@@ -1,0 +1,15 @@
+title = "Amora Gitleaks Configuration"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Build outputs, installed packages, synthetic test fixtures, and archived upstream docs"
+paths = [
+  '''^node_modules/''',
+  '''^dist/''',
+  '''^release-artifacts/''',
+  '''^tests/unit/sanitizer\.test\.ts$''',
+  '''^tests/integration/core-engine\.test\.ts$''',
+  '''^content/skills/level-1/.*/upstream/''',
+]

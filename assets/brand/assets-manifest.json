@@ -1,0 +1,618 @@
+{
+  "brand": "Amora",
+  "version": 1,
+  "path_base": "assets/brand",
+  "excludes": [
+    "assets-manifest.json"
+  ],
+  "asset_count": 53,
+  "assets": [
+    {
+      "path": "favicon/app-icon-192x192.png",
+      "format": "png",
+      "category": "favicon",
+      "bytes": 26238,
+      "sha256": "acab38bcd52c1677fdd0891a744f46442cd41eb214ac88e9554b093f8f7b95fa",
+      "dimensions": [
+        192,
+        192
+      ],
+      "transparent": false
+    },
+    {
+      "path": "favicon/app-icon-512x512.png",
+      "format": "png",
+      "category": "favicon",
+      "bytes": 127904,
+      "sha256": "2e660ba3798b9a4bdecadaa929d3a8c26a4f617593c634bfb2f29391e43cf80c",
+      "dimensions": [
+        512,
+        512
+      ],
+      "transparent": false
+    },
+    {
+      "path": "favicon/app-icon-maskable-192x192.png",
+      "format": "png",
+      "category": "favicon",
+      "bytes": 22013,
+      "sha256": "93ebad313b896e1246f85d55930656070f5784106e562d5f6ddab9de986495ff",
+      "dimensions": [
+        192,
+        192
+      ],
+      "transparent": false,
+      "purpose": "maskable",
+      "source": "favicon/favicon.svg",
+      "safe_zone_radius": 0.4
+    },
+    {
+      "path": "favicon/app-icon-maskable-512x512.png",
+      "format": "png",
+      "category": "favicon",
+      "bytes": 93758,
+      "sha256": "9e93ca0f816a8f9ef3ec8236e6976bbbbaaf23f64fbfb6a6199429fd545e2368",
+      "dimensions": [
+        512,
+        512
+      ],
+      "transparent": false,
+      "purpose": "maskable",
+      "source": "favicon/favicon.svg",
+      "safe_zone_radius": 0.4
+    },
+    {
+      "path": "favicon/apple-touch-icon.png",
+      "format": "png",
+      "category": "favicon",
+      "bytes": 30225,
+      "sha256": "a93e76e4280ac329ae9f0d92c0358f4e862706161f6839a773ed6c93bf1c3b8c",
+      "dimensions": [
+        180,
+        180
+      ],
+      "transparent": false
+    },
+    {
+      "path": "favicon/favicon-128x128.png",
+      "format": "png",
+      "category": "favicon",
+      "bytes": 13903,
+      "sha256": "0901336fa64e244ac7d610a2507cb5173f1a477c04a6f9f9690689b6df3dba8c",
+      "dimensions": [
+        128,
+        128
+      ],
+      "transparent": false
+    },
+    {
+      "path": "favicon/favicon-16x16.png",
+      "format": "png",
+      "category": "favicon",
+      "bytes": 663,
+      "sha256": "95f689b607b7bb24bf9bbf370e2b2018aa85a7b809d6dfd957ac988499ca6f86",
+      "dimensions": [
+        16,
+        16
+      ],
+      "transparent": false
+    },
+    {
+      "path": "favicon/favicon-24x24.png",
+      "format": "png",
+      "category": "favicon",
+      "bytes": 1079,
+      "sha256": "8418818efa8a363069b76c9ddc336a22a43451d4596d9e66e5ab9428b95924fb",
+      "dimensions": [
+        24,
+        24
+      ],
+      "transparent": false
+    },
+    {
+      "path": "favicon/favicon-32x32.png",
+      "format": "png",
+      "category": "favicon",
+      "bytes": 1600,
+      "sha256": "3c5fa48d0c9e23d6591f7cf61f05f1029b1a3c85679c285c1321b178dfa072c9",
+      "dimensions": [
+        32,
+        32
+      ],
+      "transparent": false
+    },
+    {
+      "path": "favicon/favicon-48x48.png",
+      "format": "png",
+      "category": "favicon",
+      "bytes": 2987,
+      "sha256": "c307ac26b73b9c13b4b3f7bf72e34e7c54869789033cdac8505e6b2bceb67047",
+      "dimensions": [
+        48,
+        48
+      ],
+      "transparent": false
+    },
+    {
+      "path": "favicon/favicon-64x64.png",
+      "format": "png",
+      "category": "favicon",
+      "bytes": 4720,
+      "sha256": "cbaf73e30bd22501c7fc47bb7b7ee4e3f90796706dd7873258c2d5f0887c307b",
+      "dimensions": [
+        64,
+        64
+      ],
+      "transparent": false
+    },
+    {
+      "path": "favicon/favicon-96x96.png",
+      "format": "png",
+      "category": "favicon",
+      "bytes": 8857,
+      "sha256": "64338e0efbfb5ece9a99cf35b2a6789a7c0a1a128f704d251b3475449071ec0b",
+      "dimensions": [
+        96,
+        96
+      ],
+      "transparent": false
+    },
+    {
+      "path": "favicon/favicon.ico",
+      "format": "ico",
+      "category": "favicon",
+      "bytes": 5304,
+      "sha256": "4b36de21eee3398bf1cab5c0307513a88c3ccfa3064767cbeab5ad98bc0c0379",
+      "frames": [
+        [
+          16,
+          16
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          48,
+          48
+        ]
+      ]
+    },
+    {
+      "path": "favicon/favicon.svg",
+      "format": "svg",
+      "category": "favicon",
+      "bytes": 524374,
+      "sha256": "293f0b61de84b3e803e4214a9b2efb0507d0de919c0174e7f44dfe54cb41ae27",
+      "viewBox": "0 0 1536 1536"
+    },
+    {
+      "path": "guidelines/brand-guide.html",
+      "format": "html",
+      "category": "guidelines",
+      "bytes": 64197706,
+      "sha256": "2057e3beeacc9b01256ae4ca38c818e9155769d7fa7d3d21ed2a4699b9fba9e8",
+      "locales": [
+        "pt-BR",
+        "en-US"
+      ],
+      "embedded_downloads": 52
+    },
+    {
+      "path": "guidelines/guia-pt-br.md",
+      "format": "md",
+      "category": "guidelines",
+      "bytes": 11131,
+      "sha256": "d4775a1d472b7d30f61a30fb59e094aceec0f8ec077608ddc9c1e98547ee16a0",
+      "locales": [
+        "pt-BR"
+      ]
+    },
+    {
+      "path": "guidelines/guia-pt-br.pdf",
+      "format": "pdf",
+      "category": "guidelines",
+      "bytes": 4690927,
+      "sha256": "ebfbe43924fda67f8c7438a1e6cdec92d1d8d3fd35c56b86c31276bda56eeb05",
+      "locales": [
+        "pt-BR"
+      ],
+      "pages": 10
+    },
+    {
+      "path": "guidelines/guide-en-us.md",
+      "format": "md",
+      "category": "guidelines",
+      "bytes": 10593,
+      "sha256": "213c80b6454d8eeeba696b34b98c4546dfed5b8e6c8c329bd9835a46ae95ce12",
+      "locales": [
+        "en-US"
+      ]
+    },
+    {
+      "path": "guidelines/guide-en-us.pdf",
+      "format": "pdf",
+      "category": "guidelines",
+      "bytes": 4661026,
+      "sha256": "bfaab0e807d229c96a6784972c966e3c1f7384fd734e51766be0d3a312100ec6",
+      "locales": [
+        "en-US"
+      ],
+      "pages": 10
+    },
+    {
+      "path": "icon/icon-front.png",
+      "format": "png",
+      "category": "icon",
+      "bytes": 1455874,
+      "sha256": "941e785f632cdefab859c784dc2adfcd08bb4629bbcad9da109139850526ac51",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "transparent": true
+    },
+    {
+      "path": "icon/icon-front.svg",
+      "format": "svg",
+      "category": "icon",
+      "bytes": 524290,
+      "sha256": "3ad07b0eba831b4f24eda63319cc40068f6b051e3514128b0c55b2d7c31681ce",
+      "viewBox": "0 0 1536 1024"
+    },
+    {
+      "path": "logo/logo-horizontal-front-dark.png",
+      "format": "png",
+      "category": "logo",
+      "bytes": 302390,
+      "sha256": "b852ab83322cc1aab7ec554366a417756b74f4a36d8a1d0ca315c721b18cb677",
+      "background": "dark",
+      "dimensions": [
+        2160,
+        636
+      ],
+      "transparent": true
+    },
+    {
+      "path": "logo/logo-horizontal-front-dark.svg",
+      "format": "svg",
+      "category": "logo",
+      "bytes": 535134,
+      "sha256": "7fc938c37b56f5bacc5cc99abeb77cfb94c5bd0511f6aa438f6a426d9b715ba4",
+      "background": "dark",
+      "viewBox": "0 0 2160 636"
+    },
+    {
+      "path": "logo/logo-horizontal-front-light.png",
+      "format": "png",
+      "category": "logo",
+      "bytes": 252375,
+      "sha256": "308e364d29de4fe12fdaa51b25aee29fd26429d9f2255802964b664204296d7c",
+      "background": "light",
+      "dimensions": [
+        2160,
+        636
+      ],
+      "transparent": true
+    },
+    {
+      "path": "logo/logo-horizontal-front-light.svg",
+      "format": "svg",
+      "category": "logo",
+      "bytes": 534906,
+      "sha256": "ee68e5de9b7a9e3ca4c1efd42f6a6958e06d1fca038968d3af137edeaf3910e3",
+      "background": "light",
+      "viewBox": "0 0 2160 636"
+    },
+    {
+      "path": "logo/logo-vertical-front-dark.png",
+      "format": "png",
+      "category": "logo",
+      "bytes": 297560,
+      "sha256": "19db315bc0eeff061ffc67fb3f271ae94b49f0f262db62d07f7ffc2d765b86cb",
+      "background": "dark",
+      "dimensions": [
+        1440,
+        1288
+      ],
+      "transparent": true
+    },
+    {
+      "path": "logo/logo-vertical-front-dark.svg",
+      "format": "svg",
+      "category": "logo",
+      "bytes": 534862,
+      "sha256": "789bd0e6c3584ece84ba786a2721592927e5b8dc327ad95eaeee678aea210427",
+      "background": "dark",
+      "viewBox": "0 0 1440 1288"
+    },
+    {
+      "path": "logo/logo-vertical-front-light.png",
+      "format": "png",
+      "category": "logo",
+      "bytes": 306760,
+      "sha256": "78826c6580570f47e307bcbfb97261cebe16dce18b210d7a30749ebf24376105",
+      "background": "light",
+      "dimensions": [
+        1440,
+        1288
+      ],
+      "transparent": true
+    },
+    {
+      "path": "logo/logo-vertical-front-light.svg",
+      "format": "svg",
+      "category": "logo",
+      "bytes": 534862,
+      "sha256": "4e669bfa9508760e0b523050e4d4c237590116b51d486f0902564cc1c17592be",
+      "background": "light",
+      "viewBox": "0 0 1440 1288"
+    },
+    {
+      "path": "mascot/mascot-curious.png",
+      "format": "png",
+      "category": "mascot",
+      "bytes": 5560258,
+      "sha256": "d0a4a16beef64afe19c044fe00599517498ee2eefccfa554df959d33b7c3406c",
+      "dimensions": [
+        2257,
+        3072
+      ],
+      "transparent": true
+    },
+    {
+      "path": "mascot/mascot-happy.png",
+      "format": "png",
+      "category": "mascot",
+      "bytes": 5855228,
+      "sha256": "9b4d2e9f3d721c7eb8ebbbd1ab2cae7457cfe2673d4e95c87a39a312ddf2ff17",
+      "dimensions": [
+        2389,
+        3072
+      ],
+      "transparent": true
+    },
+    {
+      "path": "mascot/mascot-seated.png",
+      "format": "png",
+      "category": "mascot",
+      "bytes": 4459315,
+      "sha256": "5bbbf16bfa80aa74837b67b0f0896d080e6392fdfb7a833b6bf04dce8ed2b8ee",
+      "dimensions": [
+        2304,
+        3072
+      ],
+      "transparent": true
+    },
+    {
+      "path": "mascot/mascot-sleeping.png",
+      "format": "png",
+      "category": "mascot",
+      "bytes": 6482665,
+      "sha256": "fa311a47300cdb7b5882f167bb985bc6fb85a6b13684272342f57d059e4da0bc",
+      "dimensions": [
+        3072,
+        1938
+      ],
+      "transparent": true
+    },
+    {
+      "path": "mascot/mascot-sniffing.png",
+      "format": "png",
+      "category": "mascot",
+      "bytes": 4406427,
+      "sha256": "c6ae08b66bee06323a537487a5e5ec06c36044a7ea4bb8edc18d55aa8912e9b1",
+      "dimensions": [
+        3072,
+        2048
+      ],
+      "transparent": true
+    },
+    {
+      "path": "mascot/mascot-walking.png",
+      "format": "png",
+      "category": "mascot",
+      "bytes": 2797921,
+      "sha256": "bb747bac2e22e0df938f5462dbc5e44cb5cc48bb61fc7ff12e9d9a105e96b442",
+      "dimensions": [
+        3072,
+        1614
+      ],
+      "transparent": true
+    },
+    {
+      "path": "readme/banner-readme-en-us-dark.png",
+      "format": "png",
+      "category": "readme",
+      "bytes": 209858,
+      "sha256": "8119177d1ea747b239fffa1b7a4fb26862db9816ee7fc79ca0169ddef6a5cf7b",
+      "locales": [
+        "en-US"
+      ],
+      "background": "dark",
+      "dimensions": [
+        1920,
+        480
+      ],
+      "transparent": false
+    },
+    {
+      "path": "readme/banner-readme-en-us-light.png",
+      "format": "png",
+      "category": "readme",
+      "bytes": 216855,
+      "sha256": "702f8e58bf38829ef301a5f0396bb9961b189676bc8e0f6bde7e223c550596d1",
+      "locales": [
+        "en-US"
+      ],
+      "background": "light",
+      "dimensions": [
+        1920,
+        480
+      ],
+      "transparent": false
+    },
+    {
+      "path": "readme/banner-readme-pt-br-dark.png",
+      "format": "png",
+      "category": "readme",
+      "bytes": 225467,
+      "sha256": "bc1059ee899a96e8de88c8cc3d61dcd0ba0abbe64155d5217e2a04c6b6cf6162",
+      "locales": [
+        "pt-BR"
+      ],
+      "background": "dark",
+      "dimensions": [
+        1920,
+        480
+      ],
+      "transparent": false
+    },
+    {
+      "path": "readme/banner-readme-pt-br-light.png",
+      "format": "png",
+      "category": "readme",
+      "bytes": 232104,
+      "sha256": "57a8bfd9d043e1dccb70006522f6854249fa430564092e5944557deb03df4f7b",
+      "locales": [
+        "pt-BR"
+      ],
+      "background": "light",
+      "dimensions": [
+        1920,
+        480
+      ],
+      "transparent": false
+    },
+    {
+      "path": "social/avatar.png",
+      "format": "png",
+      "category": "social",
+      "bytes": 348729,
+      "sha256": "013eb6e0d08a26892c284c2dcd7ef7162dc247633582af7daa6dd694a97cb2c9",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "transparent": false
+    },
+    {
+      "path": "social/opengraph.png",
+      "format": "png",
+      "category": "social",
+      "bytes": 177666,
+      "sha256": "6b399b4e838c4791a33607c216e25ed6792b1b58a79c4c654988e93836300fb1",
+      "dimensions": [
+        1200,
+        630
+      ],
+      "transparent": false
+    },
+    {
+      "path": "tokens/blackberry.css",
+      "format": "css",
+      "category": "tokens",
+      "bytes": 641,
+      "sha256": "7e0f445e8e0e7f8e2c107f2502f36c2e69e3fdaf5d3fcb7b0a9f5192819d95de"
+    },
+    {
+      "path": "tokens/blackberry.json",
+      "format": "json",
+      "category": "tokens",
+      "bytes": 532,
+      "sha256": "95ce6530ad7c932599999ec3214b5fbf504ba0f0412488fcaa122c0faf52dd68"
+    },
+    {
+      "path": "typography/jetbrains-mono-OFL.txt",
+      "format": "txt",
+      "category": "typography",
+      "bytes": 4399,
+      "sha256": "b2fe5e8987594e9ffd1d2ca52a2f5d73eb8335243893c5d6254b5ad69269591d"
+    },
+    {
+      "path": "typography/jetbrains-mono.woff2",
+      "format": "woff2",
+      "category": "typography",
+      "bytes": 71760,
+      "sha256": "c92b19fa0fbda1f65050c412dd54250736fe23d3a230a1e6667c44f2a4fff4bc",
+      "license": "typography/jetbrains-mono-OFL.txt",
+      "family": "JetBrains Mono"
+    },
+    {
+      "path": "typography/manrope-OFL.txt",
+      "format": "txt",
+      "category": "typography",
+      "bytes": 4387,
+      "sha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b"
+    },
+    {
+      "path": "typography/manrope.woff2",
+      "format": "woff2",
+      "category": "typography",
+      "bytes": 53880,
+      "sha256": "ac98d05fd3b8cefd498a70679e290035a957f309be80ee7be983fef0d8d98ebe",
+      "license": "typography/manrope-OFL.txt",
+      "family": "Manrope"
+    },
+    {
+      "path": "typography/newsreader-OFL.txt",
+      "format": "txt",
+      "category": "typography",
+      "bytes": 4394,
+      "sha256": "fdfad38143ec470553cae82a1e45320bdd1b9ec70415d37bd0171051d8a4ded8"
+    },
+    {
+      "path": "typography/newsreader.woff2",
+      "format": "woff2",
+      "category": "typography",
+      "bytes": 215292,
+      "sha256": "d6e9120fce0eec4507416f0ec872d6b659be36fdef07d7264bcfa16eca72186f",
+      "license": "typography/newsreader-OFL.txt",
+      "family": "Newsreader"
+    },
+    {
+      "path": "wordmark/wordmark-newsreader-650-dark.png",
+      "format": "png",
+      "category": "wordmark",
+      "bytes": 47279,
+      "sha256": "e81f56cc2d4d06f71ae819ad3c0de087dd445d5fe22fdbf305d53b7ac8f716b1",
+      "background": "dark",
+      "dimensions": [
+        1440,
+        456
+      ],
+      "transparent": true
+    },
+    {
+      "path": "wordmark/wordmark-newsreader-650-dark.svg",
+      "format": "svg",
+      "category": "wordmark",
+      "bytes": 10593,
+      "sha256": "8656142d5f6a69ef7744eb5d7726d89695f079b6f0b0af17baba802f56c398d2",
+      "background": "dark",
+      "viewBox": "0 0 120 38"
+    },
+    {
+      "path": "wordmark/wordmark-newsreader-650-light.png",
+      "format": "png",
+      "category": "wordmark",
+      "bytes": 56479,
+      "sha256": "7086185c4728e64742f6b282bc26c597176f7b4c53a46885270db117620e10fa",
+      "background": "light",
+      "dimensions": [
+        1440,
+        456
+      ],
+      "transparent": true
+    },
+    {
+      "path": "wordmark/wordmark-newsreader-650-light.svg",
+      "format": "svg",
+      "category": "wordmark",
+      "bytes": 10593,
+      "sha256": "fe71f9e2ea168601b1d386e97619237b29aa57b0513f8630cf4787b290685f8b",
+      "background": "light",
+      "viewBox": "0 0 120 38"
+    }
+  ]
+}

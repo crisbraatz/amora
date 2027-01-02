@@ -1,0 +1,24 @@
+{
+  "light": {
+    "background": "#FFF7ED",
+    "foreground": "#35142F",
+    "accent": "#AD1757",
+    "surface": "#FFF7ED",
+    "wordmark": "#35142F",
+    "on-accent": "#FFF7ED",
+    "focus": "#AD1757",
+    "text-secondary": "#35142F",
+    "border": "#35142F30"
+  },
+  "dark": {
+    "background": "#35142F",
+    "foreground": "#FFF7ED",
+    "accent": "#FF89AF",
+    "surface": "#35142F",
+    "wordmark": "#FFF7ED",
+    "on-accent": "#35142F",
+    "focus": "#FF89AF",
+    "text-secondary": "#FFF7ED",
+    "border": "#FFF7ED42"
+  }
+}

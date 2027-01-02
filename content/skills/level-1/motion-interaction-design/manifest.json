@@ -1,0 +1,428 @@
+{
+  "schema_version": "1.0",
+  "generator": "skill-architect",
+  "skill_name": "motion-interaction-design",
+  "description": "Guides library-agnostic fluid motion, micro-interactions, choreography, gesture responsiveness, 60/120fps compositor performance, and prefers-reduced-motion accessibility.",
+  "created_at": "2027-01-02T19:59:03Z",
+  "updated_at": "2027-01-02T19:59:16Z",
+  "coverage_areas": [
+    {
+      "id": "micro-interactions-and-easing",
+      "title": "Micro-Interactions and Easing Curves",
+      "status": "covered",
+      "source_ids": [
+        "emil-design-eng-recipes"
+      ],
+      "active_modules": [
+        "references/bundled/emil-design-eng-recipes/RECIPES.md",
+        "references/bundled/emil-design-eng-recipes/TECHNIQUES.md"
+      ]
+    },
+    {
+      "id": "motion-choreography",
+      "title": "Motion Choreography",
+      "status": "covered",
+      "source_ids": [
+        "emil-choreograph-recipes"
+      ],
+      "active_modules": [
+        "references/bundled/emil-choreograph-recipes/RECIPES.md"
+      ]
+    },
+    {
+      "id": "motion-audit-and-performance",
+      "title": "Animation Audit and Interruptibility",
+      "status": "covered",
+      "source_ids": [
+        "emil-improve-anim-refs"
+      ],
+      "active_modules": [
+        "references/bundled/emil-improve-anim-refs/AUDIT.md",
+        "references/bundled/emil-improve-anim-refs/FIND.md",
+        "references/bundled/emil-improve-anim-refs/INTERRUPT.md",
+        "references/bundled/emil-improve-anim-refs/PERFORMANCE.md",
+        "references/bundled/emil-improve-anim-refs/REMOVE.md"
+      ]
+    },
+    {
+      "id": "gesture-interactions",
+      "title": "Gesture Interactions",
+      "status": "covered",
+      "source_ids": [
+        "emil-gestures"
+      ],
+      "active_modules": [
+        "references/bundled/emil-gestures/GUIDE.md"
+      ]
+    },
+    {
+      "id": "spatial-continuity-and-physics",
+      "title": "Spatial Continuity and Motion Physics",
+      "status": "covered",
+      "source_ids": [
+        "material-motion-overview"
+      ],
+      "active_modules": [
+        "references/spatial-continuity-and-physics.md"
+      ]
+    },
+    {
+      "id": "compositor-and-reduced-motion",
+      "title": "GPU Compositor Performance and Reduced Motion",
+      "status": "covered",
+      "source_ids": [
+        "webdev-animations-guide"
+      ],
+      "active_modules": [
+        "references/compositor-and-reduced-motion.md"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "emil-choreograph-recipes",
+      "kind": "skill",
+      "title": "Motion Choreography Recipes",
+      "criterion": 3,
+      "authority": {
+        "organization": "Linear (formerly Vercel)",
+        "author": "Emil Kowalski",
+        "role": "Design Engineer & Author of Animations on the Web"
+      },
+      "proof": [
+        {
+          "type": "affiliation",
+          "url": "https://emilkowal.ski/",
+          "summary": "Official site confirming Emil Kowalski's design engineering role at Linear (formerly Vercel) specializing in multi-element motion choreography and timing overlap."
+        },
+        {
+          "type": "distinction",
+          "url": "https://github.com/emilkowalski",
+          "summary": "Creator of Sonner and Vaul UI primitives and author of the Animations on the Web curriculum covering multi-element motion choreography and timing overlap."
+        }
+      ],
+      "canonical_urls": [
+        "https://github.com/emilkowalski/skill/tree/main/skills/choreograph"
+      ],
+      "snapshot_path": "upstream/emil-choreograph-recipes",
+      "snapshot_format": "verbatim_tree",
+      "retrieved_at": "2027-01-02T19:59:08Z",
+      "covered_areas": [
+        "motion-choreography"
+      ],
+      "active_modules": [
+        "references/bundled/emil-choreograph-recipes/RECIPES.md"
+      ],
+      "files": {
+        "RECIPES.md": {
+          "sha256": "c256ff760f42d905b19f97becd2c0caaf40a95b41b49770c973281374c9600cf",
+          "bytes": 10079
+        },
+        "SKILL.md": {
+          "sha256": "7090eec6c3fa52c1675a39fc8234d516dc14afac5ae907c2e7b30aa340917d5d",
+          "bytes": 15732
+        }
+      },
+      "source_ref": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+      "license": "MIT",
+      "usage_mode": "partial_as_is",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "emil-design-eng-recipes",
+      "kind": "skill",
+      "title": "Design Engineering Motion Recipes",
+      "criterion": 3,
+      "authority": {
+        "organization": "Linear (formerly Vercel)",
+        "author": "Emil Kowalski",
+        "role": "Design Engineer & Author of Animations on the Web"
+      },
+      "proof": [
+        {
+          "type": "affiliation",
+          "url": "https://emilkowal.ski/",
+          "summary": "Official site confirming Emil Kowalski's design engineering role at Linear (formerly Vercel) specializing in micro-interactions, easing curves, and UI polish."
+        },
+        {
+          "type": "distinction",
+          "url": "https://github.com/emilkowalski",
+          "summary": "Creator of Sonner and Vaul UI primitives and author of the Animations on the Web curriculum covering micro-interactions, easing curves, and UI polish."
+        }
+      ],
+      "canonical_urls": [
+        "https://github.com/emilkowalski/skill/tree/main/skills/emil-design-eng"
+      ],
+      "snapshot_path": "upstream/emil-design-eng-recipes",
+      "snapshot_format": "verbatim_tree",
+      "retrieved_at": "2027-01-02T19:59:06Z",
+      "covered_areas": [
+        "micro-interactions-and-easing"
+      ],
+      "active_modules": [
+        "references/bundled/emil-design-eng-recipes/RECIPES.md",
+        "references/bundled/emil-design-eng-recipes/TECHNIQUES.md"
+      ],
+      "files": {
+        "RECIPES.md": {
+          "sha256": "5bcb5e9d0ff4d5a59c5bb7af202ca243c6db2db7f232abb72d1923991353ef03",
+          "bytes": 9904
+        },
+        "SKILL.md": {
+          "sha256": "b610a2eb62875aecd5197d32b4922c80117b8ea9d4dc0a0291314a67d9ce8ebb",
+          "bytes": 14242
+        },
+        "TECHNIQUES.md": {
+          "sha256": "e2b27bcf2587b269004d37d7e1dae3751046ec7c67d530abf1add30b1c4dbdd5",
+          "bytes": 6029
+        }
+      },
+      "source_ref": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+      "license": "MIT",
+      "usage_mode": "partial_as_is",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "emil-gestures",
+      "kind": "skill",
+      "title": "Gesture Interactions",
+      "criterion": 3,
+      "authority": {
+        "organization": "Linear (formerly Vercel)",
+        "author": "Emil Kowalski",
+        "role": "Design Engineer & Author of Animations on the Web"
+      },
+      "proof": [
+        {
+          "type": "affiliation",
+          "url": "https://emilkowal.ski/",
+          "summary": "Official site confirming Emil Kowalski's design engineering role at Linear (formerly Vercel) specializing in touch and pointer gesture responsiveness."
+        },
+        {
+          "type": "distinction",
+          "url": "https://github.com/emilkowalski",
+          "summary": "Creator of Sonner and Vaul UI primitives and author of the Animations on the Web curriculum covering touch and pointer gesture responsiveness."
+        }
+      ],
+      "canonical_urls": [
+        "https://github.com/emilkowalski/skill/tree/main/skills/gestures"
+      ],
+      "snapshot_path": "upstream/emil-gestures",
+      "snapshot_format": "verbatim_tree",
+      "retrieved_at": "2027-01-02T19:59:14Z",
+      "covered_areas": [
+        "gesture-interactions"
+      ],
+      "active_modules": [
+        "references/bundled/emil-gestures/GUIDE.md"
+      ],
+      "files": {
+        "SKILL.md": {
+          "sha256": "d665df23f1b3e3d3452e3ac3fc87054b867b3872cc78c6bc66da58124feef7bb",
+          "bytes": 11933
+        }
+      },
+      "source_ref": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+      "license": "MIT",
+      "usage_mode": "full_as_is",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "emil-improve-anim-refs",
+      "kind": "skill",
+      "title": "Animation Audit and Performance References",
+      "criterion": 3,
+      "authority": {
+        "organization": "Linear (formerly Vercel)",
+        "author": "Emil Kowalski",
+        "role": "Design Engineer & Author of Animations on the Web"
+      },
+      "proof": [
+        {
+          "type": "affiliation",
+          "url": "https://emilkowal.ski/",
+          "summary": "Official site confirming Emil Kowalski's design engineering role at Linear (formerly Vercel) specializing in animation auditing, interruptibility, and frame-rate tuning."
+        },
+        {
+          "type": "distinction",
+          "url": "https://github.com/emilkowalski",
+          "summary": "Creator of Sonner and Vaul UI primitives and author of the Animations on the Web curriculum covering animation auditing, interruptibility, and frame-rate tuning."
+        }
+      ],
+      "canonical_urls": [
+        "https://github.com/emilkowalski/skill/tree/main/skills/improve-animations"
+      ],
+      "snapshot_path": "upstream/emil-improve-anim-refs",
+      "snapshot_format": "verbatim_tree",
+      "retrieved_at": "2027-01-02T19:59:12Z",
+      "covered_areas": [
+        "motion-audit-and-performance"
+      ],
+      "active_modules": [
+        "references/bundled/emil-improve-anim-refs/AUDIT.md",
+        "references/bundled/emil-improve-anim-refs/FIND.md",
+        "references/bundled/emil-improve-anim-refs/INTERRUPT.md",
+        "references/bundled/emil-improve-anim-refs/PERFORMANCE.md",
+        "references/bundled/emil-improve-anim-refs/REMOVE.md"
+      ],
+      "files": {
+        "AUDIT.md": {
+          "sha256": "d4b1b69be3be35c38bb38429645b154785aee0d05a65ea137d8622cbf6fb461f",
+          "bytes": 7772
+        },
+        "FIND.md": {
+          "sha256": "224616a74792957d817370bb76ecd8f8e7e14c8da8de0bec7737fced71e8b79c",
+          "bytes": 8913
+        },
+        "INTERRUPT.md": {
+          "sha256": "45e5a87c397594c6374fc44bf1a967163bf5eebf51707411c3e08cd510488ba7",
+          "bytes": 4340
+        },
+        "PERFORMANCE.md": {
+          "sha256": "8c1bedef778e7d2c91fbf817e23d6111b189f18f2a7516228e90c96302830ea8",
+          "bytes": 13191
+        },
+        "PLAN-TEMPLATE.md": {
+          "sha256": "fadbace9ac9492b69e9ea159d2c20634dc86c1578e5a8ccd1c5aa5926774f9b8",
+          "bytes": 2912
+        },
+        "REMOVE.md": {
+          "sha256": "ac52192d470ac124c05e877661361c5d34213f8f553e576c4d8a6c3f5c4966ce",
+          "bytes": 10296
+        },
+        "REVIEW.md": {
+          "sha256": "d339f532132039e097885ade6fde8812c10b0e51fd55323cc8432fcc7c6ce99b",
+          "bytes": 8620
+        },
+        "RULES.md": {
+          "sha256": "3552cf8e99ce4ac6783a656647a17189876d22375355666535de5a4dda265a13",
+          "bytes": 11884
+        },
+        "SKILL.md": {
+          "sha256": "1c309fd599718e051e81649e497fbea8101bdb0b3cbdd76db8ad637d9005d73c",
+          "bytes": 4655
+        }
+      },
+      "source_ref": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+      "license": "MIT",
+      "usage_mode": "partial_as_is",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "material-motion-overview",
+      "kind": "official_documentation",
+      "title": "Material 3 Motion System Overview",
+      "criterion": 4,
+      "authority": {
+        "organization": "Google / Material Design",
+        "author": null,
+        "role": "Official Design System Maintainer"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://m3.material.io/styles/motion/overview",
+          "summary": "Official Material 3 motion specification defining physics-based springs, easing tokens, and spatial transitions."
+        }
+      ],
+      "canonical_urls": [
+        "https://m3.material.io/styles/motion/overview"
+      ],
+      "snapshot_path": "upstream/material-motion-overview",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T19:59:15Z",
+      "covered_areas": [
+        "spatial-continuity-and-physics"
+      ],
+      "active_modules": [
+        "references/spatial-continuity-and-physics.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "c7d4f7524764e5d4f25d23e3d254664377d62a43aeda742a786748ae18e17493",
+          "bytes": 29
+        }
+      },
+      "source_ref": "\"b5f004af19fc051032d5e75a5fb5b946\"",
+      "license": "Apache-2.0",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "webdev-animations-guide",
+      "kind": "official_documentation",
+      "title": "Chrome Web.dev Animations and Reduced Motion Guide",
+      "criterion": 2,
+      "authority": {
+        "organization": "Google Chrome DevRel",
+        "author": null,
+        "role": "Reference Web Engine Organization"
+      },
+      "proof": [
+        {
+          "type": "reference_company_evidence",
+          "url": "https://developer.chrome.com/",
+          "summary": "Google Chrome engineering organization publishing browser rendering and compositor animation guidance."
+        }
+      ],
+      "canonical_urls": [
+        "https://web.dev/articles/animations-guide"
+      ],
+      "snapshot_path": "upstream/webdev-animations-guide",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T19:59:16Z",
+      "covered_areas": [
+        "compositor-and-reduced-motion"
+      ],
+      "active_modules": [
+        "references/compositor-and-reduced-motion.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "e8e3b8685f15255e0d575ed7207226ca1a1068f74d2999c986a2c32178dbfeb0",
+          "bytes": 7418
+        }
+      },
+      "source_ref": "Tue, 06 Oct 2020 07:00:00 GMT",
+      "license": "CC-BY-4.0",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    }
+  ],
+  "security_baseline": {
+    "path": "security-baseline.json",
+    "sha256": "6060a4d70d61d6f54502fc50cd1bfc3108c1871d971b44a68b4bde7541ad7eed",
+    "approved_by": "user",
+    "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'motion-interaction-design'."
+  }
+}

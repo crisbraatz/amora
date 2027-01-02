@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0",
+  "generator": "skill-architect",
+  "skill_name": "debugging-and-recovery",
+  "description": "Guides systematic root-cause debugging, deterministic bug reproduction, surgical patch validation, and error recovery across all software types.",
+  "created_at": "2027-01-02T20:02:35Z",
+  "updated_at": "2027-01-01T20:56:52Z",
+  "coverage_areas": [
+    {
+      "id": "root-cause-debugging",
+      "title": "Root-Cause Debugging and Error Recovery",
+      "status": "covered",
+      "source_ids": [
+        "addy-debugging-recovery"
+      ],
+      "active_modules": [
+        "references/bundled/addy-debugging-recovery/GUIDE.md"
+      ]
+    },
+    {
+      "id": "surgical-patch-validation",
+      "title": "Surgical Patching and Bug Validation",
+      "status": "covered",
+      "source_ids": [
+        "tob-patching-bugs"
+      ],
+      "active_modules": [
+        "references/bundled/tob-patching-bugs/GUIDE.md"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "addy-debugging-recovery",
+      "kind": "skill",
+      "title": "Debugging and Error Recovery",
+      "criterion": 3,
+      "authority": {
+        "organization": "Anthropic (formerly Google Chrome Engineering)",
+        "author": "Addy Osmani",
+        "role": "Distinguished Engineering Leader & Author"
+      },
+      "proof": [
+        {
+          "type": "affiliation",
+          "url": "https://addyosmani.com/about/",
+          "summary": "Official biography confirming Addy Osmani's engineering leadership at Google Chrome and Anthropic relevant to systematic root-cause debugging and failure recovery."
+        },
+        {
+          "type": "distinction",
+          "url": "https://github.com/addyosmani",
+          "summary": "Published author and creator of widely adopted open-source engineering standards and agent skills covering systematic root-cause debugging and failure recovery."
+        }
+      ],
+      "canonical_urls": [
+        "https://github.com/addyosmani/agent-skills/tree/main/skills/debugging-and-error-recovery"
+      ],
+      "snapshot_path": "upstream/addy-debugging-recovery",
+      "snapshot_format": "verbatim_tree",
+      "retrieved_at": "2027-01-02T20:02:36Z",
+      "covered_areas": [
+        "root-cause-debugging"
+      ],
+      "active_modules": [
+        "references/bundled/addy-debugging-recovery/GUIDE.md"
+      ],
+      "files": {
+        "SKILL.md": {
+          "sha256": "146313fe5b5091d583f63a39d0ca8fc69f65ad87e88c58c950a06639c190292f",
+          "bytes": 11766
+        },
+        "references/shared/agent-first-clis.md": {
+          "sha256": "3ed1e7200a9abde33a251b9b3f3df5d0886145cf89858829c915f70c9203cb60",
+          "bytes": 4812
+        }
+      },
+      "source_ref": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "license": "MIT",
+      "usage_mode": "full_as_is",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "tob-patching-bugs",
+      "kind": "skill",
+      "title": "Trail of Bits Patching Bugs",
+      "criterion": 2,
+      "authority": {
+        "organization": "Trail of Bits",
+        "author": null,
+        "role": "Reference Security & Software Assurance Firm"
+      },
+      "proof": [
+        {
+          "type": "reference_company_evidence",
+          "url": "https://www.trailofbits.com/about/",
+          "summary": "Trail of Bits is an industry-recognized security research and assurance firm publishing open engineering methodology for reproducing defects, applying minimal fixes, and proving patches."
+        }
+      ],
+      "canonical_urls": [
+        "https://github.com/trailofbits/skills/tree/main/plugins/patching-bugs/skills/patching-bugs"
+      ],
+      "snapshot_path": "upstream/tob-patching-bugs",
+      "snapshot_format": "verbatim_tree",
+      "retrieved_at": "2027-01-02T20:02:37Z",
+      "covered_areas": [
+        "surgical-patch-validation"
+      ],
+      "active_modules": [
+        "references/bundled/tob-patching-bugs/GUIDE.md"
+      ],
+      "files": {
+        "SKILL.md": {
+          "sha256": "27e5b699cfa003945c0135fe7e9d99560c0d6ac8b73a591f489400bc083f9d46",
+          "bytes": 7224
+        }
+      },
+      "source_ref": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+      "license": "CC-BY-SA-4.0",
+      "usage_mode": "partial_as_is",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "schema_version": "1.0",
+  "generator": "skill-architect",
+  "skill_name": "style-tui-ux",
+  "description": "Guides accessible, human-first Terminal User Interface (TUI) design covering keyboard navigation, alternate screen lifecycle, NO_COLOR compliance, WCAG contrast, and safe destructive confirmations.",
+  "created_at": "2027-01-01T20:57:26Z",
+  "updated_at": "2027-01-01T20:58:03Z",
+  "coverage_areas": [
+    {
+      "id": "color-and-no-color-compliance",
+      "title": "Color And No Color Compliance",
+      "status": "covered",
+      "source_ids": [
+        "no-color-spec"
+      ],
+      "active_modules": [
+        "references/contrast-and-no-color.md"
+      ]
+    },
+    {
+      "id": "alternate-screen-and-resize",
+      "title": "Alternate Screen And Resize",
+      "status": "covered",
+      "source_ids": [
+        "xterm-ctlseqs-spec"
+      ],
+      "active_modules": [
+        "references/alternate-screen-and-tty.md"
+      ]
+    },
+    {
+      "id": "tui-contrast-and-legibility",
+      "title": "Tui Contrast And Legibility",
+      "status": "covered",
+      "source_ids": [
+        "wcag22-contrast"
+      ],
+      "active_modules": [
+        "references/contrast-and-no-color.md"
+      ]
+    },
+    {
+      "id": "tui-ergonomics-and-safety",
+      "title": "Tui Ergonomics And Safety",
+      "status": "covered",
+      "source_ids": [
+        "nodejs-tty-official"
+      ],
+      "active_modules": [
+        "references/ergonomics-and-safe-confirmations.md"
+      ]
+    },
+    {
+      "id": "tty-and-signal-hygiene",
+      "title": "Tty And Signal Hygiene",
+      "status": "covered",
+      "source_ids": [
+        "nodejs-tty-official"
+      ],
+      "active_modules": [
+        "references/alternate-screen-and-tty.md"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "no-color-spec",
+      "kind": "official_documentation",
+      "title": "NO_COLOR Environment Variable Specification",
+      "criterion": 4,
+      "authority": {
+        "organization": "no-color.org",
+        "name": "NO_COLOR Maintainers"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://no-color.org/",
+          "summary": "Official open specification defining when terminal software must disable ANSI color output via the NO_COLOR environment variable."
+        }
+      ],
+      "canonical_urls": [
+        "https://no-color.org/"
+      ],
+      "snapshot_path": "upstream/no-color-spec",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-01T20:57:35Z",
+      "covered_areas": [
+        "color-and-no-color-compliance"
+      ],
+      "active_modules": [
+        "references/contrast-and-no-color.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "845c752d5579229d2ed9c4437af4c3b1a811ad987b9fe944739d0344e78c90fe",
+          "bytes": 23965
+        }
+      },
+      "usage_mode": "synthesized"
+    },
+    {
+      "id": "nodejs-tty-official",
+      "kind": "official_documentation",
+      "title": "Node.js Official TTY Module Documentation",
+      "criterion": 4,
+      "authority": {
+        "organization": "OpenJS Foundation / Node.js",
+        "name": "Node.js Documentation"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://nodejs.org/api/tty.html",
+          "summary": "Official Node.js TTY module specification defining isTTY, setRawMode, resize events, getColorDepth, and safe non-TTY degradation."
+        }
+      ],
+      "canonical_urls": [
+        "https://nodejs.org/api/tty.html"
+      ],
+      "snapshot_path": "upstream/nodejs-tty-official",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-01T20:58:03Z",
+      "covered_areas": [
+        "tui-ergonomics-and-safety",
+        "tty-and-signal-hygiene"
+      ],
+      "active_modules": [
+        "references/alternate-screen-and-tty.md",
+        "references/ergonomics-and-safe-confirmations.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "d77c001aa64b7980e8007288c69ec016086bbb7063eaf0e508d5e5ce89dc8842",
+          "bytes": 11476
+        }
+      },
+      "usage_mode": "synthesized"
+    },
+    {
+      "id": "wcag22-contrast",
+      "kind": "official_documentation",
+      "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
+      "criterion": 4,
+      "authority": {
+        "organization": "W3C Web Accessibility Initiative (WAI)",
+        "name": "W3C WAI"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://www.w3.org/TR/WCAG22/",
+          "summary": "W3C Recommendation defining normative contrast ratios, visible focus indicators, and non-color-only status communication applicable to TUI readability."
+        }
+      ],
+      "canonical_urls": [
+        "https://www.w3.org/TR/WCAG22/"
+      ],
+      "snapshot_path": "upstream/wcag22-contrast",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-01T20:57:48Z",
+      "covered_areas": [
+        "tui-contrast-and-legibility"
+      ],
+      "active_modules": [
+        "references/contrast-and-no-color.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "c97bbc2aa2bbc848e575870b07ae678684ef6aa578689920474b9b33a4a7f000",
+          "bytes": 146707
+        }
+      },
+      "usage_mode": "synthesized"
+    },
+    {
+      "id": "xterm-ctlseqs-spec",
+      "kind": "official_documentation",
+      "title": "XTerm Control Sequences Specification",
+      "criterion": 4,
+      "authority": {
+        "organization": "XTerm Project",
+        "name": "Thomas E. Dickey"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://invisible-island.net/xterm/ctlseqs/ctlseqs.html",
+          "summary": "Canonical XTerm control sequence specification defining Alternate Screen Buffer (1049), cursor visibility, and clean terminal restoration."
+        }
+      ],
+      "canonical_urls": [
+        "https://invisible-island.net/xterm/ctlseqs/ctlseqs.html"
+      ],
+      "snapshot_path": "upstream/xterm-ctlseqs-spec",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-01T20:57:43Z",
+      "covered_areas": [
+        "alternate-screen-and-resize"
+      ],
+      "active_modules": [
+        "references/alternate-screen-and-tty.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "a4e6f8ff86511bca7f5b7d4d6bcb614549e397dd0949df6438515f463db89d57",
+          "bytes": 139182
+        }
+      },
+      "usage_mode": "synthesized"
+    }
+  ]
+}
