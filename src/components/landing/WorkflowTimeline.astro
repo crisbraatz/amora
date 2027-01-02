@@ -1,0 +1,43 @@
+---
+import Icon from '../Icon.astro';
+import { UI_STRINGS } from '../../data/ui-strings';
+import type { SupportedLocale } from '../../lib/i18n';
+
+interface Props {
+  locale: SupportedLocale;
+}
+
+const { locale } = Astro.props;
+const workflow = UI_STRINGS[locale].workflow;
+---
+
+<section data-reveal class="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20">
+  <div class="mx-auto max-w-2xl text-center">
+    <p class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.14em] text-[var(--surface-accent)]">
+      <Icon name="layers" size={14} />
+      <span>{workflow.eyebrow}</span>
+    </p>
+    <h2 class="font-editorial mt-3 text-3xl font-semibold sm:text-4xl">
+      {workflow.title}
+    </h2>
+    <p class="mt-3 text-base text-[var(--surface-fg-muted)]">
+      {workflow.subtitle}
+    </p>
+  </div>
+
+  <ol class="mt-12 grid gap-4 md:grid-cols-5">
+    {workflow.steps.map((item) => (
+      <li class="amora-card amora-card-interactive flex flex-col rounded-2xl p-5">
+        <span class="font-mono text-xs font-bold text-[var(--surface-accent)]">
+          {item.step}
+        </span>
+        <h3 class="font-editorial mt-2 text-xl font-semibold">
+          {item.title}
+        </h3>
+        <p class="mt-2 text-sm leading-relaxed text-[var(--surface-fg-muted)]">
+          {item.description}
+        </p>
+      </li>
+    ))}
+  </ol>
+</section>

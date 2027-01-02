@@ -1,0 +1,70 @@
+---
+import { getCollection, render } from 'astro:content';
+import DocsLayout, { type DocsNavItem } from '../../../../layouts/DocsLayout.astro';
+import { DOC_VERSIONS, docsPagePath } from '../../../../lib/docs-versions';
+import { SUPPORTED_LOCALES, type SupportedLocale } from '../../../../lib/i18n';
+
+export async function getStaticPaths() {
+  const allEntries = await getCollection('docs');
+  const paths: Array<{
+    params: { locale: SupportedLocale; version: string; slug: string };
+    props: { locale: SupportedLocale; version: string; docSlug: string };
+  }> = [];
+
+  for (const locale of SUPPORTED_LOCALES) {
+    for (const ver of DOC_VERSIONS) {
+      const entries = allEntries.filter(
+        (entry) =>
+          entry.data.locale === locale &&
+          entry.data.version === ver.id &&
+          entry.data.docSlug !== 'index',
+      );
+      for (const entry of entries) {
+        paths.push({
+          params: { locale, version: ver.id, slug: entry.data.docSlug },
+          props: { locale, version: ver.id, docSlug: entry.data.docSlug },
+        });
+      }
+    }
+  }
+
+  return paths;
+}
+
+const { locale, version, docSlug } = Astro.props;
+const base = import.meta.env.BASE_URL;
+
+const allDocs = (
+  await getCollection(
+    'docs',
+    (entry) => entry.data.locale === locale && entry.data.version === version,
+  )
+).sort((a, b) => a.data.order - b.data.order);
+
+const currentEntry = allDocs.find((entry) => entry.data.docSlug === docSlug);
+if (!currentEntry) {
+  throw new Error(`Missing docs entry '${docSlug}' for '${locale}' '${version}'.`);
+}
+
+const { Content, headings } = await render(currentEntry);
+
+const navItems: DocsNavItem[] = allDocs.map((entry) => ({
+  docSlug: entry.data.docSlug,
+  title: entry.data.title,
+  ...(entry.data.chapter !== undefined ? { chapter: entry.data.chapter } : {}),
+  href: docsPagePath(locale, version, entry.data.docSlug, base),
+}));
+---
+
+<DocsLayout
+  locale={locale}
+  version={version}
+  title={currentEntry.data.title}
+  description={currentEntry.data.description}
+  currentSlug={currentEntry.data.docSlug}
+  chapter={currentEntry.data.chapter}
+  navItems={navItems}
+  headings={headings}
+>
+  <Content />
+</DocsLayout>

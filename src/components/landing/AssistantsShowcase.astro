@@ -1,0 +1,50 @@
+---
+import AiLogo from '../AiLogo.astro';
+import Icon from '../Icon.astro';
+import { CONNECTED_ASSISTANTS, UI_STRINGS } from '../../data/ui-strings';
+import type { SupportedLocale } from '../../lib/i18n';
+
+interface Props {
+  locale: SupportedLocale;
+}
+
+const { locale } = Astro.props;
+const section = UI_STRINGS[locale].assistantsSection;
+---
+
+<section id="assistants" data-reveal class="mx-auto max-w-6xl scroll-mt-24 px-4 py-16 sm:px-6 sm:py-20">
+  <div class="mx-auto max-w-2xl text-center">
+    <p class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.14em] text-[var(--surface-accent)]">
+      <Icon name="sparkles" size={14} />
+      <span>{section.eyebrow}</span>
+    </p>
+    <h2 class="font-editorial mt-3 text-3xl font-semibold sm:text-4xl">
+      {section.title}
+    </h2>
+    <p class="mt-3 text-base text-[var(--surface-fg-muted)]">
+      {section.subtitle}
+    </p>
+  </div>
+
+  <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    {CONNECTED_ASSISTANTS.map((ai) => (
+      <div class="amora-card amora-card-interactive group flex items-center gap-4 rounded-2xl px-5 py-4">
+        <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[var(--surface-accent-soft)] text-[var(--surface-fg)] transition-transform duration-200 group-hover:scale-105 group-hover:text-[var(--surface-accent)]">
+          <AiLogo provider={ai.id} size={24} />
+        </div>
+        <div class="min-w-0">
+          <h3 class="truncate text-base font-bold text-[var(--surface-fg)]">
+            {ai.name}
+          </h3>
+          <p class="truncate text-xs font-medium text-[var(--surface-fg-muted)]">
+            {ai.vendor} · <code class="font-mono text-[11px]">{ai.format}</code>
+          </p>
+        </div>
+      </div>
+    ))}
+  </div>
+
+  <p class="mx-auto mt-8 max-w-2xl text-center text-sm text-[var(--surface-fg-muted)]">
+    {section.modelFreedomNote}
+  </p>
+</section>

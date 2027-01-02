@@ -1,0 +1,78 @@
+---
+import type { SupportedLocale } from '../lib/i18n';
+
+interface Props {
+  locale: SupportedLocale;
+  size?: number;
+  class?: string;
+}
+
+const { locale, size = 18, class: className = '' } = Astro.props;
+const height = Math.round((size * 2) / 3);
+---
+
+{locale === 'pt-br' && (
+  <svg
+    width={size}
+    height={height}
+    viewBox="0 0 24 16"
+    aria-hidden="true"
+    class:list={['inline-block shrink-0 rounded-[2px] ring-1 ring-black/10', className]}
+  >
+    <rect width="24" height="16" fill="#009B3A" />
+    <polygon points="12,2.2 21.2,8 12,13.8 2.8,8" fill="#FFDF00" />
+    <circle cx="12" cy="8" r="3.4" fill="#002776" />
+    <path d="M8.9 7.35a5.6 5.6 0 0 1 6.2 1.25" fill="none" stroke="#FFFFFF" stroke-width="0.7" />
+  </svg>
+)}
+
+{locale === 'en-us' && (
+  <svg
+    width={size}
+    height={height}
+    viewBox="0 0 24 16"
+    aria-hidden="true"
+    class:list={['inline-block shrink-0 rounded-[2px] ring-1 ring-black/10', className]}
+  >
+    <rect width="24" height="16" fill="#FFFFFF" />
+    <rect y="0" width="24" height="1.23" fill="#B22234" />
+    <rect y="2.46" width="24" height="1.23" fill="#B22234" />
+    <rect y="4.92" width="24" height="1.23" fill="#B22234" />
+    <rect y="7.38" width="24" height="1.23" fill="#B22234" />
+    <rect y="9.84" width="24" height="1.23" fill="#B22234" />
+    <rect y="12.3" width="24" height="1.23" fill="#B22234" />
+    <rect y="14.77" width="24" height="1.23" fill="#B22234" />
+    <rect width="10.2" height="8.62" fill="#3C3B6E" />
+    <g fill="#FFFFFF">
+      <circle cx="2" cy="1.8" r="0.55" />
+      <circle cx="4.4" cy="1.8" r="0.55" />
+      <circle cx="6.8" cy="1.8" r="0.55" />
+      <circle cx="8.8" cy="1.8" r="0.55" />
+      <circle cx="3.2" cy="3.6" r="0.55" />
+      <circle cx="5.6" cy="3.6" r="0.55" />
+      <circle cx="8" cy="3.6" r="0.55" />
+      <circle cx="2" cy="5.4" r="0.55" />
+      <circle cx="4.4" cy="5.4" r="0.55" />
+      <circle cx="6.8" cy="5.4" r="0.55" />
+      <circle cx="8.8" cy="5.4" r="0.55" />
+      <circle cx="3.2" cy="7.1" r="0.55" />
+      <circle cx="5.6" cy="7.1" r="0.55" />
+      <circle cx="8" cy="7.1" r="0.55" />
+    </g>
+  </svg>
+)}
+
+{locale === 'es' && (
+  <svg
+    width={size}
+    height={height}
+    viewBox="0 0 24 16"
+    aria-hidden="true"
+    class:list={['inline-block shrink-0 rounded-[2px] ring-1 ring-black/10', className]}
+  >
+    <rect width="24" height="16" fill="#AA151B" />
+    <rect y="4" width="24" height="8" fill="#F1BF00" />
+    <rect x="5.4" y="6.2" width="2.4" height="3.6" rx="0.5" fill="#AA151B" />
+    <rect x="5.9" y="6.8" width="1.4" height="2.4" rx="0.3" fill="#F1BF00" />
+  </svg>
+)}

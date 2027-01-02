@@ -1,12 +1,165 @@
 ---
+import { Image } from 'astro:assets';
 import BaseLayout from '../layouts/BaseLayout.astro';
+import FlagIcon from '../components/FlagIcon.astro';
+import Icon from '../components/Icon.astro';
+import mascotCurious from '../assets/brand/mascot/mascot-curious.png';
+import {
+  LOCALE_METADATA,
+  SUPPORTED_LOCALES,
+  localizedPath,
+  withBasePath,
+} from '../lib/i18n';
+import { UI_STRINGS } from '../data/ui-strings';
+
+const base = import.meta.env.BASE_URL;
+const strings = UI_STRINGS['en-us'];
 ---
 
-<BaseLayout title="Amora">
-  <main class="mx-auto flex min-h-screen max-w-3xl flex-col items-center justify-center px-6 py-16 text-center">
-    <h1 class="font-display text-4xl font-semibold tracking-tight">Amora</h1>
-    <p class="mt-4 text-base opacity-80">
-      Site scaffold initialized and verified. Ready for upcoming features.
-    </p>
+<BaseLayout
+  title={strings.siteTitle}
+  description={strings.siteDescription}
+  locale="en-us"
+  isRoot={true}
+>
+  <main
+    id="main-content"
+    data-root-redirect
+    data-base={base}
+    class="relative flex min-h-screen flex-col items-center justify-center overflow-hidden px-6 py-16 text-center"
+  >
+    <div
+      aria-hidden="true"
+      class="pointer-events-none absolute inset-0 opacity-45"
+      style="background: radial-gradient(circle at 50% 30%, var(--surface-accent-soft) 0%, transparent 62%);"
+    ></div>
+
+    <div class="amora-card animate-fade-up relative z-10 flex w-full max-w-md flex-col items-center rounded-3xl px-8 py-10">
+      <div class="animate-float-gentle mb-5">
+        <Image
+          src={mascotCurious}
+          alt={strings.hero.mascotAlt}
+          width={148}
+          height={201}
+          format="webp"
+          quality={88}
+          loading="eager"
+          class="h-36 w-auto drop-shadow-sm"
+        />
+      </div>
+
+      <img
+        src={withBasePath('brand/wordmark-newsreader-650-light.svg', base)}
+        alt="Amora"
+        width="138"
+        height="44"
+        class="h-10 w-auto dark:hidden"
+      />
+      <img
+        src={withBasePath('brand/wordmark-newsreader-650-dark.svg', base)}
+        alt="Amora"
+        width="138"
+        height="44"
+        class="hidden h-10 w-auto dark:block"
+      />
+
+      <p class="mt-2 font-display text-lg font-semibold tracking-tight text-[var(--surface-fg)]">
+        {strings.tagline}
+      </p>
+
+      <div
+        role="progressbar"
+        aria-label={strings.loading.detecting}
+        aria-valuemin="0"
+        aria-valuemax="100"
+        class="mt-6 h-1.5 w-full overflow-hidden rounded-full bg-[var(--surface-subtle)]"
+      >
+        <div class="animate-loading-bar h-full w-full rounded-full bg-[var(--surface-accent)]"></div>
+      </div>
+
+      <p
+        data-loading-status
+        aria-live="polite"
+        class="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--surface-fg-muted)]"
+      >
+        <Icon name="globe" size={14} />
+        <span>{strings.loading.detecting}</span>
+      </p>
+
+      <nav
+        aria-label={strings.loading.chooseLanguage}
+        class="mt-6 flex flex-wrap items-center justify-center gap-2 border-t border-[var(--surface-border)] pt-5"
+      >
+        {SUPPORTED_LOCALES.map((loc) => {
+          const meta = LOCALE_METADATA[loc];
+          return (
+            <a
+              href={localizedPath(loc, '', base)}
+              data-root-locale-choice={loc}
+              class="inline-flex items-center gap-1.5 rounded-lg border border-[var(--surface-border)] px-3 py-1.5 text-xs font-bold text-[var(--surface-fg)] transition-colors hover:border-[var(--surface-accent)] hover:text-[var(--surface-accent)]"
+            >
+              <FlagIcon locale={loc} size={16} />
+              <span>{meta.shortLabel}</span>
+            </a>
+          );
+        })}
+      </nav>
+
+      <noscript>
+        <p class="mt-4 text-xs text-[var(--surface-fg-muted)]">
+          JavaScript is disabled. Select your language above to continue.
+        </p>
+      </noscript>
+    </div>
   </main>
+
+  <script>
+    import {
+      LOCALE_METADATA,
+      isSupportedLocale,
+      localizedPath,
+      resolvePreferredLocale,
+    } from '../lib/i18n';
+    import { readStoredLocale, writeStoredLocale } from '../lib/preferences';
+
+    const container = document.querySelector<HTMLElement>('[data-root-redirect]');
+    const base = container?.dataset.base ?? '/amora';
+    const statusEl = container?.querySelector<HTMLElement>('[data-loading-status] span');
+
+    const storedLocale = readStoredLocale(window.localStorage);
+    const browserLanguages =
+      Array.isArray(navigator.languages) && navigator.languages.length > 0
+        ? navigator.languages
+        : [navigator.language];
+
+    const targetLocale = resolvePreferredLocale(storedLocale, browserLanguages);
+    writeStoredLocale(window.localStorage, targetLocale);
+
+    const targetUrl = localizedPath(targetLocale, '', base);
+
+    if (statusEl) {
+      statusEl.textContent = `Amora · ${LOCALE_METADATA[targetLocale].nativeName}`;
+    }
+
+    // Allow manual override if visitor clicks a language pill during transition
+    let cancelled = false;
+    document.querySelectorAll<HTMLAnchorElement>('[data-root-locale-choice]').forEach((link) => {
+      link.addEventListener('click', () => {
+        cancelled = true;
+        const chosen = link.dataset.rootLocaleChoice;
+        if (isSupportedLocale(chosen)) {
+          writeStoredLocale(window.localStorage, chosen);
+        }
+      });
+    });
+
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const delayMs = prefersReducedMotion ? 0 : 450;
+
+    window.setTimeout(() => {
+      if (!cancelled) {
+        window.location.replace(targetUrl);
+      }
+    }, delayMs);
+  </script>
 </BaseLayout>

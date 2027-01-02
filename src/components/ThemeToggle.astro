@@ -1,0 +1,67 @@
+---
+import Icon from './Icon.astro';
+import { UI_STRINGS } from '../data/ui-strings';
+import type { SupportedLocale } from '../lib/i18n';
+
+interface Props {
+  locale: SupportedLocale;
+}
+
+const { locale } = Astro.props;
+const strings = UI_STRINGS[locale];
+---
+
+<button
+  type="button"
+  data-theme-toggle
+  data-label-dark={strings.controls.switchToDark}
+  data-label-light={strings.controls.switchToLight}
+  aria-label={strings.controls.switchToDark}
+  class="inline-flex h-9 w-9 cursor-pointer items-center justify-center rounded-lg border border-[var(--surface-border)] bg-[var(--surface-elevated)] text-[var(--surface-fg)] transition-all duration-200 hover:border-[var(--surface-accent)] hover:text-[var(--surface-accent)] active:scale-95"
+>
+  <span data-theme-icon="sun" class="hidden dark:inline-flex">
+    <Icon name="sun" size={17} />
+  </span>
+  <span data-theme-icon="moon" class="inline-flex dark:hidden">
+    <Icon name="moon" size={17} />
+  </span>
+</button>
+
+<script>
+  import { writeStoredTheme, type ThemeMode } from '../lib/preferences';
+
+  const syncButtons = (mode: ThemeMode) => {
+    document.querySelectorAll<HTMLButtonElement>('[data-theme-toggle]').forEach((btn) => {
+      const nextLabel = mode === 'dark' ? btn.dataset.labelLight : btn.dataset.labelDark;
+      if (nextLabel) {
+        btn.setAttribute('aria-label', nextLabel);
+        btn.setAttribute('title', nextLabel);
+      }
+      btn.setAttribute('aria-pressed', String(mode === 'dark'));
+    });
+  };
+
+  const applyTheme = (mode: ThemeMode) => {
+    document.documentElement.dataset.theme = mode;
+    document.documentElement.classList.toggle('dark', mode === 'dark');
+    writeStoredTheme(window.localStorage, mode);
+    syncButtons(mode);
+  };
+
+  const currentMode: ThemeMode = document.documentElement.classList.contains('dark') ? 'dark' : 'light';
+  syncButtons(currentMode);
+
+  document.querySelectorAll<HTMLButtonElement>('[data-theme-toggle]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const next: ThemeMode = document.documentElement.classList.contains('dark') ? 'light' : 'dark';
+      applyTheme(next);
+    });
+  });
+
+  window.addEventListener('amora:theme-change', (event) => {
+    const mode = (event as CustomEvent<ThemeMode>).detail;
+    if (mode === 'dark' || mode === 'light') {
+      syncButtons(mode);
+    }
+  });
+</script>

@@ -1,0 +1,228 @@
+---
+import type { MarkdownHeading } from 'astro';
+import BaseLayout from './BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import DocsSearch from '../components/DocsSearch.astro';
+import DocsVersionSwitcher from '../components/DocsVersionSwitcher.astro';
+import Icon from '../components/Icon.astro';
+import { UI_STRINGS } from '../data/ui-strings';
+import {
+  LATEST_DOC_VERSION,
+  docsPagePath,
+  getDocVersionSpec,
+} from '../lib/docs-versions';
+import type { SupportedLocale } from '../lib/i18n';
+
+export interface DocsNavItem {
+  readonly docSlug: string;
+  readonly title: string;
+  readonly chapter?: number;
+  readonly href: string;
+}
+
+interface Props {
+  locale: SupportedLocale;
+  version?: string;
+  title: string;
+  description: string;
+  currentSlug: string;
+  chapter?: number | undefined;
+  navItems: readonly DocsNavItem[];
+  headings: readonly MarkdownHeading[];
+}
+
+const {
+  locale,
+  version = LATEST_DOC_VERSION,
+  title,
+  description,
+  currentSlug,
+  chapter,
+  navItems,
+  headings,
+} = Astro.props;
+
+const strings = UI_STRINGS[locale];
+const versionSpec = getDocVersionSpec(version);
+const tocHeadings = headings.filter((h) => h.depth === 2 || h.depth === 3);
+const currentIndex = navItems.findIndex((item) => item.docSlug === currentSlug);
+const prevItem = currentIndex > 0 ? navItems[currentIndex - 1] : null;
+const nextItem =
+  currentIndex >= 0 && currentIndex < navItems.length - 1
+    ? navItems[currentIndex + 1]
+    : null;
+const localizedSubpath =
+  currentSlug === 'index'
+    ? `docs/${version}/`
+    : `docs/${version}/${currentSlug}/`;
+const base = import.meta.env.BASE_URL;
+const docsRootHref = docsPagePath(locale, version, 'index', base);
+---
+
+<BaseLayout
+  title={`${title} · ${strings.docs.sidebarTitle} ${versionSpec.label} · Amora`}
+  description={description}
+  locale={locale}
+  localizedSubpath={localizedSubpath}
+  ogType="article"
+>
+  <Header locale={locale} activeSection="docs" showSearchTrigger={true} />
+  <DocsSearch locale={locale} version={version} />
+
+  <div class="mx-auto max-w-6xl px-4 py-8 sm:px-6 lg:grid lg:grid-cols-[256px_minmax(0,1fr)_210px] lg:gap-10">
+    <!-- Left Sidebar (Desktop + Mobile Collapsible) -->
+    <aside class="mb-8 lg:mb-0">
+      <div class="lg:sticky lg:top-22">
+        <div class="mb-4">
+          <DocsVersionSwitcher
+            locale={locale}
+            currentVersion={version}
+            currentSlug={currentSlug}
+          />
+        </div>
+
+        <details open class="group">
+          <summary class="flex cursor-pointer list-none items-center justify-between rounded-xl border border-[var(--surface-border)] bg-[var(--surface-elevated)] px-4 py-2.5 text-sm font-bold text-[var(--surface-fg)] lg:hidden [&::-webkit-details-marker]:hidden">
+            <span class="inline-flex items-center gap-2">
+              <Icon name="book" size={16} class="text-[var(--surface-accent)]" />
+              <span>{strings.docs.sidebarTitle}</span>
+            </span>
+            <Icon name="chevron-down" size={16} class="transition-transform group-open:rotate-180" />
+          </summary>
+
+          <nav aria-label={strings.docs.sidebarTitle} class="mt-3 space-y-1 lg:mt-0">
+            <div class="mb-2.5 hidden items-center justify-between px-3 lg:flex">
+              <a
+                href={docsRootHref}
+                class="text-xs font-bold uppercase tracking-[0.14em] text-[var(--surface-accent)]"
+              >
+                {strings.docs.sidebarTitle}
+              </a>
+              <span class="font-mono text-[11px] font-semibold text-[var(--surface-fg-muted)]">
+                {versionSpec.fullVersion}
+              </span>
+            </div>
+
+            {navItems.map((item) => {
+              const isActive = item.docSlug === currentSlug;
+              const badge =
+                item.chapter !== undefined
+                  ? `${String(item.chapter).padStart(2, '0')}`
+                  : '00';
+              return (
+                <a
+                  href={item.href}
+                  aria-current={isActive ? 'page' : undefined}
+                  class:list={[
+                    'flex items-start gap-2.5 rounded-xl px-3 py-2 text-sm transition-all duration-150',
+                    isActive
+                      ? 'bg-[var(--surface-accent-soft)] font-bold text-[var(--surface-accent)]'
+                      : 'font-medium text-[var(--surface-fg-muted)] hover:bg-[var(--surface-accent-soft)]/60 hover:text-[var(--surface-fg)]',
+                  ]}
+                >
+                  <span class="mt-0.5 font-mono text-[11px] font-bold opacity-70">{badge}</span>
+                  <span class="leading-snug">{item.title}</span>
+                </a>
+              );
+            })}
+          </nav>
+        </details>
+      </div>
+    </aside>
+
+    <!-- Main Article -->
+    <main id="main-content" class="min-w-0 animate-fade-up">
+      <div class="mb-6 border-b border-[var(--surface-border)] pb-6">
+        <div class="flex flex-wrap items-center gap-2.5">
+          <p class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.14em] text-[var(--surface-accent)]">
+            <Icon name="book" size={14} />
+            <span>
+              {chapter !== undefined
+                ? `${strings.docs.chapterPrefix} ${chapter}`
+                : strings.docs.overviewLabel}
+            </span>
+          </p>
+          <span class="rounded-full border border-[var(--surface-border)] bg-[var(--surface-elevated)] px-2.5 py-0.5 font-mono text-[11px] font-bold text-[var(--surface-fg-muted)]">
+            {versionSpec.label}
+          </span>
+        </div>
+        <h1 class="font-editorial mt-2 text-3xl font-semibold leading-[1.1] sm:text-4xl">
+          {title}
+        </h1>
+        <p class="mt-3 text-base text-[var(--surface-fg-muted)]">
+          {description}
+        </p>
+      </div>
+
+      <article class="docs-prose">
+        <slot />
+      </article>
+
+      <!-- Prev / Next Chapter Navigation -->
+      <nav
+        aria-label="Chapter pagination"
+        class="mt-14 grid gap-4 border-t border-[var(--surface-border)] pt-8 sm:grid-cols-2"
+      >
+        {prevItem ? (
+          <a
+            href={prevItem.href}
+            class="amora-card amora-card-interactive flex flex-col rounded-2xl p-4 text-left"
+          >
+            <span class="inline-flex items-center gap-1 text-xs font-bold text-[var(--surface-fg-muted)]">
+              <Icon name="arrow-left" size={13} />
+              <span>{strings.docs.previous}</span>
+            </span>
+            <span class="mt-1 text-sm font-bold text-[var(--surface-fg)]">
+              {prevItem.title}
+            </span>
+          </a>
+        ) : (
+          <div />
+        )}
+
+        {nextItem ? (
+          <a
+            href={nextItem.href}
+            class="amora-card amora-card-interactive flex flex-col items-end rounded-2xl p-4 text-right"
+          >
+            <span class="inline-flex items-center gap-1 text-xs font-bold text-[var(--surface-fg-muted)]">
+              <span>{strings.docs.next}</span>
+              <Icon name="arrow-right" size={13} />
+            </span>
+            <span class="mt-1 text-sm font-bold text-[var(--surface-fg)]">
+              {nextItem.title}
+            </span>
+          </a>
+        ) : (
+          <div />
+        )}
+      </nav>
+    </main>
+
+    <!-- Right Table of Contents -->
+    <aside class="hidden lg:block">
+      {tocHeadings.length > 0 && (
+        <div class="sticky top-22">
+          <p class="text-xs font-bold uppercase tracking-[0.14em] text-[var(--surface-fg-muted)]">
+            {strings.docs.onThisPage}
+          </p>
+          <ul class="mt-3 space-y-2 border-l border-[var(--surface-border)] pl-3 text-xs">
+            {tocHeadings.map((heading) => (
+              <li class:list={[heading.depth === 3 && 'pl-2.5']}>
+                <a
+                  href={`#${heading.slug}`}
+                  class="block leading-snug font-medium text-[var(--surface-fg-muted)] transition-colors hover:text-[var(--surface-accent)]"
+                >
+                  {heading.text}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+    </aside>
+  </div>
+
+  <Footer locale={locale} />
+</BaseLayout>

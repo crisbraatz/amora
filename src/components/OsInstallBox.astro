@@ -1,0 +1,197 @@
+---
+import Icon from './Icon.astro';
+import { OS_INSTALL_SPECS } from '../lib/os-install';
+import { UI_STRINGS } from '../data/ui-strings';
+import type { SupportedLocale } from '../lib/i18n';
+import type { OsPlatform } from '../lib/preferences';
+
+interface Props {
+  locale: SupportedLocale;
+  compact?: boolean;
+}
+
+const { locale, compact = false } = Astro.props;
+const strings = UI_STRINGS[locale];
+const platforms: readonly OsPlatform[] = ['macos', 'linux', 'windows'];
+---
+
+<div
+  data-os-install-box
+  data-copied-label={strings.controls.copied}
+  data-copy-label={strings.controls.copyCommand}
+  class:list={[
+    'amora-card overflow-hidden rounded-2xl',
+    compact ? 'p-4' : 'p-5 sm:p-6',
+  ]}
+>
+  <div class="flex flex-wrap items-center justify-between gap-3">
+    <div role="tablist" aria-label="Operating system" class="inline-flex rounded-xl bg-[var(--surface-subtle)] p-1">
+      {platforms.map((platform) => {
+        const spec = OS_INSTALL_SPECS[platform];
+        return (
+          <button
+            type="button"
+            role="tab"
+            data-os-tab={platform}
+            aria-selected={platform === 'macos' ? 'true' : 'false'}
+            class="inline-flex cursor-pointer items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-bold transition-all duration-200 text-[var(--surface-fg-muted)] aria-selected:bg-[var(--surface-elevated)] aria-selected:text-[var(--surface-fg)] aria-selected:shadow-sm"
+          >
+            <Icon name={platform} size={14} />
+            <span>{spec.label}</span>
+          </button>
+        );
+      })}
+    </div>
+
+    <span
+      data-os-detected-badge
+      class="inline-flex items-center gap-1.5 rounded-full bg-[var(--surface-accent-soft)] px-2.5 py-1 text-[11px] font-bold text-[var(--surface-accent)]"
+    >
+      <Icon name="sparkles" size={12} />
+      <span>{strings.controls.osDetectedBadge}</span>
+    </span>
+  </div>
+
+  <div class="mt-4">
+    {platforms.map((platform) => {
+      const spec = OS_INSTALL_SPECS[platform];
+      return (
+        <div
+          role="tabpanel"
+          data-os-panel={platform}
+          class:list={[
+            'animate-panel-in',
+            platform !== 'macos' && 'hidden',
+          ]}
+        >
+          <div class="flex items-center justify-between gap-3 rounded-xl bg-[var(--surface-code)] px-4 py-3.5 text-[var(--surface-code-fg)]">
+            <div class="min-w-0 flex-1 overflow-x-auto">
+              <div class="mb-1 flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider opacity-65">
+                <Icon name="terminal" size={12} />
+                <span>{spec.shellLabel}</span>
+              </div>
+              <code class="block whitespace-nowrap font-mono text-[13px] font-medium sm:text-sm">
+                {spec.command}
+              </code>
+            </div>
+            <button
+              type="button"
+              data-copy-btn
+              data-copy-text={spec.command}
+              aria-label={strings.controls.copyCommand}
+              class="inline-flex shrink-0 cursor-pointer items-center gap-1.5 rounded-lg border border-white/20 bg-white/10 px-3 py-2 text-xs font-bold text-[#FFF7ED] transition-all duration-150 hover:bg-white/20 active:scale-95"
+            >
+              <span data-copy-icon="idle" class="inline-flex">
+                <Icon name="copy" size={14} />
+              </span>
+              <span data-copy-icon="done" class="hidden">
+                <Icon name="check" size={14} />
+              </span>
+              <span data-copy-label-text>{strings.controls.copyCommand}</span>
+            </button>
+          </div>
+        </div>
+      );
+    })}
+  </div>
+
+  <p class="mt-3 flex flex-wrap items-center gap-1.5 text-xs text-[var(--surface-fg-muted)]">
+    <span>{strings.controls.thenRun}</span>
+    <code class="rounded-md border border-[var(--surface-border)] bg-[var(--surface-subtle)] px-2 py-0.5 font-mono text-xs font-semibold text-[var(--surface-fg)]">
+      amora
+    </code>
+  </p>
+</div>
+
+<script>
+  import { resolveOsPlatform } from '../lib/os-install';
+  import {
+    isOsPlatform,
+    readStoredOs,
+    writeStoredOs,
+    type OsPlatform,
+  } from '../lib/preferences';
+
+  interface NavigatorWithUAData extends Navigator {
+    userAgentData?: { platform?: string };
+  }
+
+  const nav = navigator as NavigatorWithUAData;
+  const detectedOs = resolveOsPlatform(null, {
+    userAgentDataPlatform: nav.userAgentData?.platform ?? null,
+    platform: navigator.platform,
+    userAgent: navigator.userAgent,
+  });
+
+  const storedOs = readStoredOs(window.localStorage);
+  const initialOs = storedOs ?? detectedOs;
+
+  // Persist detected OS if nothing stored yet so future tabs share it immediately
+  if (!storedOs) {
+    writeStoredOs(window.localStorage, initialOs);
+  }
+
+  const syncAllBoxes = (selected: OsPlatform) => {
+    document.querySelectorAll<HTMLElement>('[data-os-install-box]').forEach((box) => {
+      box.querySelectorAll<HTMLButtonElement>('[data-os-tab]').forEach((tab) => {
+        const isSelected = tab.dataset.osTab === selected;
+        tab.setAttribute('aria-selected', String(isSelected));
+      });
+      box.querySelectorAll<HTMLElement>('[data-os-panel]').forEach((panel) => {
+        const isSelected = panel.dataset.osPanel === selected;
+        panel.classList.toggle('hidden', !isSelected);
+      });
+      const badge = box.querySelector<HTMLElement>('[data-os-detected-badge]');
+      if (badge) {
+        badge.classList.toggle('opacity-0', selected !== detectedOs);
+      }
+    });
+  };
+
+  syncAllBoxes(initialOs);
+
+  document.querySelectorAll<HTMLElement>('[data-os-install-box]').forEach((box) => {
+    box.querySelectorAll<HTMLButtonElement>('[data-os-tab]').forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const target = tab.dataset.osTab;
+        if (isOsPlatform(target)) {
+          writeStoredOs(window.localStorage, target);
+          syncAllBoxes(target);
+        }
+      });
+    });
+
+    box.querySelectorAll<HTMLButtonElement>('[data-copy-btn]').forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        const text = btn.dataset.copyText ?? '';
+        try {
+          await navigator.clipboard.writeText(text);
+          const idleIcon = btn.querySelector('[data-copy-icon="idle"]');
+          const doneIcon = btn.querySelector('[data-copy-icon="done"]');
+          const labelEl = btn.querySelector('[data-copy-label-text]');
+          idleIcon?.classList.add('hidden');
+          doneIcon?.classList.remove('hidden');
+          if (labelEl) {
+            labelEl.textContent = box.dataset.copiedLabel ?? 'Copied';
+          }
+          window.setTimeout(() => {
+            idleIcon?.classList.remove('hidden');
+            doneIcon?.classList.add('hidden');
+            if (labelEl) {
+              labelEl.textContent = box.dataset.copyLabel ?? 'Copy command';
+            }
+          }, 1800);
+        } catch {
+          // Clipboard API unavailable in restricted contexts.
+        }
+      });
+    });
+  });
+
+  window.addEventListener('amora:os-change', (event) => {
+    const next = (event as CustomEvent<OsPlatform>).detail;
+    if (isOsPlatform(next)) {
+      syncAllBoxes(next);
+    }
+  });
+</script>

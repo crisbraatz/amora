@@ -1,0 +1,95 @@
+---
+import Icon from './Icon.astro';
+import {
+  DOC_VERSIONS,
+  docsPagePath,
+  getDocVersionSpec,
+} from '../lib/docs-versions';
+import { UI_STRINGS } from '../data/ui-strings';
+import type { SupportedLocale } from '../lib/i18n';
+
+interface Props {
+  locale: SupportedLocale;
+  currentVersion: string;
+  currentSlug: string;
+}
+
+const { locale, currentVersion, currentSlug } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const strings = UI_STRINGS[locale].docs;
+const activeSpec = getDocVersionSpec(currentVersion);
+---
+
+<details class="relative" data-version-switcher>
+  <summary
+    aria-label={strings.versionLabel}
+    class="flex w-full cursor-pointer list-none items-center justify-between gap-2 rounded-xl border border-[var(--surface-border)] bg-[var(--surface-elevated)] px-3 py-2 text-xs font-bold text-[var(--surface-fg)] transition-colors hover:border-[var(--surface-accent)] [&::-webkit-details-marker]:hidden"
+  >
+    <span class="inline-flex items-center gap-2">
+      <span class="text-[var(--surface-fg-muted)]">{strings.versionLabel}</span>
+      <code class="font-mono text-xs font-bold text-[var(--surface-accent)]">
+        {activeSpec.label}
+      </code>
+      {activeSpec.isLatest && (
+        <span class="rounded-full bg-[var(--surface-accent-soft)] px-2 py-0.5 text-[10px] font-bold text-[var(--surface-accent)]">
+          {strings.latestBadge}
+        </span>
+      )}
+    </span>
+    <Icon name="chevron-down" size={14} class="opacity-70" />
+  </summary>
+
+  <ul
+    role="menu"
+    class="animate-panel-in absolute left-0 right-0 z-40 mt-1.5 rounded-xl border border-[var(--surface-border-strong)] bg-[var(--surface-elevated)] p-1.5 shadow-xl"
+  >
+    {DOC_VERSIONS.map((ver) => {
+      const isCurrent = ver.id === currentVersion;
+      const href = docsPagePath(locale, ver.id, currentSlug, base);
+      return (
+        <li role="none">
+          <a
+            role="menuitem"
+            href={href}
+            aria-current={isCurrent ? 'page' : undefined}
+            class:list={[
+              'flex items-center justify-between rounded-lg px-2.5 py-2 text-xs font-semibold transition-colors',
+              isCurrent
+                ? 'bg-[var(--surface-accent-soft)] text-[var(--surface-accent)]'
+                : 'text-[var(--surface-fg)] hover:bg-[var(--surface-accent-soft)]',
+            ]}
+          >
+            <span class="inline-flex items-center gap-2">
+              <code class="font-mono font-bold">{ver.label}</code>
+              <span class="text-[11px] opacity-70">({ver.fullVersion})</span>
+            </span>
+            {ver.isLatest && (
+              <span class="rounded-full bg-[var(--surface-accent-soft)] px-1.5 py-0.5 text-[10px] font-bold">
+                {strings.latestBadge}
+              </span>
+            )}
+          </a>
+        </li>
+      );
+    })}
+  </ul>
+</details>
+
+<script>
+  document.addEventListener('click', (event) => {
+    const target = event.target as Node | null;
+    document.querySelectorAll<HTMLDetailsElement>('[data-version-switcher][open]').forEach((el) => {
+      if (target && !el.contains(target)) {
+        el.removeAttribute('open');
+      }
+    });
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') {
+      document.querySelectorAll<HTMLDetailsElement>('[data-version-switcher][open]').forEach((el) => {
+        el.removeAttribute('open');
+      });
+    }
+  });
+</script>

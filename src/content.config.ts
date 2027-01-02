@@ -7,8 +7,11 @@ const docs = defineCollection({
   schema: z.object({
     title: z.string(),
     description: z.string(),
+    version: z.string(),
     locale: z.enum(['en-us', 'pt-br', 'es']),
-    order: z.number().int().nonnegative().optional(),
+    docSlug: z.string(),
+    chapter: z.number().int().positive().optional(),
+    order: z.number().int().nonnegative(),
   }),
 });
 

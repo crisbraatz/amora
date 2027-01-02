@@ -1,0 +1,191 @@
+---
+import Icon from './Icon.astro';
+import { LATEST_DOC_VERSION, docsSearchIndexPath } from '../lib/docs-versions';
+import type { SupportedLocale } from '../lib/i18n';
+import { UI_STRINGS } from '../data/ui-strings';
+
+interface Props {
+  locale: SupportedLocale;
+  version?: string;
+}
+
+const { locale, version = LATEST_DOC_VERSION } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const strings = UI_STRINGS[locale].docs;
+const searchIndexUrl = docsSearchIndexPath(locale, version, base);
+---
+
+<dialog
+  data-docs-search-dialog
+  data-search-url={searchIndexUrl}
+  data-empty-text={strings.searchEmpty}
+  data-prompt-text={strings.searchPrompt}
+  data-chapter-prefix={strings.chapterPrefix}
+  data-overview-label={strings.overviewLabel}
+  aria-label={strings.searchLabel}
+  class="m-auto w-[min(92vw,38rem)] rounded-2xl border border-[var(--surface-border-strong)] bg-[var(--surface-elevated)] p-0 text-[var(--surface-fg)] shadow-2xl backdrop:bg-black/55 backdrop:backdrop-blur-xs"
+>
+  <div class="animate-panel-in flex flex-col">
+    <div class="flex items-center gap-3 border-b border-[var(--surface-border)] px-4 py-3.5">
+      <Icon name="search" size={18} class="text-[var(--surface-accent)]" />
+      <input
+        type="search"
+        data-docs-search-input
+        placeholder={strings.searchPlaceholder}
+        autocomplete="off"
+        spellcheck="false"
+        class="w-full bg-transparent text-sm font-medium text-[var(--surface-fg)] placeholder:text-[var(--surface-fg-muted)] focus:outline-none"
+      />
+      <button
+        type="button"
+        data-close-docs-search
+        aria-label="Close search"
+        class="inline-flex h-8 w-8 cursor-pointer items-center justify-center rounded-lg text-[var(--surface-fg-muted)] transition-colors hover:bg-[var(--surface-accent-soft)] hover:text-[var(--surface-fg)]"
+      >
+        <Icon name="close" size={16} />
+      </button>
+    </div>
+
+    <div
+      data-docs-search-results
+      role="listbox"
+      class="max-h-[60vh] overflow-y-auto p-3"
+    >
+      <p class="px-3 py-6 text-center text-sm text-[var(--surface-fg-muted)]">
+        {strings.searchPrompt}
+      </p>
+    </div>
+  </div>
+</dialog>
+
+<script>
+  import { searchDocsRecords, type DocsSearchRecord } from '../lib/docs-search';
+
+  const dialog = document.querySelector<HTMLDialogElement>('[data-docs-search-dialog]');
+  if (dialog) {
+    const input = dialog.querySelector<HTMLInputElement>('[data-docs-search-input]');
+    const resultsEl = dialog.querySelector<HTMLElement>('[data-docs-search-results]');
+    const closeBtn = dialog.querySelector<HTMLButtonElement>('[data-close-docs-search]');
+    const searchUrl = dialog.dataset.searchUrl ?? '';
+    const emptyText = dialog.dataset.emptyText ?? 'No matching sections found.';
+    const promptText = dialog.dataset.promptText ?? 'Type to search documentation.';
+    const chapterPrefix = dialog.dataset.chapterPrefix ?? 'Chapter';
+    const overviewLabel = dialog.dataset.overviewLabel ?? 'Overview';
+
+    let cachedRecords: DocsSearchRecord[] | null = null;
+    let loadingPromise: Promise<DocsSearchRecord[]> | null = null;
+
+    const loadIndex = async (): Promise<DocsSearchRecord[]> => {
+      if (cachedRecords) {
+        return cachedRecords;
+      }
+      if (!loadingPromise) {
+        loadingPromise = fetch(searchUrl)
+          .then((res) => (res.ok ? (res.json() as Promise<DocsSearchRecord[]>) : []))
+          .then((data) => {
+            cachedRecords = data;
+            return data;
+          })
+          .catch(() => []);
+      }
+      return loadingPromise;
+    };
+
+    const renderMessage = (message: string) => {
+      if (!resultsEl) return;
+      resultsEl.replaceChildren();
+      const p = document.createElement('p');
+      p.className = 'px-3 py-6 text-center text-sm text-[var(--surface-fg-muted)]';
+      p.textContent = message;
+      resultsEl.appendChild(p);
+    };
+
+    const renderResults = (query: string, records: DocsSearchRecord[]) => {
+      if (!resultsEl) return;
+      if (!query.trim()) {
+        renderMessage(promptText);
+        return;
+      }
+
+      const matches = searchDocsRecords(records, query, 8);
+      if (matches.length === 0) {
+        renderMessage(emptyText);
+        return;
+      }
+
+      resultsEl.replaceChildren();
+      const list = document.createElement('div');
+      list.className = 'space-y-1.5';
+
+      matches.forEach(({ record, snippet }) => {
+        const link = document.createElement('a');
+        link.href = record.href;
+        link.role = 'option';
+        link.className =
+          'block rounded-xl border border-transparent px-3.5 py-3 transition-colors hover:border-[var(--surface-accent)] hover:bg-[var(--surface-accent-soft)] focus:border-[var(--surface-accent)] focus:bg-[var(--surface-accent-soft)]';
+
+        const meta = document.createElement('div');
+        meta.className = 'flex items-center gap-2 text-[11px] font-bold uppercase tracking-wider text-[var(--surface-accent)]';
+        meta.textContent =
+          record.chapter !== null ? `${chapterPrefix} ${record.chapter}` : overviewLabel;
+
+        const title = document.createElement('div');
+        title.className = 'mt-0.5 text-sm font-bold text-[var(--surface-fg)]';
+        title.textContent = record.title;
+
+        const desc = document.createElement('p');
+        desc.className = 'mt-1 line-clamp-2 text-xs text-[var(--surface-fg-muted)]';
+        desc.textContent = snippet || record.description;
+
+        link.append(meta, title, desc);
+        list.appendChild(link);
+      });
+
+      resultsEl.appendChild(list);
+    };
+
+    const openDialog = async () => {
+      if (!dialog.open) {
+        dialog.showModal();
+      }
+      input?.focus();
+      input?.select();
+      const records = await loadIndex();
+      renderResults(input?.value ?? '', records);
+    };
+
+    document.querySelectorAll<HTMLButtonElement>('[data-open-docs-search]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        void openDialog();
+      });
+    });
+
+    closeBtn?.addEventListener('click', () => dialog.close());
+
+    dialog.addEventListener('click', (event) => {
+      if (event.target === dialog) {
+        dialog.close();
+      }
+    });
+
+    input?.addEventListener('input', async () => {
+      const records = await loadIndex();
+      renderResults(input.value, records);
+    });
+
+    document.addEventListener('keydown', (event) => {
+      const isCmdK = (event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k';
+      const target = event.target as HTMLElement | null;
+      const inInput =
+        target?.tagName === 'INPUT' ||
+        target?.tagName === 'TEXTAREA' ||
+        target?.isContentEditable;
+      const isSlash = event.key === '/' && !inInput && !dialog.open;
+
+      if (isCmdK || isSlash) {
+        event.preventDefault();
+        void openDialog();
+      }
+    });
+  }
+</script>

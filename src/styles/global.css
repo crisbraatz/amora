@@ -41,21 +41,50 @@
 }
 
 :root {
-  color-scheme: light dark;
+  color-scheme: light;
   --surface-bg: var(--amora-light-background);
+  --surface-elevated: #fffcf8;
+  --surface-subtle: #f6eadc;
+  --surface-code: #2b1026;
+  --surface-code-fg: #fff7ed;
   --surface-fg: var(--amora-light-foreground);
+  --surface-fg-muted: #5b3b55;
   --surface-accent: var(--amora-light-accent);
+  --surface-accent-hover: #8f1147;
+  --surface-accent-soft: #ad175714;
   --surface-on-accent: var(--amora-light-on-accent);
   --surface-border: var(--amora-light-border);
+  --surface-border-strong: #35142f52;
+  --surface-focus: var(--amora-light-focus);
+  --surface-shadow: 0 18px 48px -28px rgba(53, 20, 47, 0.24);
+  --ease-out-quart: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.32, 0.64, 1);
 }
 
 :root[data-theme="dark"],
 :root.dark {
+  color-scheme: dark;
   --surface-bg: var(--amora-dark-background);
+  --surface-elevated: #421b3b;
+  --surface-subtle: #2a0f25;
+  --surface-code: #200a1c;
+  --surface-code-fg: #fff7ed;
   --surface-fg: var(--amora-dark-foreground);
+  --surface-fg-muted: #e5d2de;
   --surface-accent: var(--amora-dark-accent);
+  --surface-accent-hover: #ffa3c1;
+  --surface-accent-soft: #ff89af1c;
   --surface-on-accent: var(--amora-dark-on-accent);
   --surface-border: var(--amora-dark-border);
+  --surface-border-strong: #fff7ed5e;
+  --surface-focus: var(--amora-dark-focus);
+  --surface-shadow: 0 22px 54px -26px rgba(10, 3, 9, 0.65);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--surface-bg);
+  color: var(--surface-fg);
 }
 
 body {
@@ -64,5 +93,323 @@ body {
   background-color: var(--surface-bg);
   color: var(--surface-fg);
   font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.55;
   -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  transition: background-color 220ms var(--ease-out-quart), color 220ms var(--ease-out-quart);
+}
+
+/* Editorial typography aligned with Blackberry Brand Guide */
+.font-editorial {
+  font-family: var(--font-display);
+  letter-spacing: -0.035em;
+}
+
+/* Accessible focus ring with surface gap per Blackberry Brand Guide */
+:where(a, button, input, select, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--surface-focus);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* Surface helpers */
+.amora-card {
+  background-color: var(--surface-elevated);
+  border: 1px solid var(--surface-border);
+  box-shadow: var(--surface-shadow);
+  transition:
+    transform 240ms var(--ease-out-quart),
+    border-color 200ms var(--ease-out-quart),
+    background-color 220ms var(--ease-out-quart);
+}
+
+.amora-card-interactive:hover {
+  transform: translateY(-2px);
+  border-color: var(--surface-border-strong);
+}
+
+.amora-btn-primary {
+  background-color: var(--surface-accent);
+  color: var(--surface-on-accent);
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1.4;
+  transition:
+    transform 180ms var(--ease-out-quart),
+    background-color 180ms var(--ease-out-quart),
+    box-shadow 180ms var(--ease-out-quart);
+}
+
+.amora-btn-primary:hover {
+  background-color: var(--surface-accent-hover);
+  transform: translateY(-1px);
+}
+
+.amora-btn-primary:active {
+  transform: translateY(0) scale(0.985);
+}
+
+.amora-btn-secondary {
+  background-color: transparent;
+  color: var(--surface-fg);
+  border: 1px solid var(--surface-border-strong);
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1.4;
+  transition:
+    transform 180ms var(--ease-out-quart),
+    background-color 180ms var(--ease-out-quart),
+    border-color 180ms var(--ease-out-quart);
+}
+
+.amora-btn-secondary:hover {
+  background-color: var(--surface-accent-soft);
+  border-color: var(--surface-accent);
+  transform: translateY(-1px);
+}
+
+.amora-btn-secondary:active {
+  transform: translateY(0) scale(0.985);
+}
+
+/* Compositor-only animations & entrance choreography */
+@keyframes amora-fade-up {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes amora-float {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -6px, 0);
+  }
+}
+
+@keyframes amora-progress {
+  0% {
+    transform: scaleX(0.08);
+  }
+  60% {
+    transform: scaleX(0.76);
+  }
+  100% {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes amora-panel-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 6px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-fade-up {
+  animation: amora-fade-up 520ms var(--ease-out-quart) both;
+}
+
+.animate-fade-up-delay-1 {
+  animation: amora-fade-up 520ms var(--ease-out-quart) 80ms both;
+}
+
+.animate-fade-up-delay-2 {
+  animation: amora-fade-up 520ms var(--ease-out-quart) 160ms both;
+}
+
+.animate-fade-up-delay-3 {
+  animation: amora-fade-up 520ms var(--ease-out-quart) 240ms both;
+}
+
+.animate-float-gentle {
+  animation: amora-float 4.8s ease-in-out infinite;
+}
+
+.animate-loading-bar {
+  transform-origin: left center;
+  animation: amora-progress 480ms var(--ease-out-quart) forwards;
+}
+
+.animate-panel-in {
+  animation: amora-panel-in 260ms var(--ease-out-quart) both;
+}
+
+/* Scroll reveal (enhanced progressively via JS, visible by default if no JS) */
+.js-ready [data-reveal] {
+  opacity: 0;
+  transform: translate3d(0, 16px, 0);
+  transition: opacity 520ms var(--ease-out-quart), transform 520ms var(--ease-out-quart);
+}
+
+.js-ready [data-reveal].is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Documentation Prose Styling (55-75ch editorial measure, 17px / 1.6) */
+.docs-prose {
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--surface-fg);
+  max-width: 72ch;
+}
+
+.docs-prose > * + * {
+  margin-top: 1.15em;
+}
+
+.docs-prose h1 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  line-height: 1.1;
+  letter-spacing: -0.035em;
+  margin-bottom: 0.75rem;
+}
+
+.docs-prose h2 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.75rem;
+  line-height: 1.18;
+  letter-spacing: -0.03em;
+  margin-top: 2.4rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--surface-border);
+  scroll-margin-top: 5.5rem;
+}
+
+.docs-prose h3 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.32rem;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  margin-top: 1.8rem;
+  scroll-margin-top: 5.5rem;
+}
+
+.docs-prose p,
+.docs-prose li {
+  color: var(--surface-fg);
+}
+
+.docs-prose a {
+  color: var(--surface-accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1.5px;
+  font-weight: 600;
+}
+
+.docs-prose a:hover {
+  color: var(--surface-accent-hover);
+}
+
+.docs-prose ul,
+.docs-prose ol {
+  padding-left: 1.4rem;
+}
+
+.docs-prose ul {
+  list-style: disc;
+}
+
+.docs-prose ol {
+  list-style: decimal;
+}
+
+.docs-prose li + li {
+  margin-top: 0.45rem;
+}
+
+.docs-prose blockquote {
+  border-left: 3px solid var(--surface-accent);
+  background-color: var(--surface-accent-soft);
+  padding: 0.85rem 1.1rem;
+  border-radius: 0 10px 10px 0;
+  font-size: 15.5px;
+}
+
+.docs-prose code:not(pre code) {
+  font-family: var(--font-mono);
+  font-size: 0.86em;
+  font-weight: 500;
+  background-color: var(--surface-accent-soft);
+  border: 1px solid var(--surface-border);
+  border-radius: 6px;
+  padding: 0.12em 0.4em;
+}
+
+.docs-prose pre {
+  font-family: var(--font-mono);
+  font-size: 13.5px;
+  line-height: 1.55;
+  background-color: var(--surface-code) !important;
+  color: var(--surface-code-fg);
+  border: 1px solid var(--surface-border);
+  border-radius: 12px;
+  padding: 1rem 1.15rem;
+  overflow-x: auto;
+}
+
+.docs-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14.5px;
+  line-height: 1.5;
+  display: block;
+  overflow-x: auto;
+}
+
+.docs-prose th,
+.docs-prose td {
+  border-bottom: 1px solid var(--surface-border);
+  padding: 0.7rem 0.85rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.docs-prose th {
+  font-weight: 700;
+  background-color: var(--surface-subtle);
+  white-space: nowrap;
+}
+
+.docs-prose hr {
+  border: 0;
+  border-top: 1px solid var(--surface-border);
+  margin: 2rem 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .js-ready [data-reveal] {
+    opacity: 1;
+    transform: none;
+  }
 }

@@ -1,0 +1,53 @@
+---
+import { getCollection, render } from 'astro:content';
+import DocsLayout, { type DocsNavItem } from '../../../../layouts/DocsLayout.astro';
+import { DOC_VERSIONS, docsPagePath } from '../../../../lib/docs-versions';
+import { SUPPORTED_LOCALES, type SupportedLocale } from '../../../../lib/i18n';
+
+export function getStaticPaths() {
+  const paths: Array<{ params: { locale: SupportedLocale; version: string } }> = [];
+  for (const locale of SUPPORTED_LOCALES) {
+    for (const ver of DOC_VERSIONS) {
+      paths.push({ params: { locale, version: ver.id } });
+    }
+  }
+  return paths;
+}
+
+const locale = Astro.params.locale as SupportedLocale;
+const version = Astro.params.version as string;
+const base = import.meta.env.BASE_URL;
+
+const allDocs = (
+  await getCollection(
+    'docs',
+    (entry) => entry.data.locale === locale && entry.data.version === version,
+  )
+).sort((a, b) => a.data.order - b.data.order);
+
+const overviewEntry = allDocs.find((entry) => entry.data.docSlug === 'index') ?? allDocs[0];
+if (!overviewEntry) {
+  throw new Error(`Missing docs overview entry for locale '${locale}' version '${version}'.`);
+}
+
+const { Content, headings } = await render(overviewEntry);
+
+const navItems: DocsNavItem[] = allDocs.map((entry) => ({
+  docSlug: entry.data.docSlug,
+  title: entry.data.title,
+  ...(entry.data.chapter !== undefined ? { chapter: entry.data.chapter } : {}),
+  href: docsPagePath(locale, version, entry.data.docSlug, base),
+}));
+---
+
+<DocsLayout
+  locale={locale}
+  version={version}
+  title={overviewEntry.data.title}
+  description={overviewEntry.data.description}
+  currentSlug={overviewEntry.data.docSlug}
+  navItems={navItems}
+  headings={headings}
+>
+  <Content />
+</DocsLayout>

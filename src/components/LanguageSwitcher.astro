@@ -1,0 +1,95 @@
+---
+import FlagIcon from './FlagIcon.astro';
+import Icon from './Icon.astro';
+import {
+  LOCALE_METADATA,
+  SUPPORTED_LOCALES,
+  swapLocaleInPath,
+  type SupportedLocale,
+} from '../lib/i18n';
+import { UI_STRINGS } from '../data/ui-strings';
+
+interface Props {
+  locale: SupportedLocale;
+}
+
+const { locale } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const strings = UI_STRINGS[locale];
+const activeMeta = LOCALE_METADATA[locale];
+---
+
+<details class="relative" data-lang-switcher>
+  <summary
+    aria-label={strings.controls.languageLabel}
+    class="inline-flex h-9 cursor-pointer list-none items-center gap-2 rounded-lg border border-[var(--surface-border)] bg-[var(--surface-elevated)] px-2.5 text-xs font-bold tracking-wide text-[var(--surface-fg)] transition-all duration-200 hover:border-[var(--surface-accent)] hover:text-[var(--surface-accent)] [&::-webkit-details-marker]:hidden"
+  >
+    <FlagIcon locale={locale} size={18} />
+    <span>{activeMeta.shortLabel}</span>
+    <Icon name="chevron-down" size={14} class="opacity-70" />
+  </summary>
+
+  <ul
+    role="menu"
+    class="animate-panel-in absolute right-0 z-50 mt-2 w-48 rounded-xl border border-[var(--surface-border-strong)] bg-[var(--surface-elevated)] p-1.5 shadow-xl"
+  >
+    {SUPPORTED_LOCALES.map((loc) => {
+      const meta = LOCALE_METADATA[loc];
+      const href = swapLocaleInPath(Astro.url.pathname, loc, base);
+      const isCurrent = loc === locale;
+      return (
+        <li role="none">
+          <a
+            role="menuitem"
+            href={href}
+            data-locale-link={loc}
+            aria-current={isCurrent ? 'page' : undefined}
+            class:list={[
+              'flex items-center justify-between gap-2 rounded-lg px-2.5 py-2 text-xs font-semibold transition-colors',
+              isCurrent
+                ? 'bg-[var(--surface-accent-soft)] text-[var(--surface-accent)]'
+                : 'text-[var(--surface-fg)] hover:bg-[var(--surface-accent-soft)]',
+            ]}
+          >
+            <span class="inline-flex items-center gap-2">
+              <FlagIcon locale={loc} size={18} />
+              <span>{meta.nativeName}</span>
+            </span>
+            {isCurrent && <Icon name="check" size={14} />}
+          </a>
+        </li>
+      );
+    })}
+  </ul>
+</details>
+
+<script>
+  import { isSupportedLocale } from '../lib/i18n';
+  import { writeStoredLocale } from '../lib/preferences';
+
+  document.querySelectorAll<HTMLAnchorElement>('[data-locale-link]').forEach((link) => {
+    link.addEventListener('click', () => {
+      const target = link.dataset.localeLink;
+      if (isSupportedLocale(target)) {
+        writeStoredLocale(window.localStorage, target);
+      }
+    });
+  });
+
+  document.addEventListener('click', (event) => {
+    const target = event.target as Node | null;
+    document.querySelectorAll<HTMLDetailsElement>('[data-lang-switcher][open]').forEach((el) => {
+      if (target && !el.contains(target)) {
+        el.removeAttribute('open');
+      }
+    });
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') {
+      document.querySelectorAll<HTMLDetailsElement>('[data-lang-switcher][open]').forEach((el) => {
+        el.removeAttribute('open');
+      });
+    }
+  });
+</script>
