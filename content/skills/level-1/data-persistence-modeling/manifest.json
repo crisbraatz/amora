@@ -1,0 +1,282 @@
+{
+  "schema_version": "1.0",
+  "generator": "skill-architect",
+  "skill_name": "data-persistence-modeling",
+  "description": "Engine-agnostic guidance for domain data modeling, safe evolutionary schema migrations, POSIX atomic file persistence, and privacy-by-design data retention.",
+  "created_at": "2027-01-02T20:01:27Z",
+  "updated_at": "2027-01-02T20:01:36Z",
+  "coverage_areas": [
+    {
+      "id": "safe-schema-migrations",
+      "title": "Evolutionary Schema Migrations",
+      "status": "covered",
+      "source_ids": [
+        "fowler-evodb"
+      ],
+      "active_modules": [
+        "references/safe-schema-migrations.md"
+      ]
+    },
+    {
+      "id": "data-modeling-and-repositories",
+      "title": "Data Modeling and Persistence Patterns",
+      "status": "covered",
+      "source_ids": [
+        "fowler-eaa-data-patterns"
+      ],
+      "active_modules": [
+        "references/data-modeling-and-repositories.md"
+      ]
+    },
+    {
+      "id": "atomic-file-persistence",
+      "title": "POSIX Atomic File Persistence",
+      "status": "covered",
+      "source_ids": [
+        "posix-atomic-rename",
+        "posix-fsync"
+      ],
+      "active_modules": [
+        "references/atomic-file-persistence.md"
+      ]
+    },
+    {
+      "id": "data-privacy-and-retention",
+      "title": "Data Privacy and Retention",
+      "status": "covered",
+      "source_ids": [
+        "nist-privacy-framework"
+      ],
+      "active_modules": [
+        "references/data-privacy-and-retention.md"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "fowler-eaa-data-patterns",
+      "kind": "official_documentation",
+      "title": "Enterprise Data Source Patterns Catalog",
+      "criterion": 4,
+      "authority": {
+        "organization": "Martin Fowler",
+        "author": "Martin Fowler",
+        "role": "Original Author"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://martinfowler.com/eaaCatalog/",
+          "summary": "Primary catalog defining technology-agnostic Repository, Data Mapper, and Unit of Work persistence boundaries."
+        }
+      ],
+      "canonical_urls": [
+        "https://martinfowler.com/eaaCatalog/"
+      ],
+      "snapshot_path": "upstream/fowler-eaa-data-patterns",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T20:01:31Z",
+      "covered_areas": [
+        "data-modeling-and-repositories"
+      ],
+      "active_modules": [
+        "references/data-modeling-and-repositories.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "da2d1be1adf0daca3c053a60a8c317aaf673f518176932f859d3a9849884cc4b",
+          "bytes": 7176
+        }
+      },
+      "source_ref": "\"9047-6632593bf6e00\"",
+      "license": "Reference",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "fowler-evodb",
+      "kind": "official_documentation",
+      "title": "Evolutionary Database Design",
+      "criterion": 4,
+      "authority": {
+        "organization": "Martin Fowler & Pramod Sadalage",
+        "author": "Martin Fowler",
+        "role": "Original Authors"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://martinfowler.com/articles/evodb.html",
+          "summary": "Primary methodology reference defining automated, versioned, backward-compatible database schema evolution."
+        }
+      ],
+      "canonical_urls": [
+        "https://martinfowler.com/articles/evodb.html"
+      ],
+      "snapshot_path": "upstream/fowler-evodb",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T20:01:30Z",
+      "covered_areas": [
+        "safe-schema-migrations"
+      ],
+      "active_modules": [
+        "references/safe-schema-migrations.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "2fe822f771845c71cd82581068964ef7b2697c381038ff6ba3baf54a4f4f1468",
+          "bytes": 57090
+        }
+      },
+      "source_ref": "\"1557d-660b992b7cfc0\"",
+      "license": "Reference",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "nist-privacy-framework",
+      "kind": "official_documentation",
+      "title": "NIST Privacy Framework",
+      "criterion": 4,
+      "authority": {
+        "organization": "NIST",
+        "author": null,
+        "role": "Standards Body"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://www.nist.gov/privacy-framework/privacy-framework",
+          "summary": "Official NIST standard defining data minimization, disassociated processing, retention, and privacy controls."
+        }
+      ],
+      "canonical_urls": [
+        "https://www.nist.gov/privacy-framework/privacy-framework"
+      ],
+      "snapshot_path": "upstream/nist-privacy-framework",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T20:01:36Z",
+      "covered_areas": [
+        "data-privacy-and-retention"
+      ],
+      "active_modules": [
+        "references/data-privacy-and-retention.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "a50fefed106fadc885164f0d9fd81b23b3346cec2bd984272f4761081bffb999",
+          "bytes": 3268
+        }
+      },
+      "source_ref": "Mon, 28 Dec 2026 19:33:01 GMT",
+      "license": "Public Domain",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "posix-atomic-rename",
+      "kind": "official_documentation",
+      "title": "POSIX.1-2024 rename Specification",
+      "criterion": 4,
+      "authority": {
+        "organization": "The Open Group / IEEE",
+        "author": null,
+        "role": "Standards Body"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://pubs.opengroup.org/onlinepubs/9799919799/functions/rename.html",
+          "summary": "Normative IEEE Std 1003.1 specification defining atomic same-filesystem file replacement semantics."
+        }
+      ],
+      "canonical_urls": [
+        "https://pubs.opengroup.org/onlinepubs/9799919799/functions/rename.html"
+      ],
+      "snapshot_path": "upstream/posix-atomic-rename",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T20:01:33Z",
+      "covered_areas": [
+        "atomic-file-persistence"
+      ],
+      "active_modules": [
+        "references/atomic-file-persistence.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "9322f79562b2653c07c3bfec07f707eb3fc07262977bcfab9152d9a3167de9cc",
+          "bytes": 14511
+        }
+      },
+      "source_ref": "sha256:9322f79562b2653c",
+      "license": "Standard Reference",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "posix-fsync",
+      "kind": "official_documentation",
+      "title": "POSIX.1-2024 fsync Specification",
+      "criterion": 4,
+      "authority": {
+        "organization": "The Open Group / IEEE",
+        "author": null,
+        "role": "Standards Body"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://pubs.opengroup.org/onlinepubs/9799919799/functions/fsync.html",
+          "summary": "Normative IEEE Std 1003.1 specification defining durable storage flush semantics before atomic swap."
+        }
+      ],
+      "canonical_urls": [
+        "https://pubs.opengroup.org/onlinepubs/9799919799/functions/fsync.html"
+      ],
+      "snapshot_path": "upstream/posix-fsync",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T20:01:35Z",
+      "covered_areas": [
+        "atomic-file-persistence"
+      ],
+      "active_modules": [
+        "references/atomic-file-persistence.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "c4db3c89f84be1542038107afce71f7793959bbf471e723661a6c729ffc49bf3",
+          "bytes": 5561
+        }
+      },
+      "source_ref": "sha256:c4db3c89f84be154",
+      "license": "Standard Reference",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    }
+  ]
+}

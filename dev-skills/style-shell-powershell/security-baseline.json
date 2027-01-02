@@ -1,0 +1,43 @@
+{
+  "version": 2,
+  "scanner_version": "2.14.0",
+  "rules": [],
+  "fingerprints": [
+    {
+      "hash": "sha256:35c7064c952ae3a6b39758266b6576d58d6ddbb99811a71ae775a715b28f2593",
+      "rule_id": "LP3",
+      "file": "SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream Google Shell Style Guide defensive rm examples."
+    },
+    {
+      "hash": "sha256:532b7a09885415bc20325c9c6cad87d33c8f3c32ed0dfbaf94786a8bdb601f01",
+      "rule_id": "PE2",
+      "file": "upstream/google-shell-style-guide/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream Google Shell Style Guide defensive rm examples."
+    },
+    {
+      "hash": "sha256:e986a04049245a661db3c77a884f9545ee84788de5058e0a7dc5283067660d08",
+      "rule_id": "RA2",
+      "file": "upstream/posix-shell-command-spec/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream Google Shell Style Guide defensive rm examples."
+    },
+    {
+      "hash": "sha256:066d5678dd971ba013469e3fc6cd4f529eddc6e8bdbc21f755fa68e7c4a59b3e",
+      "rule_id": "TM1",
+      "file": "upstream/google-shell-style-guide/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream Google Shell Style Guide defensive rm examples."
+    },
+    {
+      "hash": "sha256:757562a6566d6f4ddded99e9249307555dac0d2e1452ae98992bcd69431b377b",
+      "rule_id": "TM1",
+      "file": "upstream/google-shell-style-guide/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream Google Shell Style Guide defensive rm examples."
+    },
+    {
+      "hash": "sha256:d448e873f2e8fdd13bb418b4451274a7d242394a1342ba1f47fbb0e257c8f106",
+      "rule_id": "AE1",
+      "file": "SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm false positives limited to audited upstream Google Shell Style Guide defensive rm examples."
+    }
+  ]
+}

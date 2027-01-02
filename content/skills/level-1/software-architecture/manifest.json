@@ -1,0 +1,343 @@
+{
+  "schema_version": "1.0",
+  "generator": "skill-architect",
+  "skill_name": "software-architecture",
+  "description": "Guides proportional software architecture, modularity, design patterns, refactoring, architectural decision records (ADRs), configuration boundaries, and safe deprecation/migration.",
+  "created_at": "2027-01-02T20:00:35Z",
+  "updated_at": "2027-01-02T20:00:44Z",
+  "coverage_areas": [
+    {
+      "id": "deprecation-and-migration",
+      "title": "Deprecation and Safe Migration",
+      "status": "covered",
+      "source_ids": [
+        "addy-deprecation-migration"
+      ],
+      "active_modules": [
+        "references/bundled/addy-deprecation-migration/GUIDE.md"
+      ]
+    },
+    {
+      "id": "proportional-architecture-and-boundaries",
+      "title": "Proportional Architecture and Modularity",
+      "status": "covered",
+      "source_ids": [
+        "fowler-architecture"
+      ],
+      "active_modules": [
+        "references/proportional-architecture-and-boundaries.md"
+      ]
+    },
+    {
+      "id": "design-patterns-and-refactoring",
+      "title": "Design Patterns, Refactoring, and Code Smells",
+      "status": "covered",
+      "source_ids": [
+        "fowler-code-smell",
+        "fowler-refactoring"
+      ],
+      "active_modules": [
+        "references/design-patterns-and-refactoring.md"
+      ]
+    },
+    {
+      "id": "architecture-decision-records",
+      "title": "Architectural Decision Records",
+      "status": "covered",
+      "source_ids": [
+        "adr-github-io"
+      ],
+      "active_modules": [
+        "references/architecture-decision-records.md"
+      ]
+    },
+    {
+      "id": "config-and-runtime-boundaries",
+      "title": "Configuration and Runtime Boundaries",
+      "status": "covered",
+      "source_ids": [
+        "twelve-factor-app"
+      ],
+      "active_modules": [
+        "references/config-and-runtime-boundaries.md"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "addy-deprecation-migration",
+      "kind": "skill",
+      "title": "Deprecation and Migration",
+      "criterion": 3,
+      "authority": {
+        "organization": "Anthropic (formerly Google Chrome Engineering)",
+        "author": "Addy Osmani",
+        "role": "Distinguished Engineering Leader & Author"
+      },
+      "proof": [
+        {
+          "type": "affiliation",
+          "url": "https://addyosmani.com/about/",
+          "summary": "Official biography confirming Addy Osmani's engineering leadership at Google Chrome and Anthropic relevant to backward-compatible deprecation and incremental migration workflows."
+        },
+        {
+          "type": "distinction",
+          "url": "https://github.com/addyosmani",
+          "summary": "Published author and creator of widely adopted open-source engineering standards and agent skills covering backward-compatible deprecation and incremental migration workflows."
+        }
+      ],
+      "canonical_urls": [
+        "https://github.com/addyosmani/agent-skills/tree/main/skills/deprecation-and-migration"
+      ],
+      "snapshot_path": "upstream/addy-deprecation-migration",
+      "snapshot_format": "verbatim_tree",
+      "retrieved_at": "2027-01-02T20:00:37Z",
+      "covered_areas": [
+        "deprecation-and-migration"
+      ],
+      "active_modules": [
+        "references/bundled/addy-deprecation-migration/GUIDE.md"
+      ],
+      "files": {
+        "SKILL.md": {
+          "sha256": "ba524b037560f03af732ee8ef3ea0bd803e9da68c6a1f22655c92bff41249f90",
+          "bytes": 13230
+        }
+      },
+      "source_ref": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "license": "MIT",
+      "usage_mode": "full_as_is",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "adr-github-io",
+      "kind": "official_documentation",
+      "title": "Architectural Decision Records Specification",
+      "criterion": 4,
+      "authority": {
+        "organization": "ADR Organization",
+        "author": null,
+        "role": "Methodology Maintainer"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://adr.github.io/",
+          "summary": "Canonical primary reference defining lightweight Architectural Decision Records (context, decision, consequences)."
+        }
+      ],
+      "canonical_urls": [
+        "https://adr.github.io/"
+      ],
+      "snapshot_path": "upstream/adr-github-io",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T20:00:43Z",
+      "covered_areas": [
+        "architecture-decision-records"
+      ],
+      "active_modules": [
+        "references/architecture-decision-records.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "34f162418eb2e463c1f4628935ae8946348c21b2f14ec2eb7af4971d04e72fe0",
+          "bytes": 3702
+        }
+      },
+      "source_ref": "\"6b285247-5ace\"",
+      "license": "CC-BY-4.0",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "fowler-architecture",
+      "kind": "official_documentation",
+      "title": "Software Architecture Guide",
+      "criterion": 4,
+      "authority": {
+        "organization": "Martin Fowler",
+        "author": "Martin Fowler",
+        "role": "Original Author"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://martinfowler.com/architecture/",
+          "summary": "Primary architectural reference by Martin Fowler on evolutionary design, modularity, and structural trade-offs."
+        }
+      ],
+      "canonical_urls": [
+        "https://martinfowler.com/architecture/"
+      ],
+      "snapshot_path": "upstream/fowler-architecture",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T20:00:39Z",
+      "covered_areas": [
+        "proportional-architecture-and-boundaries"
+      ],
+      "active_modules": [
+        "references/proportional-architecture-and-boundaries.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "e192c2c6e142b0caba38f950885b3a79ccaa985e3ed96ff1392cd9c31bea6a9b",
+          "bytes": 17858
+        }
+      },
+      "source_ref": "\"a974-662c572f4f740\"",
+      "license": "Reference",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "fowler-code-smell",
+      "kind": "official_documentation",
+      "title": "Code Smells Reference",
+      "criterion": 4,
+      "authority": {
+        "organization": "Martin Fowler",
+        "author": "Martin Fowler",
+        "role": "Original Author"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://martinfowler.com/bliki/CodeSmell.html",
+          "summary": "Primary bliki reference by Martin Fowler defining structural code smells that signal refactoring needs."
+        }
+      ],
+      "canonical_urls": [
+        "https://martinfowler.com/bliki/CodeSmell.html"
+      ],
+      "snapshot_path": "upstream/fowler-code-smell",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T20:00:42Z",
+      "covered_areas": [
+        "design-patterns-and-refactoring"
+      ],
+      "active_modules": [
+        "references/design-patterns-and-refactoring.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "638073dfab08ae7c08154aa1719ceee7b88f9f3dce576e4e7471551a9da7b885",
+          "bytes": 1766
+        }
+      },
+      "source_ref": "\"3776-6632af1840000\"",
+      "license": "Reference",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "fowler-refactoring",
+      "kind": "official_documentation",
+      "title": "Refactoring Catalog",
+      "criterion": 4,
+      "authority": {
+        "organization": "Martin Fowler",
+        "author": "Martin Fowler",
+        "role": "Original Author"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://refactoring.com/",
+          "summary": "Primary refactoring catalog authored by Martin Fowler documenting behavior-preserving structural improvements."
+        }
+      ],
+      "canonical_urls": [
+        "https://refactoring.com/"
+      ],
+      "snapshot_path": "upstream/fowler-refactoring",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T20:00:40Z",
+      "covered_areas": [
+        "design-patterns-and-refactoring"
+      ],
+      "active_modules": [
+        "references/design-patterns-and-refactoring.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "311b169178f897a0cb8a7476f14561015007b2c9997831b6d054087d9ff3e82d",
+          "bytes": 9184
+        }
+      },
+      "source_ref": "\"637b-66095362434c0\"",
+      "license": "Reference",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "twelve-factor-app",
+      "kind": "official_documentation",
+      "title": "The Twelve-Factor App Methodology",
+      "criterion": 4,
+      "authority": {
+        "organization": "Twelve-Factor Authors",
+        "author": "Adam Wiggins",
+        "role": "Methodology Creator"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://12factor.net/",
+          "summary": "Original methodology specification defining strict separation of code, environment configuration, and stateless processes."
+        }
+      ],
+      "canonical_urls": [
+        "https://12factor.net/"
+      ],
+      "snapshot_path": "upstream/twelve-factor-app",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T20:00:44Z",
+      "covered_areas": [
+        "config-and-runtime-boundaries"
+      ],
+      "active_modules": [
+        "references/config-and-runtime-boundaries.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "db0a9ad6fd4f32db176f78f9608cb2ce4b21d4ff47df7427ef45c5fc25551bdc",
+          "bytes": 3022
+        }
+      },
+      "source_ref": "sha256:db0a9ad6fd4f32db",
+      "license": "MIT",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    }
+  ]
+}

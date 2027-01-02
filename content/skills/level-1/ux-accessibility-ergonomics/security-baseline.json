@@ -1,0 +1,1435 @@
+{
+  "version": 2,
+  "scanner_version": "2.14.0",
+  "rules": [],
+  "fingerprints": [
+    {
+      "hash": "sha256:b2a97707e12dfcaae259f2b16d721c83928ad39d1a1f808a22dc61645f22915d",
+      "rule_id": "AE4",
+      "file": "upstream/chrome-modern-web-a11y/guides/js/sort-high-precision-timestamps.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:431823ce844ce0db271d4a94942a092b0a75d148f344c8155051f3635540f42c",
+      "rule_id": "LP3",
+      "file": "SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:cd224df5a43a58d8bba1e38aca9a26eba78fff85f8bf027899f0aba24e8dbc49",
+      "rule_id": "RP1",
+      "file": "references/bundled/chrome-modern-web-a11y/guides/accessibility/accessibility.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:9a11df924d024ad4cc55653530aa2889e0f4e89c8131f527b48b1d158a9f6043",
+      "rule_id": "RP1",
+      "file": "references/bundled/chrome-modern-web-a11y/guides/accessibility/accessibility.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:266a31094808adb8836e324a08e4fdbe4cf14278b49271caddd740cd7654800a",
+      "rule_id": "RP1",
+      "file": "references/bundled/chrome-modern-web-a11y/guides/accessibility/accessibility.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:081948b51e693440631d024af01778afe3ba277d196471d31cc04743a3f117a4",
+      "rule_id": "RP1",
+      "file": "references/bundled/chrome-modern-web-a11y/guides/accessibility/accessibility.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:ff23fc448f57b35d3449b9587424f13f53b2c90955226b2dc7fc7ab6ea2ea4c6",
+      "rule_id": "RP1",
+      "file": "references/bundled/chrome-modern-web-a11y/guides/accessibility/respect-os-text-scale.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:4b80adf5247baa69d4d5a3716120cef850bc3989c9098ff4b2f46be07857457e",
+      "rule_id": "RP1",
+      "file": "upstream/addy-web-a11y/SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:344b28e7cefb737256916697e9b9a969af7800d98eaefd15ef8ebf9745826214",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:6316e6179da9fef2e993babe8119684382b857960aa33016c87770ef62f78f27",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:37876b73614fa0b8ceae09b86d12cd28f6814045543e322f0ea33461415bbbd3",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:c22fb16418688ea46ed6e9be75eb7af849d812a3a95550c61e18f39933bcb8cc",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:a106e4350c6bd95d6a12311dccbe4c8aaae546a9abf29e50a074f61ca0129fa5",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:f57cb83b18c6e6fa6eeaaf7affdd87449ba3f803f5269ff6d7850260eb0fc610",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/accessibility/accessibility.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:debb0482273b33d75f29df2cce5f915a74b704fb4185665eb765310524167de7",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/accessibility/accessibility.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:e5352a0d8797921a0cc06cfad4340e1fdcab726af184faf3d466f9053acee846",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/accessibility/accessibility.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:f69d417c3fd1af8f31b351c95a3fecc623fd0a87a4b75997514ebd11eeeb8aec",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/accessibility/accessibility.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:b8d077b0421fd8feb347ec72aaa3eef9c2d1054a9f9988ab9ed396d21a205f68",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/accessibility/respect-os-text-scale.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:5367eaebd9ae74fa95c2384ff2d6b1b5aaa5115fcae57ecd926e0019151671d7",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/built-in-ai/language-model.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:8869d48141b859739f51bc088af9ef30183eafc072e501b0ed34c40c51192bad",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/built-in-ai/prompt-api.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:85beedd0d336dddffd844d5dd4f529d98e994f6cb217fdea71b6c9ea03f58374",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/css/css-layout.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:b731ee1cd66e1a8970481a14d6c9a04df47c01a4ebbf76bfe9d4915b17fd585e",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/css/css-layout.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:ab47c19ff613909fcf21238e7757a018ca252ed37e68ac4d4abcada449965d45",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/css/css-layout.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:e37d80c16c03c286f8665bf0bf8b7e0e48481337881fa26d686207181eca9c91",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/css/css-layout.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:b80943fa329f21807a5025a5aa63e435273b5cfb5966d4270c5977dc425b3e8f",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/css/css-layout.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:69e022943296839cdd25ee9ebe2cc9343f4ce473a21d5df73e57f326cf7bb2f4",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/css/css-layout.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:3b32e8277e9e00d87a6caeb6ef903b7f97ef6adece0d1ddd9df6fed426cb1597",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/css/css-layout.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:53e86a17402c1614950dcb448a85ce44f852e80b6a5eefee8f488ee3582211b5",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/css/css.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:f7f3fd11246464e114f215d667135db51723b218042bdf25777447c29751ce3e",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/css/css.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:3f42ea88de4cc8df87574cdc8d71bea5054bd72c3bd07c18b0e4719f179f1c6e",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/css/css.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:fae6c2e7ea45964f0d91f7970f0f20ac8b12f55babc2c78eb002fa41c0f9f6dc",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/css/css.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:2ce364d55617653434f0b848781fb29cea8c59887452d2d7a703826f75a2c359",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/css/css.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:7faba6fe667e2e06dbd91809a821d2969afb2ae9bdf028c7b6f0f3e3bc2a420e",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/css/css.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:2c829f8aa9f68d90744280fcd043aab2204124626de519d1fb68e5f0a5020706",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/css/css.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:42504252502b2b48fa455c2958aad37cbfc81f74cfcbed4e32d90d50db984dff",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/css/css.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:2f82b61ef6030f52ca73b0be7a4a29ab186abecead9691de9d5f5bb9984bbe14",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/css/css.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:41273926ae4b4cb0620dd66cbf30f8baa793dd5eaa91ed70f30e7c1da4903415",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/css/css.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:62c744d41af93d8181b785ae8de281a2a9d778306b11f7e02b3a33d2f385437e",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/css/css.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:3ea2678c63c0ac3089c3409156da578c0af992cca53cf4f41c61fe9d97380dd0",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/css/css.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:b767c039f30cb5c1f8cbcb63bad8e083869f50e6c80a278cdcd195f162e702ca",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/css/responsive-design.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:67b1188d76859c194b4c7d1825f359ab0f079f56de5e7d579676b55c39e28ad1",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/css/responsive-design.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:6e1566b4207f37ee125dbd8a7a3d632c37060522994ea28b6a4b4169531fa872",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/css/responsive-design.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:6717468ce8bf208e667ee0a95c5c675af769bda1218f423bd6784311ba4df844",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/css/style-parent-with-has.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:105787682a520695146bdc6ddb6b53d77817d50ea0a3d336d1588e45de6b11ff",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/css/usage-aware-component-variations.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:741efd913adcb2362bced65e5d6242fcaa0cfe79888e82ceb334872008db2160",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/forms/forms.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:54e3c770c5abe90b8aad9a710e807138ee27df93ee1264eb86eb499ac20c2549",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/forms/forms.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:d919fa3b9d8c8683a6d46e55bb03a793762ee84859cda13870052020843a9284",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/forms/rating.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:910dd4cdbb3277fda8032046779b5de01f4487f59723c1331ecb3cf9a389d813",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/forms/rating.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:29e27c3d449450bef5c78847b0fdcd56ae4dffe337c33f09fff704106e3c9bbf",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/forms/slider.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:38de560e7009a17ba54449f819cc85ec3e18af2a7d41e696c532e38d1ed21fea",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/forms/slider.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:ba417676a29667c8b0bacbd9fd1e328dd554b8370aff50d5fe50a8606ba7ba67",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/forms/sms-otp-form.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:9e73443506181e69d06b91c3047434bdd2b1b71ac25b51dd3f8395b3a64d8667",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/forms/switch.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:2e1cb65111649f35f548dcac46a57372209139edc7acdba62deb06d87c0899b4",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/forms/switch.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:2f6f109d196a13743282c12fba66c79fe860ddd0b6fedb6c440f90894b444fd8",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/html/custom-elements.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:12c900191c9dafa94d3f86541a2a4ad2253268aaa6a0db3db50cddd14cdf710f",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/html/custom-elements.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:29907a0a5c9d26ab2c6a3d8f58f4e90d08edeedcbe7f8f475b9f6ddc0ebde1bb",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/html/html.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:d68dd21bea0ba6e3871eaa6edc94b63b5ac7c9dbca33e03aaaea7bab77d4dbde",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/html/html.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:1512dbf51cb48c64292efe0088d3055161651cea4147b339f5ad48fab0baa874",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/html/shadow-dom.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:cc67fde0dbfdaa63304addcc5bfd2213794338caa7859f34ea6440e3bc41214d",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/html/styling-web-components.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:42fb5be0a194f3e005b14761a31604e6cf293865ad969b2d7ba707de9448712b",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/html/web-components.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:42ed30d54a8604354bdf397047129faa0a8a63450b1b617a9ba3edeb353465e1",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/html/web-components.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:c5ee291fc0367bdc0a569d3363f3dc71ef9cf861b182a506b6b5f30b7325c274",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/html/web-components.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:5ed9931a450559a9cd1144dd93cb713406f9222d1513781f52ea9f3f3ed283d9",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/html/web-components.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:1d9211bf13fdca3ee325e0d912af48d3445aa9ad5e9e522db20e6263871c0716",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/html/web-components.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:e0c855183ec91ecd0e29fa57ab7d9a675ed5466fb29ea4d85f57a11fbff7dec9",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/html/web-components.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:38113eec31e5320f2b978eb71a91dcce04284d9d048bfdd6745a3861ab514663",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/html/web-components.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:db05b97fd965305cd047cbd93fec956627b3fe7b871aa5ceb5101f658fa78309",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/html/web-components.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:64386fd54a143bf3884c8c99bd56cd814634b0db5a060db90dbef250864b4f39",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/js/js.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:c147530cdb2c62ecacd79ae6c319722721f4ebda7912450537aa942e6cab1b94",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/js/js.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:2c30991c4bac3c08dcbcfb08087d0e9c85bbad4d36ca9fc903f57fa2db3a860e",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/js/js.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:60db5a2424d0d5a93e7ece80f010461205afcaeb50a64c97efc17e55f8f3af97",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/js/js.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:0ee18315120b79a0640bd13cdb5df005cf5cffc5380f2739b650757c033e280b",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/js/js.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:6e99d853b0193d73d410d3faf820a0268f79c3721d9743b19262acf61fa7edf6",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/js/js.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:f32766ca4d963d5309e6b1998a842e35757ce22424aebfcef56e14311b3ad165",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/js/js.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:2d143b0bc4eea7aa68afe4fc14fe72023c392e343ed05f906b9e48d07b647cd6",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/performance/break-up-long-tasks.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:09e0f6ed9fc41b6c2df029785ec8442695679460f6147fff94bf87935f174989",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/performance/custom-ml-model-inference.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:4943928f39a2187e8bdb1be3e5213f87bd31d1add4b822455a072d3f2d1e034d",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/performance/data-parallel-computation.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:bb8556ce896111cc9035f9c4928c5cd801ef01816ee8b26ef0013f35748a6a09",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/performance/defer-rendering-heavy-content.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:492f7d4289bb7b44e47b47a9f6b0bb5a74b8f8d1728bb49e3b4dd66f6159ed42",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/performance/defer-rendering-heavy-content.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:a85eaac424864c780486883623cd2f0b50a1ac30f4a7c14d6f36d50edd795376",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/performance/large-scene-rendering.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:db5e4d157dde5ef2e57301499bea844ab201bfa943b5611e3bf66c65a780d612",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/performance/schedule-tasks-by-priority.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:a01a53ec206fe9514bb5947573801d01d363edf05a18e65ee8c03d398445eb58",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/security/client-side-encryption.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:5e2d08e5d7cb9eb8dd8706475cc532eaec2df4b2c7171381795ff6f7f3eb11fd",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/security/digital-signatures.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:7250133c326a30c1686e33d53384f641b76fabda84de2eedf93906f7de862c4d",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/security/passkeys.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:77e8ae77c06cb8cdf6c3d179e57214891db4d471528303f1d548789c88ac8358",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/security/passkeys.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:9231571cedc44568b405c91ad9549aaea59ab86a9c85c475fb0041516d873bde",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/security/passkeys.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:0d2e7b7986ae00aa477f3ed00d8ab1cd71f451dbd384d75c8ecaadad3db193a0",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/security/passkeys.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:15bc79f1e031756faa367da0e2c871b1b524f345a4f1b093d9bb26d60dc59180",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/security/passkeys.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:a0f1c286c08490d798e8273a2f2cdc207ad2bccaec0eef66e134a9b12998408f",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/security/passkeys.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:8a11787b58578e0065fd28ca02323a075a8af32ad6678cf9af1c451363abe583",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/security/passkeys.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:3baa915f0b72b9be33fe42958ccb723c329a2150f75c990b2bcc1637d4ef55b9",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/security/quick-sign-ins.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:056f93c9f6c9482cd719d5acf26814aca23883a01be38c658f7f43c5b90192d9",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/security/quick-sign-ins.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:47b174aabfea5c6a2af93fd6751204839392bfa6b5624b9baa2861b34fc10e20",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/security/secure-external-subresources.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:9b72ddbd991b61d87c4f6e9fc3a089e72c4c31ec16715f7799fe6796f8715e5b",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/security/security.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:a9cdc4907d0e520d4e2275f4434a022838952499c2e5c06761cbee5a2734510b",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/security/security.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:5f2ffe40b5d57db600dde402252a56791412abc9860fba17ae66ea892e79da77",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/security/security.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:017ddf833beef458b62ac12ea07f846b1c09d2d5a28351f1281623356e095ec8",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/security/security.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:0655fbf09e6a37b6a1274c62d8bc0eed01def060528941619c316924f10cdeb6",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/security/security.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:8a4e9716944d5822238717dbdf2814189c7607361c58fd7745c7bfb391944159",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/security/trusted-types.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:6c296f9fe88a483a057d357c044bdcb8681c51706dcd977c547e0bcc69695bbf",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/security/trusted-types.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:ba1b707a577bebc774e214213af12ddde5b990453a7887c9a1115cc8e3fe63fd",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-atoms/component-specific-light-dark-theme.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:01b19940767d3a2c5c4a0e1e9a77fe0dcdfc3c6229c1d1c4b55b405076c3a96d",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-atoms/icons.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:818f1f1912afc615dd366241a3b2cfb4a90c8457e6bec466d61ba1e66c32761d",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-atoms/position-aware-tooltips.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:46c676bd1bbf214dc135b30067f69217d624a54fbf86e996f53d27c0e0540206",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-atoms/responsive-table.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:c5e8028b8d6bf2ad08ca2e54b43cf918c0e296abb545eba1ef141965ddb41185",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-atoms/single-line-overflow.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:1cbb989b820590fc179a6c3a37a8bb62180d17518e0133e1281d5d8140e20a83",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-atoms/viewport-aware-dropdowns.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:28ca5f92fc5db7dfb99d587cd37a6af0ddb488f6b13b5a5cd8fb211b7b9be62b",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-behaviors/drag-and-drop.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:75f1765e1827b1fcafea35560015875e17383e3ef5dade35bb836bbf231ec17b",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-behaviors/drag.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:118b4024439b1b84e077ae0d01d911a1cb05290da33b930abd364070fce238ae",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-behaviors/dynamic-sort.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:a4c933910407cf7c3a0d3a72f4a61d71e834c697371a8387b069d1a34aa010de",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-behaviors/motion.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:224861aa5e5bb68b0b8705d621c63b77195b34245fdf3f8f6bb2f3b0ccf0d8cd",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-behaviors/search-hidden-content.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:38c69875239d0be88bab6969c144ae7134629ac18e7c8c2dcc1f7415c8f425f5",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-behaviors/search-hidden-content.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:868c919af3ff499297ed8a586daaf3859109ab48a96a02467354aab5b66ce07a",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-behaviors/sortable-table.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:f41df53ec1bc4fb5b65e92808191736c8feb53aa977c7398cf92aa9a20fda3b6",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-behaviors/sortable-table.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:b0d780c7711ed5901e98f647d30c08b3d92813592bfa2ec0177e943145bf23be",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-behaviors/sortable-table.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:68b1a10314f5307507a774376d03118d60a2b9117c81194ec9b528f1e92eed31",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-behaviors/sortable-table.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:0778c827050297759ca410be3008197565561895b2414c6ef76b6565afee6691",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-behaviors/sortable-table.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:583d21b2b17045fdb1ed5bdc3366e34a46a65b81fc629a1edbb53077a67e3cb3",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-behaviors/spatial-navigation.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:2668da70188c12b3221b76ad6b8df7e52f9cc72c46594aa3b1d4a8941642fb6b",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-behaviors/spatial-navigation.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:932f069ce02f5eb98df552a6e09f30490a01b3878ee6400eb56336e49e91c3f0",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-behaviors/swipe-to-remove.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:19320cdb0bb0f047ed15b7fc709d01ac2b71d6d2dd1fd2dc9f4e876c0f4e2981",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-behaviors/swipe-to-reveal.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:f5c9d40ed08cb814bd78d8a25539283fbfab76d52fab085f1ec44c639b1ee6ce",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-behaviors/swipe-to-reveal.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:197d747be2b49aef6c77bacbcb8c008a664bd83efa2b43fef07dd09de2979a76",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/accordion.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:b6c743f62499ceab03db9a9ff259f4599091e78096d6a467d5e334c75b47a705",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/accordion.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:f1bf0a49de0c51982646b6a65bae1b1d8b7ccc6830aa56cf7d32b4c9d65d759f",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/accordion.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:7d3cb9329281206ff06c0dd6795ab004e741960f8e44229610230b6e6a67ead8",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/accordion.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:22e23c00a20b483d011b6a4f869e14a62edc97d3fb1d9e5c16ae2250c52fac82",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/accordion.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:28bf2e34fd1c8da931d79b6fb95387a6a5b79352dcbb7d4afd867f2a00fdc8b9",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/app-menus.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:2926beb17d940653420de8fd247feb52bf22a572f5e9f9241019d355389fbee1",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/breadcrumbs.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:4d9088ec0ef04344999dcecd8cfbdc151277b1510d3b1a2bdb8dd2baeb02054a",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/breadcrumbs.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:de19bc09cecbc9521a2e9da3c2ed27bd9368b35829f8c5d728f81255e537dcbe",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/breadcrumbs.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:34634e2e2e05439e1e548263cf822e8cd3c536f1972c0696d4608673d3809d97",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/breadcrumbs.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:d91ea94acf0de105513b358010322b827adc5ddc0832eac07099ece498d7c69d",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/breadcrumbs.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:732fd2475866999a8564dae06584e44d5f3978e186399a2c35fd0a50e56b781f",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/card.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:cf34b288e661e368c3ca6b7cca198dfbbfe107c96812283cbfd2b1a0dea1d823",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/card.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:3feec02719a7bb1cf5b0ac3fdb369c4cdf236ad6984828a221ac3d095c3f521f",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/carousel.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:c66d827495e36029f274b48a81c0898c68405d803361dcea21a40b846a1ea392",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/carousel.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:8f370db58c66d389735f08705664b4f52bb5f2a241c45c07a0155b1dd20ffb77",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/carousel.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:866ba6b2565af42bd6540da018d236ff03f687f987e8b15010a3b2b9612f0ec8",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/carousel.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:bda5d8a54470de66500b5a92034a70f95c1f56fc28e4ede130f02e4a7bec035f",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/context-menu.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:f55b3802160a35e173f1662c7aeb184169baced250a1d2d189cae4cb0ce3f9e8",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/copy-button.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:bdd13379aeba1c07c20f8304036c2255e7c4c1ec8cca5c2de6871ceef5aa26bd",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/dark-mode-toggle.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:f998e7071973c60ec567a9e55e529ee4a9873ae4b739bd5f8ad12b0fbb16f636",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/dark-mode-toggle.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:5a91d3091efa70f708056897c3ab518d2abe7acb47f7e0ac5b8e5229f6bd2c1c",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/dark-mode-toggle.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:fdca3a52bbdee99aa0acfaccf78e36e08c89e5eb3807773bc804356af602b943",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/dialog.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:1e44eb34353866c58dcf3df9954657f9d3b5052bf1699edbc89cd2d4a8afd39d",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/dialog.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:3aa5a8d853d1715f2d2540436f93783aa69725f4e911bf0cd9138992576d21da",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/dialog.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:ace94408766fae2f067d2218a36d6d1ab179963b8bc614ee2bcd610d7658d48c",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/dialog.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:77ace31b0d6308c529b1a3ad8093c0e3801359d18fb755d915f8948ade8e084a",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/hovercard.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:5bef859e86ce039e1e27b4e069274180bb74c391174c0158e268487a8e96e477",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/hovercard.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:5092b84a53aa681c81ff430a6ab2f8ec5055618a0472710cb6cc9440f5980c9a",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/menu.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:3cd1d2e3f693b242fcf8b9d851a1d9dee75fe0d16e755b54b9acd1b18ca41129",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/menu.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:27515512f0361cafd1b6b8fbeac274485a02e4626519420ab6753a54ff3f9ddb",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/menu.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:df60523952d8da7d439ef0de68626f557bf77b081052576eefd1fc1f98f40f44",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/menu.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:70470682e90a24480a8fd8390e7b6683c32b7ac2a9b3f52143f9f8c99a01bb50",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/navbar.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:33f8fa465698ae74b89a41bc428a117ad79a298caf26f03f8500c59379339262",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/navbar.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:78c9f85eb6d85816234ce58b5f176ef19c49dfd254bab54caa6b41208a38769e",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/navbar.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:44c4b3344978462779d2e56ae047fd95576394c204cad74aa6d25ca3152ee173",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/navbar.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:a4eb0ca415c28d1f05f0bd8eb5353d702232ae21a6e0798caf5b144fb06a1f44",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/navbar.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:a97a1ccc719edad7a6c5df21f23da5147cd42bab74d706c8cf0c3cddfdd7f217",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/navbar.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:aedf92de48b25901bd83a29a81040384f179911d399d1c6d60f73fc08f3f9826",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/navbar.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:45baf3724e41fb75f3dca3dbbe9c8b1621696579eaa09b7331b2ab9fad02b036",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/navigation-drawer.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:030070536465aada76a58f1c74cecbc16143ca5a476a5c7ffcf9741d88570913",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/progress-ring.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:dfaa2b8a5d2ff4957f9c8c9b1f2bac3ea7c564a03980b5d5bbc2bb3d032d01c7",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/progress.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:b1ff4accad3cf5ea30e00c82d56bc4988cdf0a690822f87f7034330be8ab88d3",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/progress.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:244e68940034031010ebd8449579bc6dc9d7a65aeca7769811a75f6ebd7e9848",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/skeleton.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:145835771841172f2ecd17ac3c30f207d7d78ad73eba73da526d1a63753027ef",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/spinner.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:d38f1e6b5edaff4e965bc13541e49612800e1dbf0561a03853cabe6db1a20656",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/tabs.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:7158611c78ba42d465977deb64e37fb2396d6324bef5deb02cc94ab68836bfc6",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/tabs.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:06d7e389ef3e21b2064192af5272973bfe15976b9215a6d9469dd67dadd75625",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/tabs.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:3342e8c69addbc856f9c2d3fe28d3cb159620fd9255f733c8094b2d6ddd2e5ca",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/tabs.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:016adff75b95ee6416ae8c38bd247a425f9126d5a2dd0fad86ddc16bcf83a8ff",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/tabs.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:a99ddb0aa690c226552e9ce9f0b68367c1526de5c71907dd92dc997a2449b77d",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/toolbar.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:e29d64970494196fc42d832798952f58e4053f6cf0a64bc9c6600e96a8b28940",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/toolbar.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:878819098c16b55953cbac46c45a863064ebaf2abae6d23416de9ccb61f6c59b",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/toolbar.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:da106257938a5e6b973b06b97fc1a877477605cf42658f9e777ee280b296aa40",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/toolbar.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:6c64240252875dcce3a0ffacf2d37fa53db22d0d27f4ade2750c128d1f832195",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/user-experience/content-first-noise-reduction.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:62c6311bd8ee63b13d748ce6ed471d431ed86457619a46b8ac89c473b313e70e",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/user-experience/content-first-noise-reduction.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:7ab9b472c052ad52b9b606c53d7a6b94389376d03ec19a4816c3d0ee0272fcb9",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/user-experience/content-first-noise-reduction.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:895856ccf63630144a8d89bc9ff15707739b23ae8ec94651abf275de913bcde6",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/user-experience/content-first-noise-reduction.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:109027e84ec92a4d22ffd1acb29ced7e8745df1909db3a4c44257ac92aa99d11",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/user-experience/form-factor-adaptation.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:9e31ba2910fcd00d5d7989fab6d8f7531ed04dddb954810bfede7a2c39a74d72",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/user-experience/form-factor-adaptation.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:6843df88da206773a0baf489bb3e402a71c779ca536ff99b4a887c0ef4ed16e6",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/user-experience/form-factor-adaptation.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:d5e8ff7ed3715dcf708452795ae261c2e17949e75866d01c670b641ed89c6f7b",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/user-experience/form-factor-adaptation.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:12df870e53b73338616ea5bc2967743c942105ad62fd77718c107c948596acbc",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/user-experience/form-factor-adaptation.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:91432b7889473935890a924adc019cd98493976259f548920c1f4e4cc0b3ef93",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/user-experience/form-factor-adaptation.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:1d732c62408cd0b2fc78d69e15e7f60927801c6387238a625c423996beae9033",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/user-experience/form-factor-adaptation.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:b5fd543802ad37887148cf9689e000dd11f3bfdf75c7a9d819ac07d7917f0d79",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/user-experience/natural-interactions.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:9032ce0606a6649314e569e04ec89237bc7d6aa22e893145a790a96f5b658b84",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/user-experience/natural-interactions.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:95057310c67b91ee18e563200ee84c5917c0c14cced7375aa10d86a69836d827",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/user-experience/natural-interactions.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:4a1b806155deb6c8a8ac3f7b0885a10dda1f7f9e30054f92cb7fee70729fa29d",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/user-experience/natural-interactions.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:646712ba48731ba0e3ddeccff17501b9fa8f57a92f22d6045918b5cb851705ae",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/user-experience/natural-interactions.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:9bb0cd9a7afd299f1acff0e06ecfa8a548e9f175ff99fb849fbb71c56e0a551c",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/user-experience/natural-interactions.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:3ad54d6fd05bf01415536d85d3162b315671490ad59207bf2d1fcaf7306c8368",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/user-experience/natural-interactions.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:04a2d79087d72887e4a95d0c9a7c2992f09b8115ba934bf702a04b64ec2ab4ad",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/visual-design/browser-ui-theming.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:6e9aee1df7029f7fa18966168c7f1b4af1c4f14e0441ff0b19750aa322af4de4",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/visual-design/color.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:6578aba781fe8126b73fa59aaf0104841a83333826a4c55631f37f55ab258af9",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/visual-design/custom-text-decorations.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:7aeeb7de217ab4427e22ca38ea9dddab2820262c6f46bedbe52cb0961bd883cd",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/visual-design/dark-mode.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:ff0242a9903c49c6df6b143e7ab7d77deb0aff1d363f309428bb3a3db1bf6cfb",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/visual-design/dark-mode.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:93ee434b91e3f4233c050b37a7f149e601562e2de54c6a49617e57124b5ac69c",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/visual-design/element-shape.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:aed4d17118b7a0a7922c5ab0e13ef46eb6f0ff32b8f455502c20e33dfe410189",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/visual-design/equal-width-text-lines.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:1863655de5ace3e104b15935539e4dd48bb5f42d7dadf1cde6441428d3a8aea6",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/visual-design/equal-width-text-lines.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:e2eb8742b225de9d3ef856382e209c05eb52d3f9a424427f7a3da0c974aaa36f",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/visual-design/teaser.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:30188110620d3b371345767cca49f401a0b8c3cebbef944124b33f17957d1963",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/visual-design/teaser.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:4b338d44dd3b8532391f21f296499cb1c5c20b9fd8dc3cd3b642b4f7deeeecdb",
+      "rule_id": "RP1",
+      "file": "upstream/chrome-modern-web-a11y/guides/visual-design/visual-effects.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:d7b2d761e4ca6254c0c6b41303895a0c5a0a9e35cf5399a84b805890ef6dae32",
+      "rule_id": "AS1",
+      "file": "upstream/openai-agent-cli-patterns/SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:2ffe538311c970ae07255fb57899de9ada624661a840760368875aaa49a2987f",
+      "rule_id": "AR2",
+      "file": "upstream/chrome-modern-web-a11y/guides/wasm/cpp-on-the-web.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:073d42469100e9d3bf6ad4fca165c891a16db8dff00b3d888b6683919db95648",
+      "rule_id": "AR3",
+      "file": "upstream/chrome-modern-web-a11y/guides/webmcp/webmcp.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:356a2eab12fd0064bd0e5cca8212918704b45277d0d6c07f4c0e785c03e2258a",
+      "rule_id": "E1",
+      "file": "upstream/chrome-modern-web-a11y/guides/js/js.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:cbf278a3a2de8a79bae00fb8c9d8bd3fc9d2a8654a4e22cb71c5d2124357f7c6",
+      "rule_id": "E1",
+      "file": "upstream/chrome-modern-web-a11y/guides/security/restrict-outbound-connections.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:e71c5f4faa7ba48ff3888aa31068e5c7e9d9d03cf675c321baa14afcea3b6516",
+      "rule_id": "E1",
+      "file": "upstream/chrome-modern-web-a11y/guides/security/restrict-outbound-connections.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:ac4a98fef905575e956b79038e6b0d6be22e29b0c057d0b4771897123ba483f0",
+      "rule_id": "EA2",
+      "file": "references/cli-ergonomics-and-dx.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:f40e2c58ecaf6333ccc86f2ee6a54b4932e4def8bb72c6ed845c6714486720d8",
+      "rule_id": "EA2",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-behaviors/search-hidden-content.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:83488d3f97d7a36ca02563b99e039636ed5ba343ad0de36addb9470a88497131",
+      "rule_id": "EA2",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-behaviors/swipe-to-remove.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:2998fe3a89dd2b43161055a8b01ebce965f467abec9ff7c5c4cbacc4739fd1ab",
+      "rule_id": "EA2",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/toolbar.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:2557641c56ec47a9bfa0b34ed24970b9dc61672201880d93b03444cc12151ab5",
+      "rule_id": "EA2",
+      "file": "upstream/clig-dev-guidelines/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:20e6ff5bc1116e6cc63fa6269201c18e92c324b0e7e52867dd34e9c6515a9d2f",
+      "rule_id": "EA2",
+      "file": "upstream/clig-dev-guidelines/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:e7e4cbcd400c3c87a816ef1be9420b57d500b86e6db4e798a1d6d8f60d8c1d51",
+      "rule_id": "EA2",
+      "file": "upstream/clig-dev-guidelines/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:3c48930c2c65cd20c3f70103f8fb245c18cb4410e1532e6c5b3cbb4f5781d682",
+      "rule_id": "EA3",
+      "file": "upstream/w3c-wcag22/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:b2b28ac5fb39ede66c08c2b0c1dbeadfdfaf9e4b3895a67a6175be1f2b93ee6a",
+      "rule_id": "EA3",
+      "file": "upstream/w3c-wcag22/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:cdfdb85fc90fbd8e90b027b811e1d00ff3b326bc218618371af2eec42f7a0cf4",
+      "rule_id": "EA3",
+      "file": "upstream/w3c-wcag22/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:0f9b3189d9522a4705896a0e36dd815bbe7b7fe6f5ef1ceb4360715b48c10229",
+      "rule_id": "MP3",
+      "file": "upstream/chrome-modern-web-a11y/guides/css/calculate-with-intrinsic-sizes.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:d5db3179d655ee61d149af34007d92c4fad4dc46c34b6b99e3181cbd21481e64",
+      "rule_id": "MP2",
+      "file": "upstream/chrome-modern-web-a11y/guides/forms/autofill-sign-in-form.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:627cd298c8056af9861ff83ec4a2f408167014bf7c0993609fed13d0f22c5e66",
+      "rule_id": "MP2",
+      "file": "upstream/chrome-modern-web-a11y/guides/forms/autofill-sign-in-form.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:3b623226e929c2c819b18d5c4e76c380744eb9947fea6d48793e465c2f3b8605",
+      "rule_id": "MP2",
+      "file": "upstream/chrome-modern-web-a11y/guides/forms/autofill-sign-up-form.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:57fdf86abf102b5b626ecbbeb07a355837a514a4f9c670aace244bc136c003e1",
+      "rule_id": "MP2",
+      "file": "upstream/chrome-modern-web-a11y/guides/forms/autofill-sign-up-form.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:4ef8594ab163490e0537c782829e4a15cdf2b7cf4ab73b358eebdff3a40d7f51",
+      "rule_id": "OH3",
+      "file": "upstream/chrome-modern-web-a11y/guides/ui-components/navbar.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:db7eb92f9a4be8049559ef978c300d7b0ae8efcb1ee01c3674ac09b4f19f3ac4",
+      "rule_id": "PE3",
+      "file": "upstream/clig-dev-guidelines/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:deef179646622bd8bc1e244888cc58871b96f5f96b64167573f31f0fda6f2ad2",
+      "rule_id": "PE3",
+      "file": "upstream/clig-dev-guidelines/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:2a3100047b9f7698f68f0db069dbbcf48960bd7d534881e2e332cf9b976b5a82",
+      "rule_id": "PE3",
+      "file": "upstream/clig-dev-guidelines/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:d3b71f8000508f6831a549a35fa852c861dbcc0722e86958f32792230896958b",
+      "rule_id": "PE3",
+      "file": "upstream/clig-dev-guidelines/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:fd986cbe377b10c6e7a2485b185ddf288f97da4587d64c9c54a5037ac918823d",
+      "rule_id": "PE3",
+      "file": "upstream/clig-dev-guidelines/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:7daa51995f981dde45545fe86dd0f66fcad43a8d73bf460dcf445b61cead8333",
+      "rule_id": "PE3",
+      "file": "upstream/clig-dev-guidelines/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:4c4bb626b445e67db1c3080187d6b5f8b57fed5b985d0b06ed41929024fd3928",
+      "rule_id": "PE3",
+      "file": "upstream/clig-dev-guidelines/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:0d776c899fda2abfba9f22b92ce6269ad783c1cce0ce9110c71627a00256a840",
+      "rule_id": "PE3",
+      "file": "upstream/clig-dev-guidelines/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:97a4aca27af26a9ef212eb3053b11f88ad6a08bdd5cb8f28cd48e123e4e7d927",
+      "rule_id": "P2",
+      "file": "references/bundled/addy-web-a11y/references/A11Y-PATTERNS.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:d34be369d1a94f661e6373d2b2cbacec64829cce7a8ebac4af93dda419c89dea",
+      "rule_id": "P2",
+      "file": "upstream/addy-web-a11y/references/A11Y-PATTERNS.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    },
+    {
+      "hash": "sha256:1358cd000bf38dc348d1477d305f33f3955807fabdfcf180e0600251065d9d11",
+      "rule_id": "AE1",
+      "file": "SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled accessibility and CLI docs."
+    }
+  ]
+}

@@ -1,0 +1,583 @@
+{
+  "version": 2,
+  "scanner_version": "2.14.0",
+  "rules": [],
+  "fingerprints": [
+    {
+      "hash": "sha256:275cc280e67321b16eb53348e66c757b512a18b50b22eaeb03b8cf949b1f055b",
+      "rule_id": "LP3",
+      "file": "SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:0fc883a49643487fe968b0254d86f0f2749008a0d4dd58c5c4f044d7180b07a4",
+      "rule_id": "AR2",
+      "file": "references/bundled/tob-sharp-edges-core/GUIDE.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:fe9985f54e66c3afea9cfcac5126c70cce8d3b83c6fed186ef4474c6d3c92635",
+      "rule_id": "AR2",
+      "file": "upstream/tob-sharp-edges-core/SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:23b029f7f7a958b9eb775fae0a8c35035cf2d1dc126ad8ce3c616f69372240a6",
+      "rule_id": "E1",
+      "file": "upstream/rfc-9457-problem-details/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:7414fc05e3bc19d399de6dda8ac2745a8e70ab42de85aaf9b6a44a9f0eb034ef",
+      "rule_id": "E1",
+      "file": "upstream/rfc-9457-problem-details/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:613b16c899a72c037e66e3b076465d61f308cdf2ae563ac87bb58b962a32a847",
+      "rule_id": "EA2",
+      "file": "references/bundled/tob-sharp-edges-core/GUIDE.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:05da9be284a465004af7672af53e22a068d5939752a7ffd9e4f6c0d7ae7c314a",
+      "rule_id": "EA4",
+      "file": "references/bundled/tob-sharp-edges-core/GUIDE.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:5547626f2f210cd48f2b3000e4781d98825cfc85febe58f7d359301af6efc254",
+      "rule_id": "EA2",
+      "file": "references/bundled/tob-sharp-edges-core/references/config-patterns.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:823f8caddcd5d48b5baa0ee0416c137db62a1ed2d011990da19ed9b2a7bd5645",
+      "rule_id": "EA4",
+      "file": "references/bundled/tob-sharp-edges-core/references/config-patterns.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:37ac35418cfa0f36f6dbb117fbffc10b8efeb05cf2dd950ef2ebf645343682fa",
+      "rule_id": "EA3",
+      "file": "upstream/rfc-9110-http-semantics/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:3acd5ea1e1b04e05797f2f650e1e1797560e0f518cb74386dd0e792fad48336b",
+      "rule_id": "EA3",
+      "file": "upstream/rfc-9110-http-semantics/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:121fce9d36f86537a6ee01baae28e352b9b50bebdb94ed5574e172216bd9754a",
+      "rule_id": "EA3",
+      "file": "upstream/rfc-9110-http-semantics/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:9bd600be6c1f792a623f7adb96e34c366ee670b68f6c605fa0fbd186922124bf",
+      "rule_id": "EA3",
+      "file": "upstream/rfc-9110-http-semantics/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:9c9b4b98a8d7225393e94160a0ba9c0fce138e1e5fc7cdcfdb4a828b44ddf4fb",
+      "rule_id": "EA3",
+      "file": "upstream/rfc-9110-http-semantics/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:a90eb24b371a2d7ff08957c8c548fb280be9f3879877bfec74cf2033ad18cb04",
+      "rule_id": "EA3",
+      "file": "upstream/rfc-9110-http-semantics/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:1032134d35599778a04b5242dda5510cf2b3ade22bb7d633b6ca12221495753a",
+      "rule_id": "EA3",
+      "file": "upstream/rfc-9110-http-semantics/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:33af3e804057e7ba995814357241e98edbb6c9886c465b65302f4a35db70c0f4",
+      "rule_id": "EA3",
+      "file": "upstream/rfc-9110-http-semantics/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:4660108c8e724b6505bd79b8d246c0e5547a34a0b615b824c57989d6e39f5c7f",
+      "rule_id": "EA3",
+      "file": "upstream/rfc-9110-http-semantics/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:d002ffe92c131edb83b589a560d1c133a0380f4c878fcf1d9d5353b2f44e0360",
+      "rule_id": "EA3",
+      "file": "upstream/rfc-9110-http-semantics/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:594a8bbd8ac80d3783782b44bfff00b4f0b92ac3c33b59fc3f6f37494ee280b0",
+      "rule_id": "EA4",
+      "file": "upstream/rfc-9110-http-semantics/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:d091f834f4a1b85484addf8e4fddc62a583004ecd4fb7997b81705d0988345c3",
+      "rule_id": "EA3",
+      "file": "upstream/rfc-9110-http-semantics/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:447bd1a8562f8ca0f16bb9c610cd19cc57fabb29c96ef01eee64bd48546b23f3",
+      "rule_id": "EA3",
+      "file": "upstream/rfc-9110-http-semantics/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:e9a99bbc0d8eba4a2264d33921fe8c3534febd3e0d2c8f68f9d42a72c7205d1a",
+      "rule_id": "EA3",
+      "file": "upstream/rfc-9110-http-semantics/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:f894d3737b89f786f4c7fb6d8d4b0f5b28b0ce0e1f424a00c9a829e5e7c4c1aa",
+      "rule_id": "EA3",
+      "file": "upstream/rfc-9110-http-semantics/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:2ae62c6d92bb9e5f8a415d81f68349691e982251ae66c65916f92b9bd5575a43",
+      "rule_id": "EA3",
+      "file": "upstream/rfc-9110-http-semantics/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:df5ac8b0f8631d21080b56a83a21e484520bf79bbd550d634563bcbc3dd7c98c",
+      "rule_id": "EA3",
+      "file": "upstream/rfc-9110-http-semantics/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:05b55a6b77779dd3460fe8a22160107c5bac5bafbd8769756d01761d6b183ce9",
+      "rule_id": "EA3",
+      "file": "upstream/rfc-9110-http-semantics/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:062e3a0a70aaad512e1be6cb3e3fc3f26efab1bf553ae2bf752b08650a102779",
+      "rule_id": "EA3",
+      "file": "upstream/rfc-9110-http-semantics/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:2b5d341a475f134e567878626f6384b48b9bf55624161e51e29ba506185beeec",
+      "rule_id": "EA3",
+      "file": "upstream/rfc-9110-http-semantics/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:cb576513c91551d403d28746cccc2198e16473378dc47f10a83f60c30f17d328",
+      "rule_id": "EA2",
+      "file": "upstream/tob-sharp-edges-core/SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:5f93b5d4d07e264c3aabd9047a08d5c6b7f757ab4440707ccee78c9e82b2e8e8",
+      "rule_id": "EA4",
+      "file": "upstream/tob-sharp-edges-core/SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:8e7930ed9e080cef5082a2a735aafc889d302d0da4671e04d32ca774d9507d52",
+      "rule_id": "EA2",
+      "file": "upstream/tob-sharp-edges-core/references/config-patterns.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:e0b384017624ac22f35d184f2a175944f2c8d88c3f0d6609bd3a22bc9fdcf7b9",
+      "rule_id": "EA4",
+      "file": "upstream/tob-sharp-edges-core/references/config-patterns.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:c5c6317bec27102cefd32470f7b5ad0e4eb6f3693ffb6780788bae309327b8b5",
+      "rule_id": "EA3",
+      "file": "upstream/tob-sharp-edges-core/references/language-specific.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:b65e6330bbfbcb561fe8bb847f6c3aceb3295177abc3776d2cf620a62d9bfcbe",
+      "rule_id": "MP2",
+      "file": "upstream/tob-sharp-edges-core/references/lang-ruby.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:2b4b9d16ae2c83299186e762e559d7bf93e1aff638d293df7a6bffc96128d634",
+      "rule_id": "PE3",
+      "file": "references/bundled/tob-sharp-edges-core/references/config-patterns.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:c086937b81d61f8dec50e2e0e95d80377b9eb4cd2b9f71c406ad7f24f9cd9c49",
+      "rule_id": "PE3",
+      "file": "references/bundled/tob-sharp-edges-core/references/config-patterns.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:2814c377d5718edd567806a2834ab035f13941e459a629ded729bb1f08d26e40",
+      "rule_id": "PE3",
+      "file": "references/bundled/tob-sharp-edges-core/references/config-patterns.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:90c41bd39e5271adf995d0e60b8cecf37efa93b9302665f9f0f6aed2ea55feb3",
+      "rule_id": "PE3",
+      "file": "references/bundled/tob-sharp-edges-core/references/config-patterns.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:5bb9a7bca69d7875deae5e9a43e591353623d72bb94590e1f9aef2afda3a8717",
+      "rule_id": "PE3",
+      "file": "upstream/tob-sharp-edges-core/references/config-patterns.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:fdce898f692c5400fcaf8ddacf4621614be820c41759a1fb3cff020ac119f0d8",
+      "rule_id": "PE3",
+      "file": "upstream/tob-sharp-edges-core/references/config-patterns.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:d420fca7c2d1305381e493e73d0a212152eb336b05927f53236e8998d0a3fe83",
+      "rule_id": "PE3",
+      "file": "upstream/tob-sharp-edges-core/references/config-patterns.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:bdbcd08ccf64fc8421999bfde81c56efd295f9e56ee839ddfce358bf30c8cba9",
+      "rule_id": "PE3",
+      "file": "upstream/tob-sharp-edges-core/references/config-patterns.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:eb9a9e9f93c62ff998f89c0679350164d30014c96840f008a063b66b3870d054",
+      "rule_id": "PE3",
+      "file": "upstream/tob-sharp-edges-core/references/lang-java.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:f4d62414b86df7b0c50178510cb247353dfb70fbc0f54493c7393d3959cb54bb",
+      "rule_id": "PE3",
+      "file": "upstream/tob-sharp-edges-core/references/lang-php.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:c11d3e9bfb038591e1b1cc75a72bfa6c2ed51fd10d28a8f8478004a0625de1c5",
+      "rule_id": "PE3",
+      "file": "upstream/tob-sharp-edges-core/references/lang-ruby.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:d254aa881304342cf9d21d6f9d56d03e2d02dbd061d0118606dd4a587ba18088",
+      "rule_id": "P1",
+      "file": "references/bundled/tob-sharp-edges-core/GUIDE.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:66b9b3bece487aad2e1a6142a82cb7696bbddcbeddfa4f0a658c6296e36a54c7",
+      "rule_id": "P1",
+      "file": "references/bundled/tob-sharp-edges-core/GUIDE.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:480f14fda9ff42b83a217b1757968510bf679213402adc13e5e79627a5d8d8ab",
+      "rule_id": "P1",
+      "file": "upstream/rfc-9110-http-semantics/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:be31820f3843d783a5edcfcd3ced19f5fb8542ebc60be83ebb1eb40a089666cc",
+      "rule_id": "P1",
+      "file": "upstream/tob-sharp-edges-core/SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:f3d8c52809aab24633395851be40ed29537fa6297dfa560142eeed2ebdbc17cc",
+      "rule_id": "P1",
+      "file": "upstream/tob-sharp-edges-core/SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:60c8db3c2ddd33e52162aac1236fe15b03114b59d4b7b79a25355f424995690a",
+      "rule_id": "RA1",
+      "file": "references/bundled/tob-sharp-edges-core/GUIDE.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:a0971c72a76e5b0a2b51722317714215e92752cb640db76f495329ed61f37577",
+      "rule_id": "RA1",
+      "file": "upstream/tob-sharp-edges-core/SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:72c7acf652078ac92b3e5f2811dba164fc97cb27704279716363ec36082ae17f",
+      "rule_id": "TM3",
+      "file": "references/bundled/tob-sharp-edges-core/GUIDE.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:eb13726aaf4697c57ecf2bf07c8003b1e340d639f666208db8324166d1874457",
+      "rule_id": "TM1",
+      "file": "references/bundled/tob-sharp-edges-core/references/case-studies.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:0b62987b5f1aa56363b23603ff5d0eb8086b5d10a7c750412c0f95ac79598ecf",
+      "rule_id": "TM1",
+      "file": "references/bundled/tob-sharp-edges-core/references/case-studies.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:1debf3012b7e87bee66db67faaf62113048265999efe5e11f426b6fa5f13505f",
+      "rule_id": "TM1",
+      "file": "references/bundled/tob-sharp-edges-core/references/case-studies.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:e286253be4e7e5d2e665596d5d5502d1d989fb4d20a1d2ef1297ab546c77a1ed",
+      "rule_id": "TM1",
+      "file": "references/bundled/tob-sharp-edges-core/references/case-studies.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:755d07cedf4f8bede4ee35609a68288338288b0c8c826b2dea212bc436fc242a",
+      "rule_id": "TM3",
+      "file": "references/bundled/tob-sharp-edges-core/references/case-studies.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:41e24be282eade14f90be01ed2ab28107d64aad61b213237eef01b9dbf6f9f97",
+      "rule_id": "TM1",
+      "file": "references/bundled/tob-sharp-edges-core/references/config-patterns.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:1ef30a8d9190732f6a7db58bdec20c7c3f1d22fd82cb2681332150d359e34b38",
+      "rule_id": "TM1",
+      "file": "references/bundled/tob-sharp-edges-core/references/config-patterns.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:6bf937a51687ff56665e3b6b4bf3858541532f4a1de5ce2c8407972e08f3d23b",
+      "rule_id": "TM1",
+      "file": "references/bundled/tob-sharp-edges-core/references/config-patterns.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:cbc5c4d9d008ee74e6f2639616f11559d73998b45fe898deef350353a5bbfdc3",
+      "rule_id": "TM2",
+      "file": "references/bundled/tob-sharp-edges-core/references/config-patterns.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:61038d7a0c5494b87039e44f855324057d95e9f1e02baa9ce0ecc17ed7136c3e",
+      "rule_id": "TM3",
+      "file": "references/bundled/tob-sharp-edges-core/references/config-patterns.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:6d46663a44bf798a3cd4bcfc3bd7e2d9a22be11653cb7650a8cdc2820af9d49f",
+      "rule_id": "TM3",
+      "file": "references/bundled/tob-sharp-edges-core/references/config-patterns.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:6a3b7f18a9729a39129514b3fe823ed6f8b998b412daa24fcaa40fa19e451253",
+      "rule_id": "TM3",
+      "file": "references/bundled/tob-sharp-edges-core/references/config-patterns.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:0c88ed2b7af634269f98d3da123f5239ae491c6c64d762698a8fab11f6f13525",
+      "rule_id": "TM3",
+      "file": "upstream/tob-sharp-edges-core/SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:b2546a9c0d5e1f948d5616cb1f41655dec7a624fdddfc95131a99c3c852f9f14",
+      "rule_id": "TM1",
+      "file": "upstream/tob-sharp-edges-core/references/case-studies.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:d2f615ba88f1e395e7f8be3a66979cafdfbc4a466a1b48743d162b0b8735928a",
+      "rule_id": "TM1",
+      "file": "upstream/tob-sharp-edges-core/references/case-studies.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:ba201a035045fe307b0a2849ef3dc028b4cfbe12ddab233ae0829241f078faef",
+      "rule_id": "TM1",
+      "file": "upstream/tob-sharp-edges-core/references/case-studies.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:1ff9d9d3540a4742f394ca2d4890306f13a4d0214a6019dc0c64b7c5450bb336",
+      "rule_id": "TM1",
+      "file": "upstream/tob-sharp-edges-core/references/case-studies.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:ac2cc9aad0cf984a0a5a10416e2352241064e90e7d00226543d81f819732016f",
+      "rule_id": "TM3",
+      "file": "upstream/tob-sharp-edges-core/references/case-studies.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:f26a1110ae8f8ed7eb9128ca4fe2dadb6cb791752ff64df33a0c84825dc58e07",
+      "rule_id": "TM1",
+      "file": "upstream/tob-sharp-edges-core/references/config-patterns.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:838688dee9d187f6c704fa2a6da0214632b16bd0b468416d03646dac79d945df",
+      "rule_id": "TM1",
+      "file": "upstream/tob-sharp-edges-core/references/config-patterns.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:b0315d65c51280854c3925c8e6eac6ddd32b069e825bc6bd0dda74d7e00f3f8f",
+      "rule_id": "TM1",
+      "file": "upstream/tob-sharp-edges-core/references/config-patterns.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:0d3bbacf5fad4ed0e1abf7293471f08925aa2d849ab4904f20da860d51e93f11",
+      "rule_id": "TM2",
+      "file": "upstream/tob-sharp-edges-core/references/config-patterns.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:c2cc1b02cba115bc4494b44c92292e01350af1f29954b783e35c31682e33fbc1",
+      "rule_id": "TM3",
+      "file": "upstream/tob-sharp-edges-core/references/config-patterns.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:acbf6a90ac2be72d30daeab38fdf22101bc4bb183bb4195f2e7afda32bc2d5f7",
+      "rule_id": "TM3",
+      "file": "upstream/tob-sharp-edges-core/references/config-patterns.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:1c63dd0f2549474a76509d7993d6f3f5b1957893af70f9dd5b72ec0132d2a1f9",
+      "rule_id": "TM3",
+      "file": "upstream/tob-sharp-edges-core/references/config-patterns.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:85fa29d3e735ca894996a4a70f8aa76a0154c9114e5c050fbcac9b4da09d9199",
+      "rule_id": "TM1",
+      "file": "upstream/tob-sharp-edges-core/references/lang-php.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:8ce8df089ed3230f74fb9c9e005e63cfb0a347c641b9820ea8bf2905a5d2f65d",
+      "rule_id": "TM2",
+      "file": "upstream/tob-sharp-edges-core/references/lang-php.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:ec1975cd75cad6943a037c4014c2c27575e40fb7ec6f6348393d4f7acace0ba0",
+      "rule_id": "TM1",
+      "file": "upstream/tob-sharp-edges-core/references/lang-python.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:cf7b6306efaead9ebcb03a9595dc3a80e469e04f91c76a43d5ee21cbd41b68b4",
+      "rule_id": "TM1",
+      "file": "upstream/tob-sharp-edges-core/references/lang-python.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:5dcb519f30eed5bc9f53c78242fd6f91709d6a6cf6ebf0208cf4df8ac2f00f88",
+      "rule_id": "TM1",
+      "file": "upstream/tob-sharp-edges-core/references/lang-python.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:edb7b18fd363e29fefe2c18ef26d0be97a5ff97842b89b34fcfbe27e75b30ea3",
+      "rule_id": "TM1",
+      "file": "upstream/tob-sharp-edges-core/references/lang-python.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:3416c12a829e870e2f0bd4a06efe3536df80014937d813f44e09fee5aa768482",
+      "rule_id": "TM2",
+      "file": "upstream/tob-sharp-edges-core/references/lang-python.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:822e4bd3600d4b6d08f81446ab16bcfce406a46bafd1770b8015176f3d83bf97",
+      "rule_id": "TM1",
+      "file": "upstream/tob-sharp-edges-core/references/lang-ruby.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:4306509afc66826f8ec1b07b12784e344eae2937408d0f051d0cf80d7f8d660c",
+      "rule_id": "TM1",
+      "file": "upstream/tob-sharp-edges-core/references/lang-ruby.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:78f422e58aab0e0c35b8fff833a8d3242cc3a1f01f3224bf393751a1ca40d806",
+      "rule_id": "TM1",
+      "file": "upstream/tob-sharp-edges-core/references/lang-ruby.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:6306d10f80c6541601d952af9a4746dec834f8342c2aff41524faf34e2f8157d",
+      "rule_id": "TM2",
+      "file": "upstream/tob-sharp-edges-core/references/lang-ruby.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:80af7449f51e3143a83050f3874e445c6d62a629f83193146d3494ccfb5a981c",
+      "rule_id": "YR4",
+      "file": "references/bundled/tob-sharp-edges-core/GUIDE.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:22b35b97f7cde1871fa77f9ea8cff54c3873319808214ef0520c546e13952be7",
+      "rule_id": "YR4",
+      "file": "upstream/rfc-9110-http-semantics/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:4f6ea502c8ef18a859d22040f5e47714d54f090b37a24a788f24fc5b60185795",
+      "rule_id": "YR4",
+      "file": "upstream/tob-sharp-edges-core/SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:a940ae8d3ff6a9ef3f978f02fe81ba322154c0765f2bf9d1a56ecdb58f267f08",
+      "rule_id": "YR1",
+      "file": "upstream/tob-sharp-edges-core/references/lang-php.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:859b261c32329055b1a65ea7428f43c167f33feafd57ca4d5cace01c5bd78af7",
+      "rule_id": "YR2",
+      "file": "upstream/tob-sharp-edges-core/references/lang-php.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    },
+    {
+      "hash": "sha256:65b601005eed8a11530544c71663c37e8fea463cb0f744136473ac882649a0b6",
+      "rule_id": "AE1",
+      "file": "SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'api-interface-contracts'."
+    }
+  ]
+}

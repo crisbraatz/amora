@@ -1,0 +1,359 @@
+{
+  "schema_version": "1.0",
+  "generator": "skill-architect",
+  "skill_name": "release-delivery-engineering",
+  "description": "Forge-agnostic release readiness covering EditorConfig and lint-as-error repo hygiene, SemVer 2.0.0 LTS/STS discipline, licensing, and SLSA reproducible build integrity.",
+  "created_at": "2027-01-02T20:03:41Z",
+  "updated_at": "2027-01-02T20:03:50Z",
+  "coverage_areas": [
+    {
+      "id": "launch-and-dod-readiness",
+      "title": "Shipping and Launch Readiness",
+      "status": "covered",
+      "source_ids": [
+        "addy-shipping-launch"
+      ],
+      "active_modules": [
+        "references/bundled/addy-shipping-launch/GUIDE.md"
+      ]
+    },
+    {
+      "id": "licensing-and-public-readiness",
+      "title": "Open-Source Licensing Reference",
+      "status": "covered",
+      "source_ids": [
+        "tob-licensing-guide"
+      ],
+      "active_modules": [
+        "references/bundled/tob-licensing-guide/references/licensing.md"
+      ]
+    },
+    {
+      "id": "editorconfig-and-lint-gates",
+      "title": "EditorConfig and Zero-Warning Repo Hygiene",
+      "status": "covered",
+      "source_ids": [
+        "editorconfig-spec"
+      ],
+      "active_modules": [
+        "references/editorconfig-and-lint-gates.md"
+      ]
+    },
+    {
+      "id": "semantic-versioning-and-lts",
+      "title": "Semantic Versioning 2.0.0 and Stable Release Policy",
+      "status": "covered",
+      "source_ids": [
+        "semver-spec"
+      ],
+      "active_modules": [
+        "references/semantic-versioning-and-lts.md"
+      ]
+    },
+    {
+      "id": "reproducible-builds-and-integrity",
+      "title": "SLSA Reproducible Builds and Integrity",
+      "status": "covered",
+      "source_ids": [
+        "slsa-spec"
+      ],
+      "active_modules": [
+        "references/reproducible-builds-and-integrity.md"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "addy-shipping-launch",
+      "kind": "skill",
+      "title": "Shipping and Launch Readiness",
+      "criterion": 3,
+      "authority": {
+        "organization": "Anthropic (formerly Google Chrome Engineering)",
+        "author": "Addy Osmani",
+        "role": "Distinguished Engineering Leader & Author"
+      },
+      "proof": [
+        {
+          "type": "affiliation",
+          "url": "https://addyosmani.com/about/",
+          "summary": "Official biography confirming Addy Osmani's engineering leadership at Google Chrome and Anthropic relevant to production release readiness and Definition of Done checklists."
+        },
+        {
+          "type": "distinction",
+          "url": "https://github.com/addyosmani",
+          "summary": "Published author and creator of widely adopted open-source engineering standards and agent skills covering production release readiness and Definition of Done checklists."
+        }
+      ],
+      "canonical_urls": [
+        "https://github.com/addyosmani/agent-skills/tree/main/skills/shipping-and-launch"
+      ],
+      "snapshot_path": "upstream/addy-shipping-launch",
+      "snapshot_format": "verbatim_tree",
+      "retrieved_at": "2027-01-02T20:03:44Z",
+      "covered_areas": [
+        "launch-and-dod-readiness"
+      ],
+      "active_modules": [
+        "references/bundled/addy-shipping-launch/GUIDE.md"
+      ],
+      "files": {
+        "SKILL.md": {
+          "sha256": "ba569d7e9252c3c946794fd310dff3adc5361ba16e8062a03a8ae73a9fe84b08",
+          "bytes": 11721
+        },
+        "references/shared/accessibility-checklist.md": {
+          "sha256": "290870b5d6b00d4e359c28c0fb98ea5ac625cd651bde3cbe276d61a39e69d743",
+          "bytes": 5569
+        },
+        "references/shared/definition-of-done.md": {
+          "sha256": "d1c75d2ae65d2c7a9cd01f93fa8de63e00e75f2fe5d08be224d576157054dcee",
+          "bytes": 3798
+        },
+        "references/shared/performance-checklist.md": {
+          "sha256": "ce946457d4a502846e781a2747cf6af50bcc79b1957a66dc024f50557e8982e1",
+          "bytes": 13292
+        },
+        "references/shared/security-checklist.md": {
+          "sha256": "f3b3c226fad0c11df5c2e4f658c045064954ced9b5dca460ea92a0c33babf8d0",
+          "bytes": 15224
+        }
+      },
+      "source_ref": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "license": "MIT",
+      "usage_mode": "full_as_is",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "editorconfig-spec",
+      "kind": "official_documentation",
+      "title": "EditorConfig Specification",
+      "criterion": 4,
+      "authority": {
+        "organization": "EditorConfig Organization",
+        "author": null,
+        "role": "Official Specification Maintainer"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://editorconfig.org/",
+          "summary": "Official EditorConfig specification for cross-editor UTF-8 charset, indentation, and line-ending consistency."
+        }
+      ],
+      "canonical_urls": [
+        "https://editorconfig.org/"
+      ],
+      "snapshot_path": "upstream/editorconfig-spec",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T20:03:47Z",
+      "covered_areas": [
+        "editorconfig-and-lint-gates"
+      ],
+      "active_modules": [
+        "references/editorconfig-and-lint-gates.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "379f2166bd0d5a1e8e7d63cb18fc3e79e377b413e04f798bbed588318232d3fc",
+          "bytes": 8813
+        }
+      },
+      "source_ref": "\"6b2d65f9-6c55\"",
+      "license": "BSD-2-Clause",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "semver-spec",
+      "kind": "official_documentation",
+      "title": "Semantic Versioning 2.0.0 Specification",
+      "criterion": 4,
+      "authority": {
+        "organization": "SemVer",
+        "author": "Tom Preston-Werner",
+        "role": "Specification Creator"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://semver.org/",
+          "summary": "Normative SemVer 2.0.0 specification defining major/minor/patch compatibility and pre-release identifiers."
+        }
+      ],
+      "canonical_urls": [
+        "https://semver.org/"
+      ],
+      "snapshot_path": "upstream/semver-spec",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T20:03:49Z",
+      "covered_areas": [
+        "semantic-versioning-and-lts"
+      ],
+      "active_modules": [
+        "references/semantic-versioning-and-lts.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "ba980af9fe2c06f7d4180413761a747cda9d4d17b8839a99957e02676262c8d9",
+          "bytes": 17535
+        }
+      },
+      "source_ref": "\"6b0eaf57-797e\"",
+      "license": "CC-BY-3.0",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "slsa-spec",
+      "kind": "official_documentation",
+      "title": "SLSA v1.0 Supply Chain Specification",
+      "criterion": 4,
+      "authority": {
+        "organization": "OpenSSF / SLSA",
+        "author": null,
+        "role": "Open Standards Body"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://slsa.dev/spec/v1.0/",
+          "summary": "Official OpenSSF SLSA v1.0 specification defining reproducible builds, checksum verification, and artifact provenance."
+        }
+      ],
+      "canonical_urls": [
+        "https://slsa.dev/spec/v1.0/"
+      ],
+      "snapshot_path": "upstream/slsa-spec",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T20:03:50Z",
+      "covered_areas": [
+        "reproducible-builds-and-integrity"
+      ],
+      "active_modules": [
+        "references/reproducible-builds-and-integrity.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "cebd33943ccc477140bcf9d1a6fbf10561055964333a81627f6c7d8158b7f042",
+          "bytes": 395
+        }
+      },
+      "source_ref": "\"e5966cde277ade2f954e9e98c264f28f-ssl\"",
+      "license": "Apache-2.0",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "tob-licensing-guide",
+      "kind": "skill",
+      "title": "Trail of Bits Open-Source Licensing Guide",
+      "criterion": 2,
+      "authority": {
+        "organization": "Trail of Bits",
+        "author": null,
+        "role": "Reference Security & Open-Source Firm"
+      },
+      "proof": [
+        {
+          "type": "reference_company_evidence",
+          "url": "https://www.trailofbits.com/about/",
+          "summary": "Trail of Bits is an industry-recognized security research and assurance firm publishing open engineering methodology for open-source license selection and public repository readiness."
+        }
+      ],
+      "canonical_urls": [
+        "https://github.com/trailofbits/skills/tree/main/plugins/open-sourcing/skills/open-sourcing"
+      ],
+      "snapshot_path": "upstream/tob-licensing-guide",
+      "snapshot_format": "verbatim_tree",
+      "retrieved_at": "2027-01-02T20:03:46Z",
+      "covered_areas": [
+        "licensing-and-public-readiness"
+      ],
+      "active_modules": [
+        "references/bundled/tob-licensing-guide/references/licensing.md"
+      ],
+      "files": {
+        "SKILL.md": {
+          "sha256": "da8d876edfc13f234cb88a2531da86a5e37d417d63d5c4b174ad18b6a20e0c53",
+          "bytes": 10454
+        },
+        "references/c-cpp.md": {
+          "sha256": "5ed6e8fbd5cb84e8fef35fd796b86dd9dfc7b237de682a9d99270a8861bac2e5",
+          "bytes": 2446
+        },
+        "references/go.md": {
+          "sha256": "ebbf308893bdf4630b63b96abc4351f879aeeeacb68c0e838564f8ccd0f34a38",
+          "bytes": 2441
+        },
+        "references/javascript.md": {
+          "sha256": "690f9317588cd3613af31df4e7d01f37ef1dede015cdfe3d9296cbbe083da2b6",
+          "bytes": 1536
+        },
+        "references/licensing.md": {
+          "sha256": "c520acae25b07eec233af5a7f8c799a5b7755c102c6e5f2d8fbb5538807647d5",
+          "bytes": 4400
+        },
+        "references/python.md": {
+          "sha256": "464a91db0a02d1bb9ec731b6e6a7deebc54a3ad7ea0432bb81e82ec381fa9b03",
+          "bytes": 5096
+        },
+        "references/ruby.md": {
+          "sha256": "da9744fed9bcfaae5bff7a3bd33889053224120392c0443d868e199b27c2a03b",
+          "bytes": 1254
+        },
+        "references/rust.md": {
+          "sha256": "6bc26b2a6d3f201ee39b05f9b0292d06345b51dd3eab424247bf14e58e8dd9c0",
+          "bytes": 2398
+        },
+        "references/trailofbits.md": {
+          "sha256": "5e2aeb7382f0dad52d94a67f0f0a13a998cc5502190bc8a2207554ab3b0c6b7b",
+          "bytes": 3694
+        },
+        "scripts/check_readiness.sh": {
+          "sha256": "19c3eab5f1f158a06ef9a9f56d2dd53e26443b79f64665a865a494baa4174ff4",
+          "bytes": 2487
+        },
+        "scripts/detect_org.sh": {
+          "sha256": "79d4de769a6f6422be017b7978d95c274fff131d929d74ec0524f2bd971e9bcf",
+          "bytes": 741
+        }
+      },
+      "source_ref": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+      "license": "CC-BY-SA-4.0",
+      "usage_mode": "partial_as_is",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    }
+  ],
+  "security_baseline": {
+    "path": "security-baseline.json",
+    "sha256": "1f6eacb9cadedbf6967ec09c60d519c49566761e46f5eb75502bbeed680b9dc2",
+    "approved_by": "user",
+    "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled shipping-and-launch technical prose."
+  }
+}

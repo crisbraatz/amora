@@ -1,0 +1,30 @@
+name: Feature Request
+description: Propose a new capability, AI adapter, or workflow improvement for Amora
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Amora stays AI-agnostic, architecture-agnostic, and technology-agnostic. Please describe the user problem before proposing an implementation.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or user need
+      description: What friction or gap does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the desired behavior or command experience.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Any alternative approaches or trade-offs you considered.
+    validations:
+      required: false

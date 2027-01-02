@@ -1,0 +1,242 @@
+{
+  "schema_version": "1.0",
+  "generator": "skill-architect",
+  "skill_name": "git-engineering",
+  "description": "Forge-agnostic pure Git engineering covering worktree isolation, atomic commits, Conventional Commits 1.0.0, and cross-platform line-ending hygiene via .gitattributes.",
+  "created_at": "2027-01-02T20:02:43Z",
+  "updated_at": "2027-01-02T20:02:53Z",
+  "coverage_areas": [
+    {
+      "id": "worktree-isolation",
+      "title": "Git Worktree Isolation",
+      "status": "covered",
+      "source_ids": [
+        "git-worktree-docs"
+      ],
+      "active_modules": [
+        "references/worktree-isolation.md"
+      ]
+    },
+    {
+      "id": "atomic-history-hygiene",
+      "title": "Atomic Commit and History Hygiene",
+      "status": "covered",
+      "source_ids": [
+        "git-commit-docs"
+      ],
+      "active_modules": [
+        "references/atomic-history-hygiene.md"
+      ]
+    },
+    {
+      "id": "line-endings-and-gitattributes",
+      "title": "Cross-Platform Line Endings (.gitattributes)",
+      "status": "covered",
+      "source_ids": [
+        "git-attributes-docs"
+      ],
+      "active_modules": [
+        "references/line-endings-and-gitattributes.md"
+      ]
+    },
+    {
+      "id": "conventional-commits",
+      "title": "Conventional Commits 1.0.0",
+      "status": "covered",
+      "source_ids": [
+        "conventional-commits-spec"
+      ],
+      "active_modules": [
+        "references/conventional-commits.md"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "conventional-commits-spec",
+      "kind": "official_documentation",
+      "title": "Conventional Commits 1.0.0 Specification",
+      "criterion": 4,
+      "authority": {
+        "organization": "Conventional Commits",
+        "author": null,
+        "role": "Specification Maintainer"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://www.conventionalcommits.org/en/v1.0.0/",
+          "summary": "Normative Conventional Commits 1.0.0 specification for semantic commit headers and breaking-change footers."
+        }
+      ],
+      "canonical_urls": [
+        "https://www.conventionalcommits.org/en/v1.0.0/"
+      ],
+      "snapshot_path": "upstream/conventional-commits-spec",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T20:02:53Z",
+      "covered_areas": [
+        "conventional-commits"
+      ],
+      "active_modules": [
+        "references/conventional-commits.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "21ab3c276f559b8f38070321da3fe348a7bcd6ed97520fe32b7b9e49f95d1993",
+          "bytes": 9655
+        }
+      },
+      "source_ref": "\"587a4632d4912ca2d6dcb56f35121f86-ssl\"",
+      "license": "CC-BY-3.0",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "git-attributes-docs",
+      "kind": "official_documentation",
+      "title": "Git Official gitattributes Manual",
+      "criterion": 4,
+      "authority": {
+        "organization": "Git Project",
+        "author": null,
+        "role": "Official Git Maintainer"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://git-scm.com/docs/gitattributes",
+          "summary": "Official Git manual specifying text normalization, LF/CRLF policies, and binary file marking."
+        }
+      ],
+      "canonical_urls": [
+        "https://git-scm.com/docs/gitattributes"
+      ],
+      "snapshot_path": "upstream/git-attributes-docs",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T20:02:51Z",
+      "covered_areas": [
+        "line-endings-and-gitattributes"
+      ],
+      "active_modules": [
+        "references/line-endings-and-gitattributes.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "7fc495f07e34ae353ca41a22ebb6f2914c4606b9685d28f64f63b299ae651be4",
+          "bytes": 49138
+        }
+      },
+      "source_ref": "W/\"6b31e7df-20292\"",
+      "license": "GPL-2.0",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [
+          "git"
+        ],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "git-commit-docs",
+      "kind": "official_documentation",
+      "title": "Git Official git-commit Manual",
+      "criterion": 4,
+      "authority": {
+        "organization": "Git Project",
+        "author": null,
+        "role": "Official Git Maintainer"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://git-scm.com/docs/git-commit",
+          "summary": "Official Git manual defining clean staging, atomic commits, and non-interactive commit practices."
+        }
+      ],
+      "canonical_urls": [
+        "https://git-scm.com/docs/git-commit"
+      ],
+      "snapshot_path": "upstream/git-commit-docs",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T20:02:48Z",
+      "covered_areas": [
+        "atomic-history-hygiene"
+      ],
+      "active_modules": [
+        "references/atomic-history-hygiene.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "1f34dc93d89924ad07a63b00854b291c288a177bb80a71789137bea3db5cfcf1",
+          "bytes": 30211
+        }
+      },
+      "source_ref": "W/\"6b31e7f2-1e36e\"",
+      "license": "GPL-2.0",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [
+          "git"
+        ],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "git-worktree-docs",
+      "kind": "official_documentation",
+      "title": "Git Official git-worktree Manual",
+      "criterion": 4,
+      "authority": {
+        "organization": "Git Project",
+        "author": null,
+        "role": "Official Git Maintainer"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://git-scm.com/docs/git-worktree",
+          "summary": "Official Git manual specifying multi-worktree isolation, locking, removal, and pruning."
+        }
+      ],
+      "canonical_urls": [
+        "https://git-scm.com/docs/git-worktree"
+      ],
+      "snapshot_path": "upstream/git-worktree-docs",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-02T20:02:45Z",
+      "covered_areas": [
+        "worktree-isolation"
+      ],
+      "active_modules": [
+        "references/worktree-isolation.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "d6f5dee8debfea11a3df3c68bd3662116b5a8104ef51c2c91e8bba1dce407700",
+          "bytes": 25161
+        }
+      },
+      "source_ref": "W/\"6b31e7e2-189e4\"",
+      "license": "GPL-2.0",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [
+          "git"
+        ],
+        "packages": []
+      },
+      "account_requirements": []
+    }
+  ]
+}

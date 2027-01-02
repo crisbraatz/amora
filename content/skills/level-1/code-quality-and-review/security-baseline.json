@@ -1,0 +1,91 @@
+{
+  "version": 2,
+  "scanner_version": "2.14.0",
+  "rules": [],
+  "fingerprints": [
+    {
+      "hash": "sha256:65471ad632644f3130e4a473bf216e41034f7672846f4757ff4a42a1245af87f",
+      "rule_id": "LP3",
+      "file": "SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'code-quality-and-review'."
+    },
+    {
+      "hash": "sha256:624e82242caab777cf8eced3af2ff48a6ac387e957cf701ae50ba47ca420e793",
+      "rule_id": "RP1",
+      "file": "references/bundled/addy-review-checklists/references/shared/performance-checklist.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'code-quality-and-review'."
+    },
+    {
+      "hash": "sha256:5d3ae6dc94e9396f57fb37cc93dcffe6cf60352e6484a089b82b12e98126ab9f",
+      "rule_id": "RP1",
+      "file": "references/bundled/addy-review-checklists/references/shared/performance-checklist.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'code-quality-and-review'."
+    },
+    {
+      "hash": "sha256:45f7f3c958c723e26c72172ba42b5c10f0d1a3f16a4d9b0edb926a60223d3e3f",
+      "rule_id": "RP1",
+      "file": "references/bundled/addy-review-checklists/references/shared/performance-checklist.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'code-quality-and-review'."
+    },
+    {
+      "hash": "sha256:98bbb3dd2d3dc06f97c3eda45be26e906b581be98a1c04f8b20ae1f0adc7b2f3",
+      "rule_id": "RP1",
+      "file": "references/bundled/addy-review-checklists/references/shared/performance-checklist.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'code-quality-and-review'."
+    },
+    {
+      "hash": "sha256:5910965d430f0dce2aa8b35b05256c19ce6a06fab1920c15e642590d3b970ba7",
+      "rule_id": "RP1",
+      "file": "upstream/addy-review-checklists/references/shared/performance-checklist.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'code-quality-and-review'."
+    },
+    {
+      "hash": "sha256:69f8e0ab46dedb0a0dce7233a4d3179ffc714bfa719cb1bf3e75dc3f161d2604",
+      "rule_id": "RP1",
+      "file": "upstream/addy-review-checklists/references/shared/performance-checklist.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'code-quality-and-review'."
+    },
+    {
+      "hash": "sha256:b9db62e6d55a14b7eacfd85b1d23fb09b18e5298193dd4f4809966b345d19383",
+      "rule_id": "RP1",
+      "file": "upstream/addy-review-checklists/references/shared/performance-checklist.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'code-quality-and-review'."
+    },
+    {
+      "hash": "sha256:7fe0ba639d2b57b232c464e8aa6c999822da1481f10dd08a997938dec1d1fb4f",
+      "rule_id": "RP1",
+      "file": "upstream/addy-review-checklists/references/shared/performance-checklist.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'code-quality-and-review'."
+    },
+    {
+      "hash": "sha256:907b5088c208d07f620f0e8ac577c25d105ee8247d94e6ed5f8b879772d247f0",
+      "rule_id": "EA4",
+      "file": "references/bundled/addy-review-checklists/references/shared/performance-checklist.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'code-quality-and-review'."
+    },
+    {
+      "hash": "sha256:d5cab994297db1f4675d51e674946d4f436e593261273876f57f0b79faa512eb",
+      "rule_id": "EA2",
+      "file": "references/bundled/tob-differential-review/patterns.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'code-quality-and-review'."
+    },
+    {
+      "hash": "sha256:eceec5905e3f0eca9d920b7dfa582b28a1ec048656c81660d713320a86e14cd4",
+      "rule_id": "EA4",
+      "file": "upstream/addy-review-checklists/references/shared/performance-checklist.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'code-quality-and-review'."
+    },
+    {
+      "hash": "sha256:658a1e8dff4755ffc3982a491386a7e140bfd0ff6f446b63f86ce511b1d417de",
+      "rule_id": "EA2",
+      "file": "upstream/tob-differential-review/patterns.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'code-quality-and-review'."
+    },
+    {
+      "hash": "sha256:689109030cd3a4d1639345e73c9188e0c71b4d696a0255df7e66e725cd658bab",
+      "rule_id": "AE1",
+      "file": "SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'code-quality-and-review'."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+Privacy Framework | NIST
+
+Skip to main content
+
+Official websites use .gov
+
+A .gov website belongs to an official government organization in the United States.
+
+Secure .gov websites use HTTPS
+
+A lock (
+
+) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites.
+
+https://www.nist.gov/privacy-framework/privacy-framework
+
+## Privacy Framework
+
+# Privacy Framework
+
+### NIST Privacy Framework 1.1
+
+Version 1.1 (December 2026)
+
+Framework (PDF) Core (PDF) Core (XLSX) Core (DOCX)
+
+### The NIST Privacy Framework: A Tool for Improving Privacy through Enterprise Risk Management
+
+Version 1.0 (January 2020)
+
+Framework (PDF) Core (PDF) Core (XLSX) Core (DOCX) Core (Reference Dataset)
+
+The contents of this document do not have the force and effect of law and are not meant to bind the public in any way.
+
+## Translations
+
+Spanish Translation of the NIST Privacy Framework Version 1.0
+(Translated U.S. Department of State with support from the Digital Connectivity and Cybersecurity Partnership (DCCP))
+
+Portuguese Translation of the NIST Privacy Framework Version 1.0
+(Translated U.S. Department of State with support from the Digital Connectivity and Cybersecurity Partnership (DCCP))
+
+Indonesian Translation of the NIST Privacy Framework Version 1.0
+(Translated by Dr. Awaludin Marwan. Reviewed by Diplomatic Language Services. Not an official U.S. Government translation.)
+
+Arabic Translation of the NIST Privacy Framework Version 1.0
+(Translated courtesy of the Commercial Section at the U.S. Embassy in the United Arab Emirates. Reviewed by Diplomatic Language Services. Official U.S. Government Translation.)
+
+Malay Translation of the NIST Privacy Framework Version 1.0
+(Translated by Associate Prof. Ir. Dr. Mohd Fared Abdul Khir CISSP, NCSP. & Nur Insyirah Mohd Fared. Reviewed by TaikaTranslations LLC. Official U.S. Government translation.)
+
+We encourage translations of the Framework. Typically, after an independent check, we will post the translation. If you’d like to submit a translation, please privacyframework [at] nist.gov (contact us).
+
+## Framework Evolution and Next Steps
+
+### Stakeholder Engagement
+
+NIST engages with stakeholders in various ways, including industry conferences and other outreach activities such as webinars and workshops to promote use of the Framework, the sharing of best practices among stakeholders, and collaboration on addressing privacy risk management challenges.
+
+See Upcoming Events
+
+### Future Updates
+
+The Framework is intended to be a living document. NIST will continue to serve in the capacity of convener and coordinator to gather lessons learned and ensure that the Framework continues to evolve to meet the needs of stakeholders.
+
+privacyframework [at] nist.gov (Share Feedback)
+
+## Development Archive
+
+The Privacy Framework is the result of robust, transparent, consensus-based collaboration with private and public sector stakeholders. Click on the below link to access various Privacy Framework 1.0 resources, including workshop videos, summaries, Framework drafts, and other supporting materials from the development process.
+
+Development Archive
+
+Created January 8, 2020, Updated December 8, 2026
+
+Was this page helpful?

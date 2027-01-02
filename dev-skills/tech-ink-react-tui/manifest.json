@@ -1,0 +1,224 @@
+{
+  "schema_version": "1.0",
+  "generator": "skill-architect",
+  "skill_name": "tech-ink-react-tui",
+  "description": "Guides Ink 8, React 19, ink-testing-library, and esbuild ESM single-file bundling for building and testing full-screen Node.js/TypeScript Terminal User Interfaces.",
+  "created_at": "2027-01-01T20:56:19Z",
+  "updated_at": "2027-01-01T20:57:26Z",
+  "coverage_areas": [
+    {
+      "id": "ink-layout-and-components",
+      "title": "Ink Layout And Components",
+      "status": "covered",
+      "source_ids": [
+        "ink-official-docs"
+      ],
+      "active_modules": [
+        "references/ink-layout-and-keyboard.md"
+      ]
+    },
+    {
+      "id": "ink-keyboard-and-focus",
+      "title": "Ink Keyboard And Focus",
+      "status": "covered",
+      "source_ids": [
+        "ink-official-docs"
+      ],
+      "active_modules": [
+        "references/ink-layout-and-keyboard.md"
+      ]
+    },
+    {
+      "id": "ink-terminal-lifecycle",
+      "title": "Ink Terminal Lifecycle",
+      "status": "covered",
+      "source_ids": [
+        "ink-official-docs"
+      ],
+      "active_modules": [
+        "references/ink-layout-and-keyboard.md"
+      ]
+    },
+    {
+      "id": "tui-headless-testing",
+      "title": "Tui Headless Testing",
+      "status": "covered",
+      "source_ids": [
+        "ink-testing-library-docs"
+      ],
+      "active_modules": [
+        "references/react-19-and-testing.md"
+      ]
+    },
+    {
+      "id": "react-state-and-effects",
+      "title": "React State And Effects",
+      "status": "covered",
+      "source_ids": [
+        "react-hooks-official"
+      ],
+      "active_modules": [
+        "references/react-19-and-testing.md"
+      ]
+    },
+    {
+      "id": "esbuild-cli-bundling",
+      "title": "Esbuild Cli Bundling",
+      "status": "covered",
+      "source_ids": [
+        "esbuild-official-readme"
+      ],
+      "active_modules": [
+        "references/esbuild-node-bundling.md"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "esbuild-official-readme",
+      "kind": "official_documentation",
+      "title": "esbuild Official Repository Documentation",
+      "criterion": 4,
+      "authority": {
+        "organization": "esbuild Project",
+        "name": "Evan Wallace"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://github.com/evanw/esbuild",
+          "summary": "Official esbuild repository documentation covering JavaScript/TypeScript/JSX bundling and Node.js CLI distribution."
+        }
+      ],
+      "canonical_urls": [
+        "https://raw.githubusercontent.com/evanw/esbuild/main/README.md"
+      ],
+      "snapshot_path": "upstream/esbuild-official-readme",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-01T20:57:26Z",
+      "covered_areas": [
+        "esbuild-cli-bundling"
+      ],
+      "active_modules": [
+        "references/esbuild-node-bundling.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "1e2e6d58fcba0a165deb6b23b99c2ba09411c12b6ef9062f27c05534192f2319",
+          "bytes": 2060
+        }
+      },
+      "usage_mode": "synthesized"
+    },
+    {
+      "id": "ink-official-docs",
+      "kind": "official_documentation",
+      "title": "Ink Official Documentation (React for CLIs)",
+      "criterion": 4,
+      "authority": {
+        "organization": "Vadim Demedes (Ink)",
+        "name": "Vadim Demedes"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://github.com/vadimdemedes/ink",
+          "summary": "Official Ink maintainer repository defining the Box, Text, render, useInput, useFocus, and useStdout APIs for React-based terminal UIs."
+        }
+      ],
+      "canonical_urls": [
+        "https://raw.githubusercontent.com/vadimdemedes/ink/master/readme.md"
+      ],
+      "snapshot_path": "upstream/ink-official-docs",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-01T20:56:25Z",
+      "covered_areas": [
+        "ink-layout-and-components",
+        "ink-keyboard-and-focus",
+        "ink-terminal-lifecycle"
+      ],
+      "active_modules": [
+        "references/ink-layout-and-keyboard.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "c8b30c55d4819c764bf95be3ee52ef4b748ad262e3d5b01811880171d5c60305",
+          "bytes": 88949
+        }
+      },
+      "usage_mode": "synthesized"
+    },
+    {
+      "id": "ink-testing-library-docs",
+      "kind": "official_documentation",
+      "title": "ink-testing-library Official Documentation",
+      "criterion": 4,
+      "authority": {
+        "organization": "Vadim Demedes (ink-testing-library)",
+        "name": "Vadim Demedes"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://github.com/vadimdemedes/ink-testing-library",
+          "summary": "Official ink-testing-library repository specifying headless render, lastFrame, rerender, unmount, and stdin keyboard simulation for Ink components."
+        }
+      ],
+      "canonical_urls": [
+        "https://raw.githubusercontent.com/vadimdemedes/ink-testing-library/master/readme.md"
+      ],
+      "snapshot_path": "upstream/ink-testing-library-docs",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-01T20:56:27Z",
+      "covered_areas": [
+        "tui-headless-testing"
+      ],
+      "active_modules": [
+        "references/react-19-and-testing.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "31439d2f37822b5b92d1c4fa13ec5269580f21bdbcf223d18c8e11cd4213f521",
+          "bytes": 2449
+        }
+      },
+      "usage_mode": "synthesized"
+    },
+    {
+      "id": "react-hooks-official",
+      "kind": "official_documentation",
+      "title": "React 19 Built-in Hooks Reference",
+      "criterion": 4,
+      "authority": {
+        "organization": "Meta / React Core Team",
+        "name": "React Documentation"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://react.dev/reference/react/hooks",
+          "summary": "Canonical React reference specifying state, effect, callback, ref, and memo hooks used by React 19 components inside Ink."
+        }
+      ],
+      "canonical_urls": [
+        "https://react.dev/reference/react/hooks"
+      ],
+      "snapshot_path": "upstream/react-hooks-official",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2027-01-01T20:56:28Z",
+      "covered_areas": [
+        "react-state-and-effects"
+      ],
+      "active_modules": [
+        "references/react-19-and-testing.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "d182cea96763853fdceef8aa8f4582ca56c325902e658174e0807c0b91fe68f9",
+          "bytes": 4639
+        }
+      },
+      "usage_mode": "synthesized"
+    }
+  ]
+}

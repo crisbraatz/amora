@@ -1,0 +1,136 @@
+{
+  "schema_version": "1.0",
+  "timeouts": {
+    "safetyMultiplier": 1.5,
+    "minimumRunMinutes": 5,
+    "ciOverheadMinutes": 5,
+    "fastMeasuredMinutes": 2,
+    "fullMeasuredMinutes": 12
+  },
+  "platforms": {
+    "defaultPlatform": "ubuntu-latest",
+    "allPlatforms": ["ubuntu-latest", "macos-latest", "windows-latest"],
+    "crossOsTriggers": [
+      "src/**",
+      "installers/**",
+      "scripts/build-release.mjs",
+      "scripts/bundle-cli.mjs",
+      "scripts/test-tiers*",
+      "scripts/verify-content.mjs",
+    "scripts/bundle-cli.mjs",
+      "content/engine/l3-index/**",
+      "content/engine/skill-architect/scripts/**",
+      "package.json",
+      "package-lock.json",
+      "tsconfig.json",
+      "eslint.config.mjs",
+      ".github/workflows/**"
+    ]
+  },
+  "docsOnlyPatterns": [
+    "*.md",
+    "docs/**",
+    "assets/**",
+    "LICENSE",
+    ".github/ISSUE_TEMPLATE/**",
+    ".github/PULL_REQUEST_TEMPLATE.md",
+    ".github/CODEOWNERS"
+  ],
+  "sharedTriggers": [
+    "package.json",
+    "package-lock.json",
+    "tsconfig.json",
+    "eslint.config.mjs",
+    "src/shared/**",
+    "scripts/test-tiers*",
+    "scripts/verify-content.mjs",
+    "scripts/bundle-cli.mjs",
+    ".github/workflows/**"
+  ],
+  "smoke": {
+    "measuredMinutes": 1,
+    "integrationTests": ["dist/tests/integration/cli-public.test.js"],
+    "verifyContentTargets": ["commands", "protocols"]
+  },
+  "areas": {
+    "core": {
+      "patterns": [
+        "src/core/backlog/**",
+        "src/core/catalog/**",
+        "src/core/context/**",
+        "src/core/git/**",
+        "src/core/security/**",
+        "src/core/session/**",
+        "src/core/test-tiers/**",
+        "src/core/*.ts",
+        "tests/integration/core-engine.test.ts"
+      ],
+      "integrationTests": ["dist/tests/integration/core-engine.test.js"],
+      "measuredMinutes": 2
+    },
+    "cli": {
+      "patterns": [
+        "src/cli/**",
+        "tests/integration/cli-public.test.ts"
+      ],
+      "integrationTests": ["dist/tests/integration/cli-public.test.js"],
+      "measuredMinutes": 2
+    },
+    "adapters": {
+      "patterns": [
+        "src/core/adapters/**",
+        "tests/integration/adapters-all-nine.test.ts"
+      ],
+      "integrationTests": ["dist/tests/integration/adapters-all-nine.test.js"],
+      "measuredMinutes": 2
+    },
+    "skill-architect": {
+      "patterns": [
+        "src/core/skill-architect/**",
+        "content/engine/skill-architect/**",
+        "tests/integration/skill-architect-bridge.test.ts"
+      ],
+      "integrationTests": ["dist/tests/integration/skill-architect-bridge.test.js"],
+      "verifyContentTargets": ["engine"],
+      "runPythonSkillArchitectTests": true,
+      "measuredMinutes": 4
+    },
+    "l3-index": {
+      "patterns": [
+        "content/engine/l3-index/**",
+        "src/core/context/l3-index-bridge.ts"
+      ],
+      "integrationTests": ["dist/tests/integration/core-engine.test.js"],
+      "verifyContentTargets": ["l3-index"],
+      "measuredMinutes": 2
+    },
+    "commands-protocols": {
+      "patterns": [
+        "content/commands/**",
+        "content/engine/protocols/**",
+        "tests/unit/commands-and-protocols.test.ts"
+      ],
+      "verifyContentTargets": ["commands", "protocols"],
+      "measuredMinutes": 1
+    },
+    "installers-e2e": {
+      "patterns": [
+        "installers/**",
+        "scripts/build-release.mjs",
+      "scripts/bundle-cli.mjs",
+        "tests/e2e/**"
+      ],
+      "runE2e": true,
+      "runShellcheck": true,
+      "runPs1Check": true,
+      "measuredMinutes": 3
+    },
+    "unit-only": {
+      "patterns": [
+        "tests/unit/**",
+        "scripts/test-commands-ai.mjs"
+      ],
+      "measuredMinutes": 1
+    }
+  }
+}

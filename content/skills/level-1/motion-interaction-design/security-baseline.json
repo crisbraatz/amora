@@ -1,0 +1,43 @@
+{
+  "version": 2,
+  "scanner_version": "2.14.0",
+  "rules": [],
+  "fingerprints": [
+    {
+      "hash": "sha256:0c25d7ca58dbad705caee5239f6f49674fb28d1430866ecdd1a12393bfcc8b8e",
+      "rule_id": "AE4",
+      "file": "upstream/emil-choreograph-recipes/SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'motion-interaction-design'."
+    },
+    {
+      "hash": "sha256:ed789934b5b2c492accbadb46d190f4a266f2123de4cf91a3efe5d1e7fa56dc5",
+      "rule_id": "LP3",
+      "file": "SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'motion-interaction-design'."
+    },
+    {
+      "hash": "sha256:a88a6613d123a26eee9e3275392c65b5dc8146afaeacc001234039fa6a4a5c9b",
+      "rule_id": "P1",
+      "file": "upstream/emil-choreograph-recipes/SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'motion-interaction-design'."
+    },
+    {
+      "hash": "sha256:cd2a78eed31b2b6c9ff555784ff06252c71ed29af5e4e09c731943b4c89c4cf4",
+      "rule_id": "P1",
+      "file": "upstream/emil-improve-anim-refs/SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'motion-interaction-design'."
+    },
+    {
+      "hash": "sha256:d84342f266f6e20a28be81c3965d6a45426977cbd0be3c72bade7afa5c40370a",
+      "rule_id": "YR4",
+      "file": "upstream/emil-choreograph-recipes/SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'motion-interaction-design'."
+    },
+    {
+      "hash": "sha256:dfe2746298fc9ba4217b31dee6710b3c8501bd0da75012425af92a8a3bf9bbca",
+      "rule_id": "AE1",
+      "file": "SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited authoritative upstream/bundled files in 'motion-interaction-design'."
+    }
+  ]
+}

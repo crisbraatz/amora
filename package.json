@@ -1,0 +1,49 @@
+{
+  "name": "amora",
+  "version": "1.0.0",
+  "description": "Amora: A developer's best friend — AI-agnostic, architecture-agnostic, technology-agnostic software engineering assistant.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=26.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/crisbraatz/amora.git"
+  },
+  "bin": {
+    "amora": "./dist/src/cli/index.js",
+    "amora-core": "./dist/src/core/index.js"
+  },
+  "scripts": {
+    "clean": "node -e \"import('node:fs').then(fs => fs.rmSync('dist', { recursive: true, force: true }))\"",
+    "build": "npm run clean && tsc -p tsconfig.json && node scripts/bundle-cli.mjs",
+    "build:release": "npm run build && node scripts/build-release.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "eslint . --max-warnings=0",
+    "test:unit": "npm run build && node --test \"dist/tests/unit/**/*.test.js\"",
+    "test:integration": "npm run build && node --test \"dist/tests/integration/**/*.test.js\"",
+    "test:e2e": "npm run build && node --test \"dist/tests/e2e/**/*.test.js\"",
+    "test:plan": "node scripts/test-tiers.mjs plan",
+    "test:fast": "node scripts/test-tiers.mjs fast",
+    "test:affected": "node scripts/test-tiers.mjs affected",
+    "test:full": "node scripts/test-tiers.mjs full",
+    "test:commands:ai": "npm run build && node scripts/test-commands-ai.mjs",
+    "test": "npm run build && node --test \"dist/tests/unit/**/*.test.js\" \"dist/tests/integration/**/*.test.js\"",
+    "verify:content": "node scripts/verify-content.mjs",
+    "verify": "npm run typecheck && npm run lint && npm run test"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "ink": "^8.0.0",
+    "ink-testing-library": "^4.0.0",
+    "react": "^19.3.1",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.79.0"
+  }
+}

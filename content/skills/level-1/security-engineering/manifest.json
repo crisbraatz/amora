@@ -1,0 +1,1035 @@
+{
+  "schema_version": "1.0",
+  "generator": "skill-architect",
+  "skill_name": "security-engineering",
+  "description": "Full-spectrum security engineering covering authorization, authentication, input validation, cryptography, secrets hygiene, insecure defaults, threat modeling, Web XSS/headers, API/SSRF, mobile MASVS, and supply chain.",
+  "created_at": "2026-12-28T20:01:45Z",
+  "updated_at": "2026-12-28T20:02:20Z",
+  "coverage_areas": [
+    {
+      "id": "hardening-patterns",
+      "title": "Application Hardening Patterns",
+      "status": "covered",
+      "source_ids": [
+        "addy-security-hardening"
+      ],
+      "active_modules": [
+        "references/bundled/addy-security-hardening/GUIDE.md"
+      ]
+    },
+    {
+      "id": "threat-modeling",
+      "title": "Threat Modeling Assets and Controls",
+      "status": "covered",
+      "source_ids": [
+        "openai-threat-controls"
+      ],
+      "active_modules": [
+        "references/bundled/openai-threat-controls/references/security-controls-and-assets.md"
+      ]
+    },
+    {
+      "id": "secure-by-default-audit",
+      "title": "Insecure Defaults Detection",
+      "status": "covered",
+      "source_ids": [
+        "tob-insecure-defaults"
+      ],
+      "active_modules": [
+        "references/bundled/tob-insecure-defaults/references/debug-features.md",
+        "references/bundled/tob-insecure-defaults/references/default-credentials.md",
+        "references/bundled/tob-insecure-defaults/references/fail-open-security.md",
+        "references/bundled/tob-insecure-defaults/references/fallback-secrets.md",
+        "references/bundled/tob-insecure-defaults/references/permissive-access.md",
+        "references/bundled/tob-insecure-defaults/references/weak-crypto.md"
+      ]
+    },
+    {
+      "id": "authorization-access-control",
+      "title": "Authorization and Access Control",
+      "status": "covered",
+      "source_ids": [
+        "owasp-authorization"
+      ],
+      "active_modules": [
+        "references/authorization-access-control.md"
+      ]
+    },
+    {
+      "id": "authentication-and-sessions",
+      "title": "Authentication and Session Security",
+      "status": "covered",
+      "source_ids": [
+        "owasp-authentication"
+      ],
+      "active_modules": [
+        "references/authentication-and-sessions.md"
+      ]
+    },
+    {
+      "id": "input-and-injection-defense",
+      "title": "Input Validation and Injection Defense",
+      "status": "covered",
+      "source_ids": [
+        "owasp-input-validation"
+      ],
+      "active_modules": [
+        "references/input-and-injection-defense.md"
+      ]
+    },
+    {
+      "id": "secrets-hygiene",
+      "title": "Secrets Management and Hygiene",
+      "status": "covered",
+      "source_ids": [
+        "owasp-secrets-mgmt"
+      ],
+      "active_modules": [
+        "references/secrets-hygiene.md"
+      ]
+    },
+    {
+      "id": "cryptography-and-passwords",
+      "title": "Cryptographic and Password Storage",
+      "status": "covered",
+      "source_ids": [
+        "owasp-crypto-storage",
+        "owasp-password-storage"
+      ],
+      "active_modules": [
+        "references/cryptography-and-passwords.md"
+      ]
+    },
+    {
+      "id": "web-client-security",
+      "title": "Web Client Security (XSS and Headers)",
+      "status": "covered",
+      "source_ids": [
+        "owasp-http-headers",
+        "owasp-xss-prevention"
+      ],
+      "active_modules": [
+        "references/web-client-security.md"
+      ]
+    },
+    {
+      "id": "api-and-ssrf-security",
+      "title": "API and SSRF Security",
+      "status": "covered",
+      "source_ids": [
+        "owasp-rest-security",
+        "owasp-ssrf-prevention"
+      ],
+      "active_modules": [
+        "references/api-and-ssrf-security.md"
+      ]
+    },
+    {
+      "id": "mobile-native-security",
+      "title": "Mobile Native Security (OWASP MASVS)",
+      "status": "covered",
+      "source_ids": [
+        "owasp-masvs-mobile"
+      ],
+      "active_modules": [
+        "references/mobile-native-security.md"
+      ]
+    },
+    {
+      "id": "supply-chain-and-secure-logging",
+      "title": "Supply Chain Security and Safe Logging",
+      "status": "covered",
+      "source_ids": [
+        "nist-ssdf-sp800-218",
+        "owasp-logging",
+        "owasp-vulnerable-deps"
+      ],
+      "active_modules": [
+        "references/supply-chain-and-secure-logging.md"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "addy-security-hardening",
+      "kind": "skill",
+      "title": "Security and Hardening",
+      "criterion": 3,
+      "authority": {
+        "organization": "Anthropic (formerly Google Chrome Engineering)",
+        "author": "Addy Osmani",
+        "role": "Distinguished Engineering Leader & Author"
+      },
+      "proof": [
+        {
+          "type": "affiliation",
+          "url": "https://addyosmani.com/about/",
+          "summary": "Official biography confirming Addy Osmani's engineering leadership at Google Chrome and Anthropic relevant to application security hardening and defensive engineering."
+        },
+        {
+          "type": "distinction",
+          "url": "https://github.com/addyosmani",
+          "summary": "Published author and creator of widely adopted open-source engineering standards and agent skills covering application security hardening and defensive engineering."
+        }
+      ],
+      "canonical_urls": [
+        "https://github.com/addyosmani/agent-skills/tree/main/skills/security-and-hardening"
+      ],
+      "snapshot_path": "upstream/addy-security-hardening",
+      "snapshot_format": "verbatim_tree",
+      "retrieved_at": "2026-12-28T20:01:49Z",
+      "covered_areas": [
+        "hardening-patterns"
+      ],
+      "active_modules": [
+        "references/bundled/addy-security-hardening/GUIDE.md"
+      ],
+      "files": {
+        "SKILL.md": {
+          "sha256": "61eb8050566ffab5ab0f891c247cacae615f685b83f0d9e02283561761ea692b",
+          "bytes": 17595
+        },
+        "references/hardening-patterns.md": {
+          "sha256": "85cb48a714e73c6a27cf7f75c807cb9af95dc124bc8926e257f68175f529eaba",
+          "bytes": 15471
+        },
+        "references/shared/security-checklist.md": {
+          "sha256": "f3b3c226fad0c11df5c2e4f658c045064954ced9b5dca460ea92a0c33babf8d0",
+          "bytes": 15224
+        }
+      },
+      "source_ref": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "license": "MIT",
+      "usage_mode": "full_as_is",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "nist-ssdf-sp800-218",
+      "kind": "official_documentation",
+      "title": "NIST Secure Software Development Framework (SP 800-218)",
+      "criterion": 4,
+      "authority": {
+        "organization": "NIST",
+        "author": null,
+        "role": "Standards Body"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://csrc.nist.gov/pubs/sp/800/218/final",
+          "summary": "Official NIST SP 800-218 framework specifying secure SDLC verification and supply-chain integrity controls."
+        }
+      ],
+      "canonical_urls": [
+        "https://csrc.nist.gov/pubs/sp/800/218/final"
+      ],
+      "snapshot_path": "upstream/nist-ssdf-sp800-218",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2026-12-28T20:02:20Z",
+      "covered_areas": [
+        "supply-chain-and-secure-logging"
+      ],
+      "active_modules": [
+        "references/supply-chain-and-secure-logging.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "a473fa919fc4f0772a0e7ab0259907cbad2dd7edaaeee70c64191d6c218623f4",
+          "bytes": 4302
+        }
+      },
+      "source_ref": "sha256:a473fa919fc4f077",
+      "license": "Public Domain",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "openai-threat-controls",
+      "kind": "skill",
+      "title": "Threat Modeling Security Controls and Assets",
+      "criterion": 2,
+      "authority": {
+        "organization": "OpenAI",
+        "author": null,
+        "role": "Reference AI Engineering Organization"
+      },
+      "proof": [
+        {
+          "type": "reference_company_evidence",
+          "url": "https://openai.com/about/",
+          "summary": "OpenAI is a reference AI engineering organization publishing curated agent engineering references for application threat modeling asset and control enumeration."
+        }
+      ],
+      "canonical_urls": [
+        "https://github.com/openai/skills/tree/main/skills/.curated/security-threat-model"
+      ],
+      "snapshot_path": "upstream/openai-threat-controls",
+      "snapshot_format": "verbatim_tree",
+      "retrieved_at": "2026-12-28T20:01:51Z",
+      "covered_areas": [
+        "threat-modeling"
+      ],
+      "active_modules": [
+        "references/bundled/openai-threat-controls/references/security-controls-and-assets.md"
+      ],
+      "files": {
+        "LICENSE.txt": {
+          "sha256": "4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9",
+          "bytes": 10776
+        },
+        "SKILL.md": {
+          "sha256": "1283c0dd62a8104d9edda4583569b5d8510b4ddaa45120687c999250fd96bad2",
+          "bytes": 5561
+        },
+        "agents/openai.yaml": {
+          "sha256": "3319b59736312abceca614e341c0e59cae47263e3b58a22b2b5ddf1e5fc8c227",
+          "bytes": 254
+        },
+        "references/prompt-template.md": {
+          "sha256": "81a59aa3fb3ac3a739d6a26ab38e4015965f215581ee54becef21a2b121ec29b",
+          "bytes": 12642
+        },
+        "references/security-controls-and-assets.md": {
+          "sha256": "d536cfa9acad2523dc39134bcf33b9566c29dd9a57b407cbc9901637230c6b98",
+          "bytes": 1680
+        }
+      },
+      "source_ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "license": "MIT",
+      "usage_mode": "partial_as_is",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "owasp-authentication",
+      "kind": "official_documentation",
+      "title": "OWASP Authentication Cheat Sheet",
+      "criterion": 4,
+      "authority": {
+        "organization": "OWASP Foundation",
+        "author": null,
+        "role": "Security Standards Organization"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html",
+          "summary": "Official OWASP guide specifying secure authentication flows, session rotation, and credential throttling."
+        }
+      ],
+      "canonical_urls": [
+        "https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html"
+      ],
+      "snapshot_path": "upstream/owasp-authentication",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2026-12-28T20:01:59Z",
+      "covered_areas": [
+        "authentication-and-sessions"
+      ],
+      "active_modules": [
+        "references/authentication-and-sessions.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "0b091ba1957fc095980fdabc022ca87e343f951b838932045d8a9f3959b7e6bd",
+          "bytes": 36664
+        }
+      },
+      "source_ref": "Mon, 28 Dec 2026 14:27:01 GMT",
+      "license": "CC-BY-SA-4.0",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "owasp-authorization",
+      "kind": "official_documentation",
+      "title": "OWASP Authorization Cheat Sheet",
+      "criterion": 4,
+      "authority": {
+        "organization": "OWASP Foundation",
+        "author": null,
+        "role": "Security Standards Organization"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+          "summary": "Official OWASP guide enforcing deny-by-default access control and preventing IDOR/BOLA."
+        }
+      ],
+      "canonical_urls": [
+        "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html"
+      ],
+      "snapshot_path": "upstream/owasp-authorization",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2026-12-28T20:01:56Z",
+      "covered_areas": [
+        "authorization-access-control"
+      ],
+      "active_modules": [
+        "references/authorization-access-control.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "217cb33521d6a535e2dacb2c3024c9c95c6dc366632bec10b2710f601ac7af9a",
+          "bytes": 27397
+        }
+      },
+      "source_ref": "Mon, 28 Dec 2026 14:27:01 GMT",
+      "license": "CC-BY-SA-4.0",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "owasp-crypto-storage",
+      "kind": "official_documentation",
+      "title": "OWASP Cryptographic Storage Cheat Sheet",
+      "criterion": 4,
+      "authority": {
+        "organization": "OWASP Foundation",
+        "author": null,
+        "role": "Security Standards Organization"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html",
+          "summary": "Official OWASP guide defining authenticated encryption, key separation, and modern algorithm choices."
+        }
+      ],
+      "canonical_urls": [
+        "https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html"
+      ],
+      "snapshot_path": "upstream/owasp-crypto-storage",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2026-12-28T20:02:04Z",
+      "covered_areas": [
+        "cryptography-and-passwords"
+      ],
+      "active_modules": [
+        "references/cryptography-and-passwords.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "dbabf68004fd95ffa367ec62f80e39fe513832b9f5d3b2414da0d7c512b36a2d",
+          "bytes": 16318
+        }
+      },
+      "source_ref": "Mon, 28 Dec 2026 14:27:01 GMT",
+      "license": "CC-BY-SA-4.0",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "owasp-http-headers",
+      "kind": "official_documentation",
+      "title": "OWASP HTTP Security Headers Cheat Sheet",
+      "criterion": 4,
+      "authority": {
+        "organization": "OWASP Foundation",
+        "author": null,
+        "role": "Security Standards Organization"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html",
+          "summary": "Official OWASP guide specifying CSP, HSTS, framing, and referrer response headers."
+        }
+      ],
+      "canonical_urls": [
+        "https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html"
+      ],
+      "snapshot_path": "upstream/owasp-http-headers",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2026-12-28T20:02:10Z",
+      "covered_areas": [
+        "web-client-security"
+      ],
+      "active_modules": [
+        "references/web-client-security.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "2cecb5aa3c08fbe604005153ea463d49c1df12e57fc3067d02debe6932af5186",
+          "bytes": 20547
+        }
+      },
+      "source_ref": "Mon, 28 Dec 2026 14:26:59 GMT",
+      "license": "CC-BY-SA-4.0",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "owasp-input-validation",
+      "kind": "official_documentation",
+      "title": "OWASP Input Validation Cheat Sheet",
+      "criterion": 4,
+      "authority": {
+        "organization": "OWASP Foundation",
+        "author": null,
+        "role": "Security Standards Organization"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html",
+          "summary": "Official OWASP guide defining allowlist boundary validation and injection prevention."
+        }
+      ],
+      "canonical_urls": [
+        "https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html"
+      ],
+      "snapshot_path": "upstream/owasp-input-validation",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2026-12-28T20:02:01Z",
+      "covered_areas": [
+        "input-and-injection-defense"
+      ],
+      "active_modules": [
+        "references/input-and-injection-defense.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "a61c2fa61f19c4af0cd5ae002e3f5f4b4efa96e08aa9a16b3292e906f05a8d95",
+          "bytes": 10082
+        }
+      },
+      "source_ref": "Mon, 28 Dec 2026 14:27:01 GMT",
+      "license": "CC-BY-SA-4.0",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "owasp-logging",
+      "kind": "official_documentation",
+      "title": "OWASP Logging Cheat Sheet",
+      "criterion": 4,
+      "authority": {
+        "organization": "OWASP Foundation",
+        "author": null,
+        "role": "Security Standards Organization"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html",
+          "summary": "Official OWASP guide defining security event logging without leaking credentials, PII, or log injections."
+        }
+      ],
+      "canonical_urls": [
+        "https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html"
+      ],
+      "snapshot_path": "upstream/owasp-logging",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2026-12-28T20:02:19Z",
+      "covered_areas": [
+        "supply-chain-and-secure-logging"
+      ],
+      "active_modules": [
+        "references/supply-chain-and-secure-logging.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "6165a4d651a85ce2cba4595f3b45ef545c68620c4072be93e01ac8b60b4140fd",
+          "bytes": 29706
+        }
+      },
+      "source_ref": "Mon, 28 Dec 2026 14:26:59 GMT",
+      "license": "CC-BY-SA-4.0",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "owasp-masvs-mobile",
+      "kind": "official_documentation",
+      "title": "OWASP Mobile Application Security Verification Standard",
+      "criterion": 4,
+      "authority": {
+        "organization": "OWASP Foundation",
+        "author": null,
+        "role": "Security Standards Organization"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://mas.owasp.org/MASVS/",
+          "summary": "Official OWASP MASVS standard covering iOS/Android secure storage, network TLS, platform IPC, and deep link safety."
+        }
+      ],
+      "canonical_urls": [
+        "https://mas.owasp.org/MASVS/"
+      ],
+      "snapshot_path": "upstream/owasp-masvs-mobile",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2026-12-28T20:02:15Z",
+      "covered_areas": [
+        "mobile-native-security"
+      ],
+      "active_modules": [
+        "references/mobile-native-security.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "c5a11f878deb416d054e72c25d058a7c9c90b278ba3892ce72b1e027b238d60e",
+          "bytes": 1545
+        }
+      },
+      "source_ref": "Mon, 21 Dec 2026 12:43:05 GMT",
+      "license": "CC-BY-SA-4.0",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "owasp-password-storage",
+      "kind": "official_documentation",
+      "title": "OWASP Password Storage Cheat Sheet",
+      "criterion": 4,
+      "authority": {
+        "organization": "OWASP Foundation",
+        "author": null,
+        "role": "Security Standards Organization"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html",
+          "summary": "Official OWASP guide specifying Argon2id/scrypt/bcrypt password hashing and salting parameters."
+        }
+      ],
+      "canonical_urls": [
+        "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html"
+      ],
+      "snapshot_path": "upstream/owasp-password-storage",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2026-12-28T20:02:06Z",
+      "covered_areas": [
+        "cryptography-and-passwords"
+      ],
+      "active_modules": [
+        "references/cryptography-and-passwords.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "2f0e9b750d10e00c19fdb55ba22742d8a91e30075e265d1d8671e9db4e7de8da",
+          "bytes": 18984
+        }
+      },
+      "source_ref": "Mon, 28 Dec 2026 14:27:01 GMT",
+      "license": "CC-BY-SA-4.0",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "owasp-rest-security",
+      "kind": "official_documentation",
+      "title": "OWASP REST Security Cheat Sheet",
+      "criterion": 4,
+      "authority": {
+        "organization": "OWASP Foundation",
+        "author": null,
+        "role": "Security Standards Organization"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/REST_Security_Cheat_Sheet.html",
+          "summary": "Official OWASP guide detailing API authentication, rate limiting, content-type validation, and mass assignment defense."
+        }
+      ],
+      "canonical_urls": [
+        "https://cheatsheetseries.owasp.org/cheatsheets/REST_Security_Cheat_Sheet.html"
+      ],
+      "snapshot_path": "upstream/owasp-rest-security",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2026-12-28T20:02:12Z",
+      "covered_areas": [
+        "api-and-ssrf-security"
+      ],
+      "active_modules": [
+        "references/api-and-ssrf-security.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "d8b85a3fbb9e77f4629635b3fac07775ed6128d8ea56ca7d44307bef7649c42a",
+          "bytes": 21080
+        }
+      },
+      "source_ref": "Mon, 28 Dec 2026 14:27:01 GMT",
+      "license": "CC-BY-SA-4.0",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "owasp-secrets-mgmt",
+      "kind": "official_documentation",
+      "title": "OWASP Secrets Management Cheat Sheet",
+      "criterion": 4,
+      "authority": {
+        "organization": "OWASP Foundation",
+        "author": null,
+        "role": "Security Standards Organization"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html",
+          "summary": "Official OWASP guide defining zero-hardcoded-secret handling, rotation, and leak prevention."
+        }
+      ],
+      "canonical_urls": [
+        "https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html"
+      ],
+      "snapshot_path": "upstream/owasp-secrets-mgmt",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2026-12-28T20:02:03Z",
+      "covered_areas": [
+        "secrets-hygiene"
+      ],
+      "active_modules": [
+        "references/secrets-hygiene.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "25372259d0d15d34c08edba334c794f51ffa3f8b9fe66b483ad466bbce4e3f18",
+          "bytes": 34816
+        }
+      },
+      "source_ref": "Mon, 28 Dec 2026 14:27:01 GMT",
+      "license": "CC-BY-SA-4.0",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "owasp-ssrf-prevention",
+      "kind": "official_documentation",
+      "title": "OWASP SSRF Prevention Cheat Sheet",
+      "criterion": 4,
+      "authority": {
+        "organization": "OWASP Foundation",
+        "author": null,
+        "role": "Security Standards Organization"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html",
+          "summary": "Official OWASP guide detailing outbound URL allowlisting and metadata-service SSRF protections."
+        }
+      ],
+      "canonical_urls": [
+        "https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html"
+      ],
+      "snapshot_path": "upstream/owasp-ssrf-prevention",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2026-12-28T20:02:14Z",
+      "covered_areas": [
+        "api-and-ssrf-security"
+      ],
+      "active_modules": [
+        "references/api-and-ssrf-security.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "674e6dc1fccddfa1c40d6db0828e3b41d0268fcd99e8708fa313d092fa5fc419",
+          "bytes": 23561
+        }
+      },
+      "source_ref": "Mon, 28 Dec 2026 14:27:01 GMT",
+      "license": "CC-BY-SA-4.0",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "owasp-vulnerable-deps",
+      "kind": "official_documentation",
+      "title": "OWASP Vulnerable Dependency Management Cheat Sheet",
+      "criterion": 4,
+      "authority": {
+        "organization": "OWASP Foundation",
+        "author": null,
+        "role": "Security Standards Organization"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Vulnerable_Dependency_Management_Cheat_Sheet.html",
+          "summary": "Official OWASP guide covering lockfiles, dependency auditing, and LTS/patch lifecycle."
+        }
+      ],
+      "canonical_urls": [
+        "https://cheatsheetseries.owasp.org/cheatsheets/Vulnerable_Dependency_Management_Cheat_Sheet.html"
+      ],
+      "snapshot_path": "upstream/owasp-vulnerable-deps",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2026-12-28T20:02:17Z",
+      "covered_areas": [
+        "supply-chain-and-secure-logging"
+      ],
+      "active_modules": [
+        "references/supply-chain-and-secure-logging.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "1edbec2e2a64e37fa6e6d6861aafe005b0098650056097e9b8c7cfb49f85a3cb",
+          "bytes": 22670
+        }
+      },
+      "source_ref": "Mon, 28 Dec 2026 14:27:01 GMT",
+      "license": "CC-BY-SA-4.0",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "owasp-xss-prevention",
+      "kind": "official_documentation",
+      "title": "OWASP XSS Prevention Cheat Sheet",
+      "criterion": 4,
+      "authority": {
+        "organization": "OWASP Foundation",
+        "author": null,
+        "role": "Security Standards Organization"
+      },
+      "proof": [
+        {
+          "type": "official_documentation",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html",
+          "summary": "Official OWASP guide detailing context-aware output encoding and DOM XSS defenses."
+        }
+      ],
+      "canonical_urls": [
+        "https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html"
+      ],
+      "snapshot_path": "upstream/owasp-xss-prevention",
+      "snapshot_format": "extracted_text",
+      "retrieved_at": "2026-12-28T20:02:08Z",
+      "covered_areas": [
+        "web-client-security"
+      ],
+      "active_modules": [
+        "references/web-client-security.md"
+      ],
+      "files": {
+        "content.txt": {
+          "sha256": "aa5139a20616ff74d1841faf0022fb79d1d7255228ab8ba0da38680d0a2ab3ba",
+          "bytes": 29969
+        }
+      },
+      "source_ref": "Mon, 28 Dec 2026 14:27:01 GMT",
+      "license": "CC-BY-SA-4.0",
+      "usage_mode": "synthesized",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    },
+    {
+      "id": "tob-insecure-defaults",
+      "kind": "skill",
+      "title": "Trail of Bits Insecure Defaults Patterns",
+      "criterion": 2,
+      "authority": {
+        "organization": "Trail of Bits",
+        "author": null,
+        "role": "Reference Security Research Firm"
+      },
+      "proof": [
+        {
+          "type": "reference_company_evidence",
+          "url": "https://www.trailofbits.com/about/",
+          "summary": "Trail of Bits is an industry-recognized security research and assurance firm publishing open engineering methodology for identifying fail-open defaults, fallback secrets, and weak cryptography."
+        }
+      ],
+      "canonical_urls": [
+        "https://github.com/trailofbits/skills/tree/main/plugins/insecure-defaults"
+      ],
+      "snapshot_path": "upstream/tob-insecure-defaults",
+      "snapshot_format": "verbatim_tree",
+      "retrieved_at": "2026-12-28T20:01:55Z",
+      "covered_areas": [
+        "secure-by-default-audit"
+      ],
+      "active_modules": [
+        "references/bundled/tob-insecure-defaults/references/debug-features.md",
+        "references/bundled/tob-insecure-defaults/references/default-credentials.md",
+        "references/bundled/tob-insecure-defaults/references/fail-open-security.md",
+        "references/bundled/tob-insecure-defaults/references/fallback-secrets.md",
+        "references/bundled/tob-insecure-defaults/references/permissive-access.md",
+        "references/bundled/tob-insecure-defaults/references/weak-crypto.md"
+      ],
+      "files": {
+        ".claude-plugin/plugin.json": {
+          "sha256": "0da557acf1632bf73f97e1a9ae46b8e3cd9fef48f59466b703486f9ca14a0f22",
+          "bytes": 367
+        },
+        "README.md": {
+          "sha256": "999d8d5fcb7153eedd3d31a0826f4f72183a427836f585a357a4cdf1f1ce254f",
+          "bytes": 6738
+        },
+        "commands/audit.md": {
+          "sha256": "75883127cbe66d51977f4ea1db1a8107f6df6b302bc338121e46a851d79c6518",
+          "bytes": 1397
+        },
+        "references/debug-features.json": {
+          "sha256": "5f1ea6080d50bc4698e239dbf1c168bcbcead834b7161b754d2731bf96561e13",
+          "bytes": 777
+        },
+        "references/debug-features.md": {
+          "sha256": "c83c54a3f8a36939b61f897f919dde8f2b41c18b8249a653c071ab749f562cf6",
+          "bytes": 2326
+        },
+        "references/default-credentials.json": {
+          "sha256": "46169168a34a18439aaeb882f248a73012ecc9af95cc0f31ab962067a62d9879",
+          "bytes": 723
+        },
+        "references/default-credentials.md": {
+          "sha256": "259a036867182b0480d0ee8be3c89fe8199a086c7084a0410adb9899cb024ab9",
+          "bytes": 2275
+        },
+        "references/fail-open-security.json": {
+          "sha256": "c44057e9251b46eb14b7afa70931d0a0353567e640eb936e4fbd813bdb2b2946",
+          "bytes": 686
+        },
+        "references/fail-open-security.md": {
+          "sha256": "0e837dd32f600c7788cf34407f9ef836e8af7ed028e83019a099c036afccf39c",
+          "bytes": 2056
+        },
+        "references/fallback-secrets.json": {
+          "sha256": "717eb7850b4d0fec43c1a528f4b09a12050f11f9cfc0ebf3faae328365346f1a",
+          "bytes": 522
+        },
+        "references/fallback-secrets.md": {
+          "sha256": "eea72165e891ff40d2d6f7eea5bc0ee20c13332856b1e5914334f06f5f984f59",
+          "bytes": 2102
+        },
+        "references/permissive-access.json": {
+          "sha256": "8ee01d7845a964c255aa5d320ec372e4d71d3a14bdf6f35fe34bbeef5669e006",
+          "bytes": 720
+        },
+        "references/permissive-access.md": {
+          "sha256": "6e4bd7798b7d1e4065f25e57c4409764eda47ce192cd7f683f9771ed54626842",
+          "bytes": 2237
+        },
+        "references/weak-crypto.json": {
+          "sha256": "792b59a3488fabe5b2e72254de3b0f589de926f8f6c17deb3096033be61eaa4c",
+          "bytes": 794
+        },
+        "references/weak-crypto.md": {
+          "sha256": "df424cfe3ba37fc69482b4dcd7d03b0191cb8db3b2e239a416cb295f11dc70ef",
+          "bytes": 2196
+        },
+        "tests/README.md": {
+          "sha256": "f2f2c3e9334048c52e6323c54900d34ad4a80e41e70aa469b5934687550811f0",
+          "bytes": 7261
+        },
+        "tests/harness.js": {
+          "sha256": "61338f0652ae7569c5dbd2076194ff577a333b52b5e6331f28a7d959639d5259",
+          "bytes": 51988
+        },
+        "tests/run_seeds.sh": {
+          "sha256": "07f5ee633b753cd41c49e30ae91c06afbca189feac196d5931ee8c3f5d6a4712",
+          "bytes": 811
+        },
+        "tests/seed-coverage.js": {
+          "sha256": "d7c05450da39c115823eb359fba14d1291051191298e73be2725a4fd341af202",
+          "bytes": 6778
+        },
+        "workflows/audit.js": {
+          "sha256": "d11f066eebc5390233c0a1308b6f7fc5da80a7dbd79a533e43dbd8f5cbc23572",
+          "bytes": 35816
+        }
+      },
+      "source_ref": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+      "license": "CC-BY-SA-4.0",
+      "usage_mode": "partial_as_is",
+      "runtime_requirements": {
+        "runtimes": [],
+        "system_clis": [],
+        "packages": []
+      },
+      "account_requirements": []
+    }
+  ],
+  "security_baseline": {
+    "path": "security-baseline.json",
+    "sha256_file": "security-baseline.sha256",
+    "approved_by": "user",
+    "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+  }
+}

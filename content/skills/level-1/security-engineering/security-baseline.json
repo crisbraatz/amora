@@ -1,0 +1,265 @@
+{
+  "version": 2,
+  "scanner_version": "2.14.0",
+  "rules": [],
+  "fingerprints": [
+    {
+      "hash": "sha256:6a0c7bf495f63c727037399a553bbc270fe18b99e22316b3aafd1dbf7a90a7a5",
+      "rule_id": "LP3",
+      "file": "SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    },
+    {
+      "hash": "sha256:a83334a691835f9ed9049f30225a94d098d973fd90da88bd3dca29c749a5a6d3",
+      "rule_id": "AR3",
+      "file": "references/bundled/tob-insecure-defaults/references/fail-open-security.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    },
+    {
+      "hash": "sha256:b44c80c06c9322d36178481f64025e5e3f14233d84ed91278bab636307f7e887",
+      "rule_id": "AR2",
+      "file": "upstream/tob-insecure-defaults/README.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    },
+    {
+      "hash": "sha256:e7aca4f264094ee4821e9de8587556e2a3fae334b8687bfd42622da4e837ea54",
+      "rule_id": "AR3",
+      "file": "upstream/tob-insecure-defaults/references/fail-open-security.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    },
+    {
+      "hash": "sha256:417990825d02fe22c021d5e94891f4078c128d51ab45c8a44735f336551692af",
+      "rule_id": "EA2",
+      "file": "references/bundled/addy-security-hardening/GUIDE.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    },
+    {
+      "hash": "sha256:611a53b5327b6b194553b9bc6cc302a9079083631ae50e98d3a92b591c8161ef",
+      "rule_id": "EA2",
+      "file": "upstream/addy-security-hardening/SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    },
+    {
+      "hash": "sha256:234397eb177d879aea88874ed8ce3764c44eb7886ebc7443fd715c4bad5e4e87",
+      "rule_id": "EA3",
+      "file": "upstream/owasp-authentication/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    },
+    {
+      "hash": "sha256:1881d1629bc26b5b3613c5341111c3e01e3a2983ae309734ee00aaa1bb5b26fd",
+      "rule_id": "EA2",
+      "file": "upstream/owasp-logging/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    },
+    {
+      "hash": "sha256:414225bd6c8ee49cf3b47d01b9f385f0a6886bd2acb9e7dd07c85b1514244395",
+      "rule_id": "EA3",
+      "file": "upstream/owasp-secrets-mgmt/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    },
+    {
+      "hash": "sha256:549aff98ee98fd12bcbbe3fafb1833a4cb44593b9cd8627c7d5dc2cdeae2a27c",
+      "rule_id": "EA3",
+      "file": "upstream/owasp-ssrf-prevention/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    },
+    {
+      "hash": "sha256:95944188b3fe3e7b3c2854a6c2a601ce12142016e03b0b90421165ed91a2a0c3",
+      "rule_id": "MP3",
+      "file": "references/bundled/addy-security-hardening/GUIDE.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    },
+    {
+      "hash": "sha256:137c0677194ed7a4bab259624438cb1a5e1c311ea627a233864e3b6652ddbc4a",
+      "rule_id": "MP3",
+      "file": "upstream/addy-security-hardening/SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    },
+    {
+      "hash": "sha256:f4ca946dab2f83b7959e622e7034166cf0c1fc33f702c87fef2b19a683044727",
+      "rule_id": "MP3",
+      "file": "upstream/owasp-secrets-mgmt/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    },
+    {
+      "hash": "sha256:346f6195c73dab69456625f867f41b1912a4700efbea7fd101a5d7fcb320d750",
+      "rule_id": "PE3",
+      "file": "manifest.json",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    },
+    {
+      "hash": "sha256:d0f150b7db5f44fe0389f91a5520c8c07a2d49581666a1d46a6b3760e01d5899",
+      "rule_id": "PE3",
+      "file": "manifest.json",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    },
+    {
+      "hash": "sha256:211bbe0d1b82c86f21635868fbae6dd5cbda821aacc5ed3950699e8aebe3b652",
+      "rule_id": "PE3",
+      "file": "references/bundled/addy-security-hardening/references/hardening-patterns.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    },
+    {
+      "hash": "sha256:169fc4d0e51e03d5ee50eaa331f0c5b089ade73c06e1e2f166b05e68e3a779cf",
+      "rule_id": "PE3",
+      "file": "references/bundled/addy-security-hardening/references/hardening-patterns.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    },
+    {
+      "hash": "sha256:ecdf36bde2b8251885390a2c4c8fc3269908b14139821c9fe65527eef9d4aa97",
+      "rule_id": "PE3",
+      "file": "references/bundled/addy-security-hardening/references/hardening-patterns.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    },
+    {
+      "hash": "sha256:442bcea4725646539dbbe0acfe5fb84071a9f6201afd90e7443bc26b99ae116a",
+      "rule_id": "PE3",
+      "file": "references/bundled/addy-security-hardening/references/hardening-patterns.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    },
+    {
+      "hash": "sha256:fcf43564d21f272f8587869af02ecf905a01433ed1036b293b633a561be551b6",
+      "rule_id": "PE3",
+      "file": "references/bundled/addy-security-hardening/references/hardening-patterns.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    },
+    {
+      "hash": "sha256:2b54ca84d50002c2e5d6b0aaebbcb1ba97591486e1e90339b4c0bd4c3eda306a",
+      "rule_id": "PE3",
+      "file": "upstream/addy-security-hardening/references/hardening-patterns.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    },
+    {
+      "hash": "sha256:07a51d5966cd487ad5216bd47c802834996182370fdecd781bdd0fd8dcea5c00",
+      "rule_id": "PE3",
+      "file": "upstream/addy-security-hardening/references/hardening-patterns.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    },
+    {
+      "hash": "sha256:5dbdd2309b03487313c91a781934d197fd1c6b4bd1c6789f75b164c5dec789ad",
+      "rule_id": "PE3",
+      "file": "upstream/addy-security-hardening/references/hardening-patterns.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    },
+    {
+      "hash": "sha256:8e218213f2055e1254e7a64aee5cfdfbc923d084deb7000750bed594a67cf6c3",
+      "rule_id": "PE3",
+      "file": "upstream/addy-security-hardening/references/hardening-patterns.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    },
+    {
+      "hash": "sha256:3180a5597a334602669c959ec10f6df3fa484304dd985de8819df23993a433e2",
+      "rule_id": "PE3",
+      "file": "upstream/addy-security-hardening/references/hardening-patterns.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    },
+    {
+      "hash": "sha256:ae836b03f003a5069fe052b85cc93afa50645203bcccf83c2cadaf1303442b2e",
+      "rule_id": "PE3",
+      "file": "upstream/owasp-logging/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    },
+    {
+      "hash": "sha256:10072e8ce557caa053fd63566791e793436adb6d6b5349e05e74b64a886b66d6",
+      "rule_id": "PE3",
+      "file": "upstream/owasp-rest-security/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    },
+    {
+      "hash": "sha256:9b76a14bd2b09548916787555ad19472df143e3a34842a1e532990d9162dc945",
+      "rule_id": "PE3",
+      "file": "upstream/owasp-secrets-mgmt/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    },
+    {
+      "hash": "sha256:eb5d3fe34274efcc8d086d62d2d56f1c8845a88b740b7352a8635805b688252e",
+      "rule_id": "PE3",
+      "file": "upstream/owasp-ssrf-prevention/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    },
+    {
+      "hash": "sha256:4ee15aea740893a920651bda64e9c8d71ac0e91d081ed5a773b179e4a14385f3",
+      "rule_id": "SSRF1",
+      "file": "references/bundled/addy-security-hardening/references/hardening-patterns.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    },
+    {
+      "hash": "sha256:19dcf5e7f97f53622be4d3ff138028a1f07393c2b239521c79e0f9d123625de4",
+      "rule_id": "SSRF1",
+      "file": "upstream/addy-security-hardening/references/hardening-patterns.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    },
+    {
+      "hash": "sha256:baccd3824b93df39fa6204c6845526d4f86a36e7749531c266a6a7ac9551766e",
+      "rule_id": "SSRF1",
+      "file": "upstream/owasp-ssrf-prevention/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    },
+    {
+      "hash": "sha256:77dc399b4b6361776f472aec575f3ef37cf401d2f892a72665dfb21becb660d1",
+      "rule_id": "SSRF1",
+      "file": "upstream/owasp-ssrf-prevention/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    },
+    {
+      "hash": "sha256:1cb77be07288ae4827c5d4559bad945560c70f95d75ea2237a9208938df7fdf4",
+      "rule_id": "SSRF1",
+      "file": "upstream/owasp-ssrf-prevention/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    },
+    {
+      "hash": "sha256:20a145d9d4e5b0773b5966b36c063ed1d885914cd4bbe5fb08e3fd3c7b5feab6",
+      "rule_id": "SSRF1",
+      "file": "upstream/owasp-ssrf-prevention/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    },
+    {
+      "hash": "sha256:cf7f4aa7b5ac1e061fea1062d5faa71c7eb92bc66fa63c13adc0a33438dda05b",
+      "rule_id": "SSRF1",
+      "file": "upstream/owasp-ssrf-prevention/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    },
+    {
+      "hash": "sha256:b511a601c2b129e9a6aa09ad75206ae1d82ed8c3fdd8dc45fa51adc0cf47459d",
+      "rule_id": "TM3",
+      "file": "references/bundled/tob-insecure-defaults/references/permissive-access.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    },
+    {
+      "hash": "sha256:95b5c1002d1b91f80e09c04b09564eac96fbe83579659d2a2d1082fd6088d4ce",
+      "rule_id": "TM3",
+      "file": "references/bundled/tob-insecure-defaults/references/permissive-access.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    },
+    {
+      "hash": "sha256:f435db32aae16ba92c484bf396ae85d317964ade2fda80c2c2882f546f7f3a23",
+      "rule_id": "TM3",
+      "file": "upstream/owasp-xss-prevention/content.txt",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    },
+    {
+      "hash": "sha256:db15d49495eb4656a090acd392d857cf4ee63c4eb73769081a8fd89df4d9a008",
+      "rule_id": "TM3",
+      "file": "upstream/tob-insecure-defaults/references/permissive-access.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    },
+    {
+      "hash": "sha256:98dc931cf2905581aa00f8c7ced6ea5b078851c030e052cb68754ae1b452fca0",
+      "rule_id": "TM3",
+      "file": "upstream/tob-insecure-defaults/references/permissive-access.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    },
+    {
+      "hash": "sha256:29f07a44c886a3570bb14c635fbda7198d4db17ba42becb706627918070523fc",
+      "rule_id": "YR4",
+      "file": "references/bundled/addy-security-hardening/GUIDE.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    },
+    {
+      "hash": "sha256:4b720b3a8ac427061fdc930cbb0b2a8968a53c920e570b5fa0ede80854033498",
+      "rule_id": "YR4",
+      "file": "upstream/addy-security-hardening/SKILL.md",
+      "reason": "Human-approved NVIDIA SkillSpector --no-llm baseline limited to audited upstream/bundled OWASP, Trail of Bits, OpenAI, and Addy Osmani security references."
+    }
+  ]
+}
